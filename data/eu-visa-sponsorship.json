@@ -1,12 +1,27 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-11-27T15:03:19+00:00",
- "count": 36,
+ "built": "2026-11-28T14:11:14+00:00",
+ "count": 37,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
  "jobs": [
+  {
+   "id": "ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "company": "n8n",
+   "title": "Group Product Manager - AI Experience",
+   "location": "Germany; Bosnia; Norway; Estonia; Netherlands; Hungary; Portugal; Poland; Austria; Finland; Albania; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-11-27",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-28",
+   "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "country": "Germany",
+   "quote": "We can sponsor visas to Germany"
+  },
   {
    "id": "ashby-n8n-92208273-951b-4388-935b-037624fe1725",
    "company": "n8n",

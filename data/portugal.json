@@ -1,8 +1,8 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-11-27T15:03:19+00:00",
- "count": 309,
+ "built": "2026-11-28T14:11:14+00:00",
+ "count": 320,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
@@ -20,6 +20,19 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-zego-5b9eba2b-6eca-4b88-a4c3-8919bba38925&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-zego-5b9eba2b-6eca-4b88-a4c3-8919bba38925"
   },
   {
+   "id": "ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49",
+   "company": "Pleo",
+   "title": "Financial Crimes Framework & Innovations Manager",
+   "location": "London; Lisbon; Copenhagen; Madrid",
+   "posted": "2026-11-27",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-28",
+   "url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49"
+  },
+  {
    "id": "ashby-paddle-4f47990a-b972-4c47-bb77-8ea3cfc7b472",
    "company": "Paddle",
    "title": "Staff Security Engineer",
@@ -33,6 +46,32 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-paddle-4f47990a-b972-4c47-bb77-8ea3cfc7b472&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-paddle-4f47990a-b972-4c47-bb77-8ea3cfc7b472"
   },
   {
+   "id": "ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "company": "n8n",
+   "title": "Group Product Manager - AI Experience",
+   "location": "Germany; Bosnia; Norway; Estonia; Netherlands; Hungary; Portugal; Poland; Austria; Finland; Albania; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-11-27",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-28",
+   "url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/e59937c7-8c6b-4023-83df-7f755accf6f7",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7"
+  },
+  {
+   "id": "lever-farfetch-adfd4144-ed2e-4ed4-b344-493db97b010e",
+   "company": "Farfetch",
+   "title": "Senior Head of Production and Planning, Creative Operations",
+   "location": "Porto",
+   "posted": "2026-11-27",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-11-28",
+   "url": "https://jobs.lever.co/farfetch/adfd4144-ed2e-4ed4-b344-493db97b010e",
+   "apply_url": "https://jobs.lever.co/farfetch/adfd4144-ed2e-4ed4-b344-493db97b010e",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-adfd4144-ed2e-4ed4-b344-493db97b010e&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-adfd4144-ed2e-4ed4-b344-493db97b010e"
+  },
+  {
    "id": "greenhouse-cloudflare-8417031",
    "company": "Cloudflare",
    "title": "Business Development Representative - Russian Speaking",
@@ -44,6 +83,123 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8417031?gh_jid=8417031",
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8417031?gh_jid=8417031",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8417031&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8417031"
+  },
+  {
+   "id": "greenhouse-auto1group-5052118101",
+   "company": "Auto1 Group",
+   "title": "Técnico/a Júnior de Solicitadoria Automóvel (M/F/D)",
+   "location": "HQ Lisboa|Rua Quinta do Paizinho n.º 8, Piso 1, Fracção G,|2790-237|Carnaxide-Oeiras|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5052118101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5052118101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5052118101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5052118101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053096101",
+   "company": "Auto1 Group",
+   "title": "Técnico/a Administrativo/a (M/F/D)",
+   "location": "HQ Lisboa|Rua Quinta do Paizinho n.º 8, Piso 1, Fracção G,|2790-237|Carnaxide-Oeiras|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053096101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053096101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053096101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053096101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053533101",
+   "company": "Auto1 Group",
+   "title": "Televendedor",
+   "location": "HQ Lisboa|Rua Quinta do Paizinho n.º 8, Piso 1, Fracção G,|2790-237|Carnaxide-Oeiras|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053533101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053533101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053533101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053533101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053176101",
+   "company": "Auto1 Group",
+   "title": "Pintor, Perito ou Mecânico Automóvel - Relocação Alemanha (M/F/D)",
+   "location": "DE Workshop Hemau - 347 (Building 2)|Nordhausstraße 1|93155|Hemau|Germany|Bavaria; PT Porto-Vilanova de Gaia 23001|Makro Gaia - R.Dom Henriques Cerenache|4400-625|Vilanova de Gaia|Portugal|; Vilanova de Gaia",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053176101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053176101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053176101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053176101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053150101",
+   "company": "Auto1 Group",
+   "title": "Perito/a Automóvel - Relocação Alemanha (M/F/D)",
+   "location": "DE Workshop Hemau - 347 (Building 2)|Nordhausstraße 1|93155|Hemau|Germany|Bavaria; PT Porto-Vilanova de Gaia 23001|Makro Gaia - R.Dom Henriques Cerenache|4400-625|Vilanova de Gaia|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053150101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053150101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053150101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053150101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053135101",
+   "company": "Auto1 Group",
+   "title": "Mecânico Automóvel - Relocação Alemanha (M/F/D)",
+   "location": "DE Workshop Hemau - 347 (Building 2)|Nordhausstraße 1|93155|Hemau|Germany|Bavaria; PT Porto-Vilanova de Gaia 23001|Makro Gaia - R.Dom Henriques Cerenache|4400-625|Vilanova de Gaia|Portugal|; Vilanova de Gaia",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053135101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053135101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053135101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053135101"
+  },
+  {
+   "id": "greenhouse-auto1group-5051608101",
+   "company": "Auto1 Group",
+   "title": "Gestor/a Comercial (M/F/D)",
+   "location": "HQ Lisboa|Rua Quinta do Paizinho n.º 8, Piso 1, Fracção G,|2790-237|Carnaxide-Oeiras|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5051608101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5051608101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5051608101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5051608101"
+  },
+  {
+   "id": "greenhouse-auto1group-5053106101",
+   "company": "Auto1 Group",
+   "title": "Gestor Comercial (M/F/D)",
+   "location": "HQ Lisboa|Rua Quinta do Paizinho n.º 8, Piso 1, Fracção G,|2790-237|Carnaxide-Oeiras|Portugal|; Carnaxide-Oeiras",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053106101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5053106101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5053106101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5053106101"
+  },
+  {
+   "id": "greenhouse-auto1group-5051589101",
+   "company": "Auto1 Group",
+   "title": "Avaliador/a e Comprador/a Automóvel - Loures (M/F/D)",
+   "location": "PT Lisboa-Loures 23007|Quinta Casal da Pipa EN 250|2670-339|Loures|Portugal|; Loures",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-28",
+   "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5051589101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5051589101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5051589101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5051589101"
   },
   {
    "id": "ashby-qonto-f0e01524-39cd-4353-b26e-a7044f95dcdf",
@@ -787,19 +943,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-382a3804-81de-46fb-ade3-87e3da72572d&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-382a3804-81de-46fb-ade3-87e3da72572d"
   },
   {
-   "id": "greenhouse-flix-8932200002",
-   "company": "Flix",
-   "title": "Shop employee - FlixBus Shop Sete Rios Bus Station (m/f/d)",
-   "location": "Lisbon; Sete Rios, Lisbon, Portugal",
-   "posted": "2026-11-13",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-14",
-   "url": "https://flix.careers/job/8932200002?gh_jid=8932200002",
-   "apply_url": "https://flix.careers/job/8932200002?gh_jid=8932200002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8932200002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8932200002"
-  },
-  {
    "id": "greenhouse-flix-8932202002",
    "company": "Flix",
    "title": "Shop employee - FlixBus Shop Oriente (m/f/d)",
@@ -1424,19 +1567,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-paddle-1e918d49-41c6-49b4-98ca-d9dcd6748102&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-paddle-1e918d49-41c6-49b4-98ca-d9dcd6748102"
   },
   {
-   "id": "greenhouse-gocardless-8333586",
-   "company": "GoCardless",
-   "title": "Partner Solution Engineer III",
-   "location": "Leeds, UK; Leeds; Lisbon",
-   "posted": "2026-10-29",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333586&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333586"
-  },
-  {
    "id": "greenhouse-gocardless-8333573",
    "company": "GoCardless",
    "title": "Partner Solution Engineer III",
@@ -1448,6 +1578,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333573",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333573",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333573&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333573"
+  },
+  {
+   "id": "greenhouse-gocardless-8333586",
+   "company": "GoCardless",
+   "title": "Partner Solution Engineer III",
+   "location": "Leeds, UK; Leeds; Lisbon",
+   "posted": "2026-10-29",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333586&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333586"
   },
   {
    "id": "greenhouse-cloudflare-8331153",
@@ -2750,19 +2893,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-zego-0bbef4ff-ec94-4872-ba6d-52bed7f7c362&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-zego-0bbef4ff-ec94-4872-ba6d-52bed7f7c362"
   },
   {
-   "id": "greenhouse-feverup-4983679101",
-   "company": "Fever",
-   "title": "Legal Counsel - Commercial/General",
-   "location": "Lisbon; Madrid",
-   "posted": "2026-09-23",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983679101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983679101",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feverup-4983679101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feverup-4983679101"
-  },
-  {
    "id": "greenhouse-feverup-4983681101",
    "company": "Fever",
    "title": "Legal Counsel - Commercial/General",
@@ -2774,6 +2904,19 @@
    "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983681101",
    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983681101",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feverup-4983681101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feverup-4983681101"
+  },
+  {
+   "id": "greenhouse-feverup-4983679101",
+   "company": "Fever",
+   "title": "Legal Counsel - Commercial/General",
+   "location": "Lisbon; Madrid",
+   "posted": "2026-09-23",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983679101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/4983679101",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feverup-4983679101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feverup-4983679101"
   },
   {
    "id": "lever-farfetch-ac8bcb41-fd2d-4acd-985e-1433fccc0834",
@@ -3621,19 +3764,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-attio-433cfa12-a43d-435e-9f69-8fb8688d1b10&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-attio-433cfa12-a43d-435e-9f69-8fb8688d1b10"
   },
   {
-   "id": "greenhouse-singlestore-7866479",
-   "company": "SingleStore",
-   "title": "Sr./Principal Software Engineer",
-   "location": "United States, Portugal, India",
-   "posted": "2026-04-29",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/singlestore/jobs/7866479",
-   "apply_url": "https://job-boards.greenhouse.io/singlestore/jobs/7866479",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-singlestore-7866479&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-singlestore-7866479"
-  },
-  {
    "id": "greenhouse-singlestore-7867759",
    "company": "SingleStore",
    "title": "Sr./Principal Software Engineer",
@@ -3645,6 +3775,19 @@
    "url": "https://job-boards.greenhouse.io/singlestore/jobs/7867759",
    "apply_url": "https://job-boards.greenhouse.io/singlestore/jobs/7867759",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-singlestore-7867759&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-singlestore-7867759"
+  },
+  {
+   "id": "greenhouse-singlestore-7866479",
+   "company": "SingleStore",
+   "title": "Sr./Principal Software Engineer",
+   "location": "United States, Portugal, India",
+   "posted": "2026-04-29",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/singlestore/jobs/7866479",
+   "apply_url": "https://job-boards.greenhouse.io/singlestore/jobs/7866479",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-singlestore-7866479&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-singlestore-7866479"
   },
   {
    "id": "ashby-docker-6f97e143-cbe9-4416-bc52-ee1692f1e9cb",
@@ -3751,19 +3894,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feedzai-7745616&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feedzai-7745616"
   },
   {
-   "id": "greenhouse-gocardless-7699254",
-   "company": "GoCardless",
-   "title": "Analytics Engineer",
-   "location": "Lisbon, Portugal; Lisbon; Riga",
-   "posted": "2026-03-16",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-10",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699254",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7699254",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7699254&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7699254"
-  },
-  {
    "id": "greenhouse-gocardless-7699256",
    "company": "GoCardless",
    "title": "Analytics Engineer",
@@ -3775,6 +3905,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699256",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7699256",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7699256&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7699256"
+  },
+  {
+   "id": "greenhouse-gocardless-7699254",
+   "company": "GoCardless",
+   "title": "Analytics Engineer",
+   "location": "Lisbon, Portugal; Lisbon; Riga",
+   "posted": "2026-03-16",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-10",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7699254",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7699254",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7699254&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7699254"
   },
   {
    "id": "greenhouse-cloudflare-7694407",
@@ -3907,19 +4050,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876"
   },
   {
-   "id": "greenhouse-gocardless-7525953",
-   "company": "GoCardless",
-   "title": "Data Science Manager",
-   "location": "London, UK; Lisbon; London; Riga",
-   "posted": "2026-01-09",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525953&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525953"
-  },
-  {
    "id": "greenhouse-gocardless-7525979",
    "company": "GoCardless",
    "title": "Data Science Manager",
@@ -3931,6 +4061,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525979",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525979",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525979&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525979"
+  },
+  {
+   "id": "greenhouse-gocardless-7525953",
+   "company": "GoCardless",
+   "title": "Data Science Manager",
+   "location": "London, UK; Lisbon; London; Riga",
+   "posted": "2026-01-09",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525953&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525953"
   },
   {
    "id": "greenhouse-gocardless-7525980",
