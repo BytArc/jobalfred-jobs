@@ -1,11 +1,24 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-11-28T14:11:14+00:00",
- "count": 320,
+ "built": "2026-11-29T14:13:47+00:00",
+ "count": 321,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "greenhouse-elastic-8423010",
+   "company": "Elastic",
+   "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+   "location": "Portugal; United Kingdom",
+   "posted": "2026-11-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-29",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8423010&gh_jid=8423010",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8423010&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8423010"
+  },
   {
    "id": "ashby-zego-5b9eba2b-6eca-4b88-a4c3-8919bba38925",
    "company": "Zego",
@@ -1385,19 +1398,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-13a96e9a-2a4b-43ef-b4eb-d417b48c4da8&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-13a96e9a-2a4b-43ef-b4eb-d417b48c4da8"
   },
   {
-   "id": "greenhouse-flix-8928001002",
-   "company": "Flix",
-   "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
-   "location": "Lisbon; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8928001002?gh_jid=8928001002",
-   "apply_url": "https://flix.careers/job/8928001002?gh_jid=8928001002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928001002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928001002"
-  },
-  {
    "id": "greenhouse-flix-8928000002",
    "company": "Flix",
    "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
@@ -1409,6 +1409,19 @@
    "url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
    "apply_url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928000002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928000002"
+  },
+  {
+   "id": "greenhouse-flix-8928001002",
+   "company": "Flix",
+   "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
+   "location": "Lisbon; Lisboa, Lisboa, Portugal",
+   "posted": "2026-11-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://flix.careers/job/8928001002?gh_jid=8928001002",
+   "apply_url": "https://flix.careers/job/8928001002?gh_jid=8928001002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928001002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928001002"
   },
   {
    "id": "greenhouse-flix-8928002002",
