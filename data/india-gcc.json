@@ -1,11 +1,89 @@
 {
  "list": "india-gcc",
  "title": "India roles at global companies",
- "built": "2026-12-03T04:58:40+00:00",
+ "built": "2026-12-04T05:56:02+00:00",
  "count": 1056,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "greenhouse-twilio-8437972",
+   "company": "Twilio",
+   "title": "Technical Support Engineer 2",
+   "location": "Remote - India",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+   "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8437972",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-twilio-8437972&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-twilio-8437972"
+  },
+  {
+   "id": "greenhouse-zscaler-5309269007",
+   "company": "Zscaler",
+   "title": "Manager, Internal Audit, Risk Management & Investigations",
+   "location": "Remote - India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5309269007",
+   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5309269007",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5309269007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5309269007"
+  },
+  {
+   "id": "greenhouse-towerresearchcapital-8441554",
+   "company": "Tower Research Capital",
+   "title": "Quantitative Analyst",
+   "location": "Gift City; Ratanpur, Bihar, India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.tower-research.com/open-positions/?gh_jid=8441554",
+   "apply_url": "https://www.tower-research.com/open-positions/?gh_jid=8441554",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-towerresearchcapital-8441554&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-towerresearchcapital-8441554"
+  },
+  {
+   "id": "ashby-snowflake-973210a8-02cb-4a67-bfff-71805a5bb0a8",
+   "company": "Snowflake",
+   "title": "Senior Manager, Global Payroll Compliance",
+   "location": "IN-Pune",
+   "posted": "2026-12-03",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-04",
+   "url": "https://jobs.ashbyhq.com/snowflake/973210a8-02cb-4a67-bfff-71805a5bb0a8",
+   "apply_url": "https://jobs.ashbyhq.com/snowflake/973210a8-02cb-4a67-bfff-71805a5bb0a8",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-snowflake-973210a8-02cb-4a67-bfff-71805a5bb0a8&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-snowflake-973210a8-02cb-4a67-bfff-71805a5bb0a8"
+  },
+  {
+   "id": "ashby-snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "company": "Snowflake",
+   "title": "Forward Deployed Engineer, Frontier Engineering",
+   "location": "IN-Bangalore-MSO; IN-Mumbai-MSO",
+   "posted": "2026-12-03",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-04",
+   "url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "apply_url": "https://jobs.ashbyhq.com/snowflake/a276eb40-644b-4384-9d9a-bae1c263baa6",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-snowflake-a276eb40-644b-4384-9d9a-bae1c263baa6"
+  },
+  {
+   "id": "greenhouse-rubrik-8405589",
+   "company": "Rubrik",
+   "title": "Software Engineer - Enterprise Apps",
+   "location": "Bangalore; Bangalore East, Bengaluru, Karnataka, India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8405589?gh_jid=8405589",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-rubrik-8405589&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-rubrik-8405589"
+  },
   {
    "id": "ashby-openai-bf036b23-cd23-46d0-a02f-4b1483f4698a",
    "company": "OpenAI",
@@ -18,6 +96,97 @@
    "url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
    "apply_url": "https://jobs.ashbyhq.com/openai/bf036b23-cd23-46d0-a02f-4b1483f4698a",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-openai-bf036b23-cd23-46d0-a02f-4b1483f4698a&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-openai-bf036b23-cd23-46d0-a02f-4b1483f4698a"
+  },
+  {
+   "id": "greenhouse-okta-8441021",
+   "company": "Okta",
+   "title": "Staff NetSuite Developer",
+   "location": "Bengaluru",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8441021?gh_jid=8441021",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8441021&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8441021"
+  },
+  {
+   "id": "greenhouse-okta-8432329",
+   "company": "Okta",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8432329?gh_jid=8432329",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8432329&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8432329"
+  },
+  {
+   "id": "greenhouse-netskope-8413629",
+   "company": "Netskope",
+   "title": "Sales Development Representative",
+   "location": "India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8413629",
+   "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8413629",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-netskope-8413629&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-netskope-8413629"
+  },
+  {
+   "id": "greenhouse-fivetran-8046052003",
+   "company": "Fivetran",
+   "title": "Senior Software Engineer - Fusion Adapters",
+   "location": "Bengaluru, Karnataka, India, APAC",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.fivetran.com/careers/job?gh_jid=8046052003",
+   "apply_url": "https://www.fivetran.com/careers/job?gh_jid=8046052003",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-fivetran-8046052003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-fivetran-8046052003"
+  },
+  {
+   "id": "greenhouse-purestorage-8437985",
+   "company": "Everpure (Pure Storage)",
+   "title": "Technical Service Engineer, Portworx",
+   "location": "Bangalore, India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8437985",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8437985",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8437985&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8437985"
+  },
+  {
+   "id": "greenhouse-purestorage-8415980",
+   "company": "Everpure (Pure Storage)",
+   "title": "Member of Technical Staff - Portworx Enterprise",
+   "location": "Bangalore, India; Office - India (Bangalore - Prestige Dynasty Phase 2)",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8415980",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8415980",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8415980&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8415980"
+  },
+  {
+   "id": "greenhouse-cloudflare-8436642",
+   "company": "Cloudflare",
+   "title": "Procurement Sourcing Specialist",
+   "location": "In-Office; Remote India",
+   "posted": "2026-12-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642",
+   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8436642?gh_jid=8436642",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-cloudflare-8436642&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-cloudflare-8436642"
   },
   {
    "id": "greenhouse-zscaler-5263575007",
@@ -161,6 +330,19 @@
    "url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325",
    "apply_url": "https://www.okta.com/company/careers/opportunity/8432325?gh_jid=8432325",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8432325&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8432325"
+  },
+  {
+   "id": "greenhouse-mongodb-8392313",
+   "company": "MongoDB",
+   "title": "Senior Relationship Account Manager",
+   "location": "Gurugram; Gurugram, Haryana, India",
+   "posted": "2026-12-02",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8392313",
+   "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8392313",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-8392313&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-8392313"
   },
   {
    "id": "greenhouse-gleanwork-4759914005",
@@ -540,19 +722,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5297237007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5297237007"
   },
   {
-   "id": "ashby-zapier-7dd68291-3696-4fd0-a5d0-24ab73d22fff",
-   "company": "Zapier",
-   "title": "Sr. Manager, Analytics & Strategy",
-   "location": "NAMER; India; European Union; EMEA",
-   "posted": "2026-11-30",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/zapier/7dd68291-3696-4fd0-a5d0-24ab73d22fff",
-   "apply_url": "https://jobs.ashbyhq.com/zapier/7dd68291-3696-4fd0-a5d0-24ab73d22fff",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-zapier-7dd68291-3696-4fd0-a5d0-24ab73d22fff&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-zapier-7dd68291-3696-4fd0-a5d0-24ab73d22fff"
-  },
-  {
    "id": "greenhouse-stripe-8364864",
    "company": "Stripe",
    "title": "Legal Entity Controller",
@@ -709,19 +878,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8351615&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8351615"
   },
   {
-   "id": "greenhouse-purestorage-8212406",
-   "company": "Everpure (Pure Storage)",
-   "title": "Salesforce Developer",
-   "location": "Bangalore, India",
-   "posted": "2026-11-30",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-01",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8212406",
-   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8212406",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8212406&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8212406"
-  },
-  {
    "id": "greenhouse-purestorage-8418667",
    "company": "Everpure (Pure Storage)",
    "title": "Member of Technical Staff, Flash Blade (AI Infrastructure/Systems)",
@@ -800,19 +956,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-airwallex-cb8a7542-450b-4f2c-8721-9e48c0406c77&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-airwallex-cb8a7542-450b-4f2c-8721-9e48c0406c77"
   },
   {
-   "id": "greenhouse-zscaler-5306740007",
-   "company": "Zscaler",
-   "title": "Regional Sales Director - Commercial",
-   "location": "Bangalore, IND; Mumbai, IND; Mumbai, IND",
-   "posted": "2026-11-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5306740007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5306740007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5306740007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5306740007"
-  },
-  {
    "id": "greenhouse-twilio-8406761",
    "company": "Twilio",
    "title": "Personalized Support Engineer 2",
@@ -889,6 +1032,19 @@
    "url": "https://careers.roblox.com/jobs/8411870?gh_jid=8411870",
    "apply_url": "https://careers.roblox.com/jobs/8411870?gh_jid=8411870",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-roblox-8411870&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-roblox-8411870"
+  },
+  {
+   "id": "greenhouse-okta-8147075",
+   "company": "Okta",
+   "title": "Staff Software Engineer",
+   "location": "Bengaluru, India; Bengaluru",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8147075?gh_jid=8147075",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8147075&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8147075"
   },
   {
    "id": "greenhouse-okta-8420236",
@@ -1892,6 +2048,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7791383003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7791383003"
   },
   {
+   "id": "greenhouse-rubrik-8358790",
+   "company": "Rubrik",
+   "title": "Senior AI Engineer - Enterprise Agentic Systems",
+   "location": "Bangalore, India; Bangalore East, Bengaluru, Karnataka, India",
+   "posted": "2026-11-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8358790?gh_jid=8358790",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-rubrik-8358790&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-rubrik-8358790"
+  },
+  {
    "id": "greenhouse-tide-7719644003",
    "company": "Tide",
    "title": "Manager, Commercial Services, AML, UK/EU",
@@ -2594,17 +2763,17 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-roblox-8354724&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-roblox-8354724"
   },
   {
-   "id": "greenhouse-okta-8395428",
+   "id": "greenhouse-okta-8378013",
    "company": "Okta",
    "title": "Engineering Manager",
    "location": "Bengaluru",
    "posted": "2026-11-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://www.okta.com/company/careers/opportunity/8395428?gh_jid=8395428",
-   "apply_url": "https://www.okta.com/company/careers/opportunity/8395428?gh_jid=8395428",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8395428&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8395428"
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8378013?gh_jid=8378013",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8378013?gh_jid=8378013",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8378013&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8378013"
   },
   {
    "id": "lever-nium-6e01244b-2866-434e-b034-c21811b79e66",
@@ -2969,6 +3138,19 @@
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267720007",
    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5267720007",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5267720007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5267720007"
+  },
+  {
+   "id": "greenhouse-zscaler-5287169007",
+   "company": "Zscaler",
+   "title": "Sr. Staff Software Development Engineer",
+   "location": "Bangalore, IND",
+   "posted": "2026-11-15",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5287169007",
+   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5287169007",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5287169007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5287169007"
   },
   {
    "id": "greenhouse-wizinc-4728256006",
@@ -3465,6 +3647,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8358353&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8358353"
   },
   {
+   "id": "greenhouse-okta-8345577",
+   "company": "Okta",
+   "title": "Senior Software Engineer",
+   "location": "Bengaluru, India; Bengaluru",
+   "posted": "2026-11-11",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8345577?gh_jid=8345577",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8345577&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8345577"
+  },
+  {
    "id": "greenhouse-mongodb-8327106",
    "company": "MongoDB",
    "title": "Business Systems Analyst 3",
@@ -3634,19 +3829,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-chainguard-4728275006&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-chainguard-4728275006"
   },
   {
-   "id": "greenhouse-zscaler-5279066007",
-   "company": "Zscaler",
-   "title": "Staff Software Development Engineer",
-   "location": "Bangalore, IND",
-   "posted": "2026-11-09",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279066007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5279066007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5279066007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5279066007"
-  },
-  {
    "id": "greenhouse-vectranetworks-8336667",
    "company": "Vectra AI",
    "title": "Webflow Developer",
@@ -3675,7 +3857,7 @@
   {
    "id": "greenhouse-gitlab-8829837002",
    "company": "GitLab",
-   "title": "Senior Solutions Architect",
+   "title": "Senior Solutions Architect (Mumbai)",
    "location": "Remote, India; India",
    "posted": "2026-11-09",
    "posted_kind": "first_published",
@@ -3972,19 +4154,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=lever-veeva-ba351f4a-692d-4c01-a117-464b90456ef9&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=lever-veeva-ba351f4a-692d-4c01-a117-464b90456ef9"
   },
   {
-   "id": "greenhouse-twilio-8028473",
-   "company": "Twilio",
-   "title": "Technical Support Engineer 2",
-   "location": "Remote - India",
-   "posted": "2026-11-05",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-   "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8028473",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-twilio-8028473&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-twilio-8028473"
-  },
-  {
    "id": "greenhouse-twilio-8346263",
    "company": "Twilio",
    "title": "Phone Number specialist 1",
@@ -4035,19 +4204,6 @@
    "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5028342101",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-moniepoint-5028342101&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-moniepoint-5028342101"
-  },
-  {
-   "id": "greenhouse-binance-5025665101",
-   "company": "Binance",
-   "title": "Policy & Change Management Analyst - (12-Month Contract)",
-   "location": "Bahrain; India; United Arab Emirates; United Arab Emirates",
-   "posted": "2026-11-05",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-06",
-   "url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025665101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/binance/jobs/5025665101",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-binance-5025665101&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-binance-5025665101"
   },
   {
    "id": "greenhouse-zscaler-5279075007",
@@ -4113,19 +4269,6 @@
    "url": "https://job-boards.greenhouse.io/wrike/jobs/4741750005",
    "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4741750005",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-wrike-4741750005&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-wrike-4741750005"
-  },
-  {
-   "id": "greenhouse-toast-8284248",
-   "company": "Toast",
-   "title": "Staff Software Engineer",
-   "location": "Bangalore, India; Bengaluru, Karnataka, India",
-   "posted": "2026-11-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-20",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8284248",
-   "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8284248",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-toast-8284248&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-toast-8284248"
   },
   {
    "id": "greenhouse-tide-8032588003",
@@ -4440,23 +4583,10 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-8328355&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-8328355"
   },
   {
-   "id": "greenhouse-mongodb-8328316",
-   "company": "MongoDB",
-   "title": "Early Talent Recruiter",
-   "location": "Gurugram; Gurugram, Haryana, India",
-   "posted": "2026-11-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=8328316",
-   "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8328316",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-8328316&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-8328316"
-  },
-  {
    "id": "greenhouse-purestorage-8330285",
    "company": "Everpure (Pure Storage)",
    "title": "ServiceNow Platform Support",
-   "location": "Bangalore, India; India",
+   "location": "Bangalore, India",
    "posted": "2026-11-03",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -4534,7 +4664,7 @@
    "id": "greenhouse-zscaler-5271542007",
    "company": "Zscaler",
    "title": "Senior Product Designer, Design System",
-   "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND; Remote - India",
+   "location": "Bangalore, IND; Hyderabad, IND; Mohali, IND; Pune, IND; Bangalore, IND",
    "posted": "2026-11-02",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -4555,19 +4685,6 @@
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5267225007",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5267225007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5267225007"
-  },
-  {
-   "id": "greenhouse-twilio-8319388",
-   "company": "Twilio",
-   "title": "Principal Engineer (L5)",
-   "location": "Remote - India",
-   "posted": "2026-11-02",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8319388",
-   "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8319388",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-twilio-8319388&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-twilio-8319388"
   },
   {
    "id": "greenhouse-tide-8096229003",
@@ -5054,7 +5171,7 @@
    "id": "greenhouse-purestorage-8330271",
    "company": "Everpure (Pure Storage)",
    "title": "Staff AI Engineer, Agentic AI for Finance",
-   "location": "Bangalore, India; India",
+   "location": "Bangalore, India",
    "posted": "2026-10-29",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -5067,7 +5184,7 @@
    "id": "greenhouse-purestorage-8330273",
    "company": "Everpure (Pure Storage)",
    "title": "Senior AI Engineer, Agentic AI for Finance",
-   "location": "Bangalore, India; India",
+   "location": "Bangalore, India",
    "posted": "2026-10-29",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -5090,19 +5207,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5272058007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5272058007"
   },
   {
-   "id": "greenhouse-tide-8047176003",
-   "company": "Tide",
-   "title": "Head of Product, Credit Outcome",
-   "location": "India, Bengaluru; Hyderabad",
-   "posted": "2026-10-28",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
-   "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-8047176003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-8047176003"
-  },
-  {
    "id": "greenhouse-tide-8047177003",
    "company": "Tide",
    "title": "Head of Product, Credit Outcome",
@@ -5116,6 +5220,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-8047177003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-8047177003"
   },
   {
+   "id": "greenhouse-tide-8047176003",
+   "company": "Tide",
+   "title": "Head of Product, Credit Outcome",
+   "location": "India, Bengaluru; Hyderabad",
+   "posted": "2026-10-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
+   "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8047176003",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-8047176003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-8047176003"
+  },
+  {
    "id": "greenhouse-sumologic-8288761",
    "company": "Sumo Logic",
    "title": "Senior Site Reliability Engineer - I",
@@ -5127,19 +5244,6 @@
    "url": "https://job-boards.greenhouse.io/sumologic/jobs/8288761",
    "apply_url": "https://job-boards.greenhouse.io/sumologic/jobs/8288761",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-sumologic-8288761&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-sumologic-8288761"
-  },
-  {
-   "id": "ashby-snowflake-d8c4529f-6bf6-47b2-b2e9-fd40f57c1581",
-   "company": "Snowflake",
-   "title": "Senior Solutions Engineer",
-   "location": "IN-Pune",
-   "posted": "2026-10-28",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/snowflake/d8c4529f-6bf6-47b2-b2e9-fd40f57c1581",
-   "apply_url": "https://jobs.ashbyhq.com/snowflake/d8c4529f-6bf6-47b2-b2e9-fd40f57c1581",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-snowflake-d8c4529f-6bf6-47b2-b2e9-fd40f57c1581&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-snowflake-d8c4529f-6bf6-47b2-b2e9-fd40f57c1581"
   },
   {
    "id": "greenhouse-roblox-8330559",
@@ -5493,19 +5597,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-agoda-8326690&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-agoda-8326690"
   },
   {
-   "id": "greenhouse-zscaler-5268694007",
-   "company": "Zscaler",
-   "title": "Manager, Investor Relations & Strategic Finance",
-   "location": "Remote - India; Pune, IND",
-   "posted": "2026-10-26",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5268694007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5268694007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5268694007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5268694007"
-  },
-  {
    "id": "greenhouse-zscaler-5272056007",
    "company": "Zscaler",
    "title": "Account Executive - Majors",
@@ -5701,19 +5792,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-8042627003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-8042627003"
   },
   {
-   "id": "greenhouse-rubrik-8305308",
-   "company": "Rubrik",
-   "title": "Payroll Industrial Trainee",
-   "location": "Bangalore; Bangalore East, Bengaluru, Karnataka, India",
-   "posted": "2026-10-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8305308?gh_jid=8305308",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-rubrik-8305308&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-rubrik-8305308"
-  },
-  {
    "id": "greenhouse-five9-6234311004",
    "company": "Five9",
    "title": "Senior Workato Integration Engineer",
@@ -5725,6 +5803,32 @@
    "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6234311004",
    "apply_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6234311004",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-five9-6234311004&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-five9-6234311004"
+  },
+  {
+   "id": "greenhouse-flix-8914570002",
+   "company": "Flix",
+   "title": "Technical Support Engineer (IT Infrastructure) - Bangalore (m/f/d)",
+   "location": "Bangalore; Bengaluru, Karnataka, India",
+   "posted": "2026-10-24",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://flix.careers/job/8914570002?gh_jid=8914570002",
+   "apply_url": "https://flix.careers/job/8914570002?gh_jid=8914570002",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-flix-8914570002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-flix-8914570002"
+  },
+  {
+   "id": "greenhouse-flix-8914571002",
+   "company": "Flix",
+   "title": "Support Engineer - Bangalore (m/f/d)",
+   "location": "Bangalore; Bengaluru, Karnataka, India",
+   "posted": "2026-10-24",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://flix.careers/job/8914571002?gh_jid=8914571002",
+   "apply_url": "https://flix.careers/job/8914571002?gh_jid=8914571002",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-flix-8914571002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-flix-8914571002"
   },
   {
    "id": "greenhouse-sentinellabs-8039823003",
@@ -5857,19 +5961,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-roblox-8286666&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-roblox-8286666"
   },
   {
-   "id": "ashby-redis-551b3656-59af-4ee5-b511-c0fc01fdf524",
-   "company": "Redis",
-   "title": "Senior NetSuite Administrator",
-   "location": "India",
-   "posted": "2026-10-22",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/Redis/551b3656-59af-4ee5-b511-c0fc01fdf524",
-   "apply_url": "https://jobs.ashbyhq.com/Redis/551b3656-59af-4ee5-b511-c0fc01fdf524",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-redis-551b3656-59af-4ee5-b511-c0fc01fdf524&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-redis-551b3656-59af-4ee5-b511-c0fc01fdf524"
-  },
-  {
    "id": "greenhouse-five9-6231773004",
    "company": "Five9",
    "title": "Senior Workato Integration Engineer",
@@ -5985,19 +6076,6 @@
    "url": "https://www.sentinelone.com/jobs/?gh_jid=8033286003",
    "apply_url": "https://www.sentinelone.com/jobs/?gh_jid=8033286003",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-sentinellabs-8033286003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-sentinellabs-8033286003"
-  },
-  {
-   "id": "greenhouse-rubrik-8273808",
-   "company": "Rubrik",
-   "title": "Senior AI Engineer - Enterprise Agentic Systems",
-   "location": "Bangalore, India; Bangalore East, Bengaluru, Karnataka, India",
-   "posted": "2026-10-21",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-30",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8273808?gh_jid=8273808",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-rubrik-8273808&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-rubrik-8273808"
   },
   {
    "id": "greenhouse-okta-8288466",
@@ -6288,7 +6366,7 @@
   {
    "id": "greenhouse-mongodb-8274059",
    "company": "MongoDB",
-   "title": "Director of Global Security Operations",
+   "title": "Director of Global Security Engineering",
    "location": "Gurugram; Gurugram, Haryana, India",
    "posted": "2026-10-16",
    "posted_kind": "first_published",
@@ -6336,19 +6414,6 @@
    "url": "https://careers.airbnb.com/positions/8275755?gh_jid=8275755",
    "apply_url": "https://careers.airbnb.com/positions/8275755?gh_jid=8275755",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-airbnb-8275755&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-airbnb-8275755"
-  },
-  {
-   "id": "greenhouse-zscaler-5253927007",
-   "company": "Zscaler",
-   "title": "Sr. Staff Software Development Engineer",
-   "location": "Bangalore, IND",
-   "posted": "2026-10-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5253927007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5253927007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5253927007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5253927007"
   },
   {
    "id": "lever-veeva-5252c7ed-1285-4869-92cb-3509dd98a9ac",
@@ -6455,6 +6520,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-8264766&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-8264766"
   },
   {
+   "id": "greenhouse-gitlab-8867649002",
+   "company": "GitLab",
+   "title": "Threat Research Engineer",
+   "location": "Bangalore, India; India",
+   "posted": "2026-10-15",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+   "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8867649002",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-gitlab-8867649002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-gitlab-8867649002"
+  },
+  {
    "id": "greenhouse-gitlab-8878486002",
    "company": "GitLab",
    "title": "Senior Software Engineer, SSCS : Authentication",
@@ -6492,19 +6570,6 @@
    "url": "https://job-boards.greenhouse.io/commvault/jobs/5444436008",
    "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5444436008",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-commvault-5444436008&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-commvault-5444436008"
-  },
-  {
-   "id": "greenhouse-tide-8030448003",
-   "company": "Tide",
-   "title": "SAR Analyst, Fincrime Intelligence and Reporting, UK (6 month contract)",
-   "location": "India, Hyderabad; India",
-   "posted": "2026-10-14",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/8030448003",
-   "apply_url": "https://job-boards.greenhouse.io/tide/jobs/8030448003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-8030448003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-8030448003"
   },
   {
    "id": "greenhouse-tide-8030486003",
@@ -6700,6 +6765,19 @@
    "url": "https://www.fivetran.com/careers/job?gh_jid=7818366003",
    "apply_url": "https://www.fivetran.com/careers/job?gh_jid=7818366003",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-fivetran-7818366003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-fivetran-7818366003"
+  },
+  {
+   "id": "greenhouse-purestorage-8179437",
+   "company": "Everpure (Pure Storage)",
+   "title": "Senior Security Operations Engineer",
+   "location": "Bangalore, India",
+   "posted": "2026-10-13",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8179437",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8179437",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8179437&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8179437"
   },
   {
    "id": "greenhouse-toast-8259365",
@@ -7027,19 +7105,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-twilio-8258597&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-twilio-8258597"
   },
   {
-   "id": "greenhouse-twilio-8261279",
-   "company": "Twilio",
-   "title": "Onboarding Operations Specialist 1",
-   "location": "Remote - India",
-   "posted": "2026-10-08",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/twilio/jobs/8261279",
-   "apply_url": "https://job-boards.greenhouse.io/twilio/jobs/8261279",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-twilio-8261279&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-twilio-8261279"
-  },
-  {
    "id": "greenhouse-twilio-8258587",
    "company": "Twilio",
    "title": "Machine Learning Engineer (L3)",
@@ -7194,19 +7259,6 @@
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
    "apply_url": "https://job-boards.greenhouse.io/anthropic/jobs/5443882008",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-anthropic-5443882008&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-anthropic-5443882008"
-  },
-  {
-   "id": "ashby-snowflake-a5d35cfe-21f4-495a-9914-3267264477d5",
-   "company": "Snowflake",
-   "title": "Senior Statutory Accountant",
-   "location": "IN-Pune",
-   "posted": "2026-10-07",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/snowflake/a5d35cfe-21f4-495a-9914-3267264477d5",
-   "apply_url": "https://jobs.ashbyhq.com/snowflake/a5d35cfe-21f4-495a-9914-3267264477d5",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-snowflake-a5d35cfe-21f4-495a-9914-3267264477d5&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-snowflake-a5d35cfe-21f4-495a-9914-3267264477d5"
   },
   {
    "id": "greenhouse-payoneer-8239190",
@@ -7820,19 +7872,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-cognite-4995074101&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-cognite-4995074101"
   },
   {
-   "id": "greenhouse-zscaler-5242480007",
-   "company": "Zscaler",
-   "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
-   "location": "Bangalore, IND; Hyderabad, IND; Hyderabad, IND",
-   "posted": "2026-09-30",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5242480007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5242480007"
-  },
-  {
    "id": "greenhouse-zscaler-5242482007",
    "company": "Zscaler",
    "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
@@ -7844,6 +7883,19 @@
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5242482007",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5242482007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5242482007"
+  },
+  {
+   "id": "greenhouse-zscaler-5242480007",
+   "company": "Zscaler",
+   "title": "Staff Software Development Engineer - Java/Go + Distributed Systems",
+   "location": "Bangalore, IND; Hyderabad, IND; Hyderabad, IND",
+   "posted": "2026-09-30",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
+   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5242480007",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5242480007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5242480007"
   },
   {
    "id": "greenhouse-zscaler-5245755007",
@@ -7909,19 +7961,6 @@
    "url": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
    "apply_url": "https://www.payoneer.com/careers/position/8211155/?gh_jid=8211155",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-payoneer-8211155&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-payoneer-8211155"
-  },
-  {
-   "id": "greenhouse-okta-8236504",
-   "company": "Okta",
-   "title": "Staff Software Engineer",
-   "location": "Bengaluru, India; Bengaluru",
-   "posted": "2026-09-30",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504",
-   "apply_url": "https://www.okta.com/company/careers/opportunity/8236504?gh_jid=8236504",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8236504&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8236504"
   },
   {
    "id": "greenhouse-okta-8242975",
@@ -8327,17 +8366,17 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-gleanwork-4737533005&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-gleanwork-4737533005"
   },
   {
-   "id": "greenhouse-purestorage-8207176",
+   "id": "greenhouse-purestorage-8207184",
    "company": "Everpure (Pure Storage)",
    "title": "Member of Technical Staff, Kernel",
    "location": "Bangalore, India; Office - India (Bangalore - Prestige Dynasty Phase 2)",
    "posted": "2026-09-28",
    "posted_kind": "first_published",
    "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8207176",
-   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8207176",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8207176&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8207176"
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8207184",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8207184",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8207184&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8207184"
   },
   {
    "id": "greenhouse-purestorage-8210205",
@@ -8535,17 +8574,17 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5239087007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5239087007"
   },
   {
-   "id": "greenhouse-toast-8230535",
-   "company": "Toast",
-   "title": "Senior Software Engineer, AI Agent & Experience Team",
-   "location": "Bengaluru, Karnataka, India",
+   "id": "greenhouse-zscaler-5224804007",
+   "company": "Zscaler",
+   "title": "Staff Software Development Engineer",
+   "location": "Bangalore, IND",
    "posted": "2026-09-24",
    "posted_kind": "first_published",
    "ats": "greenhouse",
-   "first_seen": "2026-11-25",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=8230535",
-   "apply_url": "https://careers.toasttab.com/jobs?gh_jid=8230535",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-toast-8230535&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-toast-8230535"
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5224804007",
+   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5224804007",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5224804007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5224804007"
   },
   {
    "id": "greenhouse-okta-8229910",
@@ -9172,6 +9211,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-gleanwork-4734989005&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-gleanwork-4734989005"
   },
   {
+   "id": "greenhouse-purestorage-8210473",
+   "company": "Everpure (Pure Storage)",
+   "title": "Salesforce Developer",
+   "location": "Bangalore, India",
+   "posted": "2026-09-17",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8210473",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8210473",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-purestorage-8210473&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-purestorage-8210473"
+  },
+  {
    "id": "greenhouse-purestorage-8169046",
    "company": "Everpure (Pure Storage)",
    "title": "MTS - Performance Engineering",
@@ -9209,19 +9261,6 @@
    "url": "https://careers.appsflyer.com/jobs/position/8816027002?gh_jid=8816027002",
    "apply_url": "https://careers.appsflyer.com/jobs/position/8816027002?gh_jid=8816027002",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-appsflyer-8816027002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-appsflyer-8816027002"
-  },
-  {
-   "id": "greenhouse-zscaler-5227661007",
-   "company": "Zscaler",
-   "title": "Technical Success Manager, SecOps",
-   "location": "Bangalore, IND; Bangalore, IND; Bangalore, IND",
-   "posted": "2026-09-16",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5227661007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5227661007",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5227661007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5227661007"
   },
   {
    "id": "greenhouse-wizinc-4712673006",
@@ -9278,7 +9317,7 @@
   {
    "id": "greenhouse-purestorage-8179433",
    "company": "Everpure (Pure Storage)",
-   "title": "Senior Security Operations Engineer",
+   "title": "Security Operations Engineer",
    "location": "Bangalore, India",
    "posted": "2026-09-16",
    "posted_kind": "first_published",
@@ -10085,7 +10124,7 @@
    "id": "greenhouse-gitlab-8775136002",
    "company": "GitLab",
    "title": "Staff Backend Engineer, India",
-   "location": "Bangalore, India",
+   "location": "Bangalore, India; India",
    "posted": "2026-09-02",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -10098,7 +10137,7 @@
    "id": "greenhouse-gitlab-8775507002",
    "company": "GitLab",
    "title": "Intermediate Backend Engineer, India",
-   "location": "Bangalore, India",
+   "location": "Bangalore, India; India",
    "posted": "2026-09-02",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -10119,19 +10158,6 @@
    "url": "https://job-boards.greenhouse.io/commvault/jobs/5347807008",
    "apply_url": "https://job-boards.greenhouse.io/commvault/jobs/5347807008",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-commvault-5347807008&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-commvault-5347807008"
-  },
-  {
-   "id": "greenhouse-celonis-7828623003",
-   "company": "Celonis",
-   "title": "IT Service Engineer",
-   "location": "Bangalore, India",
-   "posted": "2026-09-02",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7828623003?gh_jid=7828623003",
-   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7828623003?gh_jid=7828623003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7828623003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7828623003"
   },
   {
    "id": "greenhouse-zscaler-5177389007",
@@ -10524,6 +10550,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-payoneer-8131892&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-payoneer-8131892"
   },
   {
+   "id": "greenhouse-okta-8130056",
+   "company": "Okta",
+   "title": "Staff DevSecOps Engineer, Enterprise Technology",
+   "location": "Bengaluru",
+   "posted": "2026-08-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/8130056?gh_jid=8130056",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8130056&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8130056"
+  },
+  {
    "id": "greenhouse-fivetran-7868591003",
    "company": "Fivetran",
    "title": "Senior Software Development Engineer in Test, Database Automation",
@@ -10784,19 +10823,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8128431&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8128431"
   },
   {
-   "id": "greenhouse-okta-8124367",
-   "company": "Okta",
-   "title": "Manager, Engineering",
-   "location": "Bengaluru, India; Bengaluru",
-   "posted": "2026-08-14",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://www.okta.com/company/careers/opportunity/8124367?gh_jid=8124367",
-   "apply_url": "https://www.okta.com/company/careers/opportunity/8124367?gh_jid=8124367",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8124367&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8124367"
-  },
-  {
    "id": "greenhouse-mongodb-8094387",
    "company": "MongoDB",
    "title": "Senior Engineer - GTM Tech",
@@ -10813,7 +10839,7 @@
    "id": "greenhouse-gitlab-8716143002",
    "company": "GitLab",
    "title": "Senior Backend Engineer, India",
-   "location": "Bangalore, India",
+   "location": "Bangalore, India; India",
    "posted": "2026-08-14",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -10834,19 +10860,6 @@
    "url": "https://job-boards.greenhouse.io/celonis/jobs/7853245003?gh_jid=7853245003",
    "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7853245003?gh_jid=7853245003",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7853245003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7853245003"
-  },
-  {
-   "id": "greenhouse-tide-7834726003",
-   "company": "Tide",
-   "title": "Manager, Analytics, Fraud, UK",
-   "location": "Bulgaria; Hyderabad",
-   "posted": "2026-08-13",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/7834726003",
-   "apply_url": "https://job-boards.greenhouse.io/tide/jobs/7834726003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-7834726003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-7834726003"
   },
   {
    "id": "greenhouse-payoneer-8119225",
@@ -10925,6 +10938,32 @@
    "url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4949946101",
    "apply_url": "https://job-boards.eu.greenhouse.io/cognite/jobs/4949946101",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-cognite-4949946101&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-cognite-4949946101"
+  },
+  {
+   "id": "greenhouse-appsflyer-8699042002",
+   "company": "AppsFlyer",
+   "title": "Associate Support Engineer",
+   "location": "Bangalore",
+   "posted": "2026-08-12",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://careers.appsflyer.com/jobs/position/8699042002?gh_jid=8699042002",
+   "apply_url": "https://careers.appsflyer.com/jobs/position/8699042002?gh_jid=8699042002",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-appsflyer-8699042002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-appsflyer-8699042002"
+  },
+  {
+   "id": "greenhouse-sumologic-8109723",
+   "company": "Sumo Logic",
+   "title": "Staff Software Engineer - Testing & Automation",
+   "location": "Noida, Uttar Pradesh, India",
+   "posted": "2026-08-11",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/sumologic/jobs/8109723",
+   "apply_url": "https://job-boards.greenhouse.io/sumologic/jobs/8109723",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-sumologic-8109723&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-sumologic-8109723"
   },
   {
    "id": "greenhouse-stripe-8042913",
@@ -11263,19 +11302,6 @@
    "url": "https://jobs.ashbyhq.com/temporal/59a58e6a-d082-4b85-98f6-8dd069e26ae4",
    "apply_url": "https://jobs.ashbyhq.com/temporal/59a58e6a-d082-4b85-98f6-8dd069e26ae4",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=ashby-temporal-59a58e6a-d082-4b85-98f6-8dd069e26ae4&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=ashby-temporal-59a58e6a-d082-4b85-98f6-8dd069e26ae4"
-  },
-  {
-   "id": "greenhouse-okta-8039085",
-   "company": "Okta",
-   "title": "Senior Software Engineer",
-   "location": "Bengaluru, India; Bengaluru",
-   "posted": "2026-08-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-01",
-   "url": "https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085",
-   "apply_url": "https://www.okta.com/company/careers/opportunity/8039085?gh_jid=8039085",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-8039085&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-8039085"
   },
   {
    "id": "greenhouse-databricks-8644000002",
@@ -11746,19 +11772,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-abnormalsecurity-7806743003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-abnormalsecurity-7806743003"
   },
   {
-   "id": "greenhouse-stripe-7962437",
-   "company": "Stripe",
-   "title": "Social Media, Customer Support Associate",
-   "location": "Bengaluru; India Locations",
-   "posted": "2026-07-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://stripe.com/jobs/search?gh_jid=7962437",
-   "apply_url": "https://stripe.com/jobs/search?gh_jid=7962437",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-stripe-7962437&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-stripe-7962437"
-  },
-  {
    "id": "greenhouse-mongodb-8008794",
    "company": "MongoDB",
    "title": "Senior Salesforce Developer",
@@ -11770,6 +11783,19 @@
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8008794",
    "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=8008794",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-8008794&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-8008794"
+  },
+  {
+   "id": "greenhouse-agoda-8063904",
+   "company": "Agoda",
+   "title": "Backend Lead Software Engineer (Level 5) | Gurugram based",
+   "location": "Gurugram",
+   "posted": "2026-07-14",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/agoda/jobs/8063904",
+   "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/8063904",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-agoda-8063904&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-agoda-8063904"
   },
   {
    "id": "ashby-temporal-db6c81bf-1af3-4792-9473-1a8ee4518a06",
@@ -11835,6 +11861,19 @@
    "url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8059161",
    "apply_url": "https://www.netskope.com/company/careers/open-positions/?gh_jid=8059161",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-netskope-8059161&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-netskope-8059161"
+  },
+  {
+   "id": "greenhouse-stripe-8053011",
+   "company": "Stripe",
+   "title": "Operations Manager, Stripe Delivery Centre",
+   "location": "Bengaluru; India Locations",
+   "posted": "2026-07-10",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://stripe.com/jobs/search?gh_jid=8053011",
+   "apply_url": "https://stripe.com/jobs/search?gh_jid=8053011",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-stripe-8053011&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-stripe-8053011"
   },
   {
    "id": "greenhouse-purestorage-8023892",
@@ -11969,7 +12008,7 @@
   {
    "id": "greenhouse-celonis-7635190003",
    "company": "Celonis",
-   "title": "Senior Applied Value Engineer- CPGR/CMT-NAM",
+   "title": "Senior Applied Value Engineer- CPGR-NAM",
    "location": "Bangalore, India",
    "posted": "2026-07-03",
    "posted_kind": "first_published",
@@ -12173,19 +12212,6 @@
    "url": "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187",
    "apply_url": "https://www.coinbase.com/careers/positions/7985187?gh_jid=7985187",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-coinbase-7985187&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-coinbase-7985187"
-  },
-  {
-   "id": "greenhouse-abnormalsecurity-7774637003",
-   "company": "Abnormal Security",
-   "title": "Software Engineer II - ADEX",
-   "location": "Hybrid - Bangalore, India",
-   "posted": "2026-06-22",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-17",
-   "url": "https://abnormal.ai/careers/jobs/7774637003?gh_jid=7774637003",
-   "apply_url": "https://abnormal.ai/careers/jobs/7774637003?gh_jid=7774637003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-abnormalsecurity-7774637003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-abnormalsecurity-7774637003"
   },
   {
    "id": "greenhouse-zscaler-5167455007",
@@ -12398,8 +12424,8 @@
   {
    "id": "greenhouse-sentinellabs-7763249003",
    "company": "SentinelOne",
-   "title": "Staff Software Engineer - (Bangalore/Noida Hybrid Model)",
-   "location": "Bengaluru, Karnataka, India; Noida; India",
+   "title": "Staff Software Engineer - (Bangalore- Hybrid Model)",
+   "location": "Bengaluru, Karnataka, India; India",
    "posted": "2026-06-10",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -12568,7 +12594,7 @@
    "id": "greenhouse-okta-7960157",
    "company": "Okta",
    "title": "People Operations Specialist",
-   "location": "Bengaluru, India; Bengaluru",
+   "location": "Bengaluru",
    "posted": "2026-05-28",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -12745,19 +12771,6 @@
    "url": "https://job-boards.greenhouse.io/zscaler/jobs/5108046007",
    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5108046007",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-zscaler-5108046007&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-zscaler-5108046007"
-  },
-  {
-   "id": "greenhouse-okta-7849955",
-   "company": "Okta",
-   "title": "Principal Software Engineer",
-   "location": "Bengaluru, India; Bengaluru",
-   "posted": "2026-05-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955",
-   "apply_url": "https://www.okta.com/company/careers/opportunity/7849955?gh_jid=7849955",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-7849955&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-7849955"
   },
   {
    "id": "greenhouse-zscaler-5123489007",
@@ -12955,19 +12968,6 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=lever-veeva-7d73096c-52c2-4709-8c2a-c3cd58752a0c&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=lever-veeva-7d73096c-52c2-4709-8c2a-c3cd58752a0c"
   },
   {
-   "id": "greenhouse-toast-7791886",
-   "company": "Toast",
-   "title": "Staff Software Engineer, Android",
-   "location": "Bangalore, India; Bengaluru, Karnataka, India",
-   "posted": "2026-04-14",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-30",
-   "url": "https://careers.toasttab.com/jobs?gh_jid=7791886",
-   "apply_url": "https://careers.toasttab.com/jobs?gh_jid=7791886",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-toast-7791886&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-toast-7791886"
-  },
-  {
    "id": "greenhouse-databricks-8477547002",
    "company": "Databricks",
    "title": "Sales Specialist - Lakebase",
@@ -13072,6 +13072,19 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-7765038&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-7765038"
   },
   {
+   "id": "greenhouse-okta-7741663",
+   "company": "Okta",
+   "title": "Principal Software Engineer",
+   "location": "Bengaluru, India; Bengaluru",
+   "posted": "2026-03-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663",
+   "apply_url": "https://www.okta.com/company/careers/opportunity/7741663?gh_jid=7741663",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-7741663&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-7741663"
+  },
+  {
    "id": "greenhouse-gitlab-8478405002",
    "company": "GitLab",
    "title": "Engineering Manager, SSCS: Supply Chain",
@@ -13085,22 +13098,9 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-gitlab-8478405002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-gitlab-8478405002"
   },
   {
-   "id": "greenhouse-celonis-7635158003",
-   "company": "Celonis",
-   "title": "Senior Applied Value Engineer -CPGR/CMT - NAM",
-   "location": "Bangalore, India",
-   "posted": "2026-03-26",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-11",
-   "url": "https://job-boards.greenhouse.io/celonis/jobs/7635158003?gh_jid=7635158003",
-   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7635158003?gh_jid=7635158003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7635158003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7635158003"
-  },
-  {
    "id": "greenhouse-celonis-7635342003",
    "company": "Celonis",
-   "title": "Senior Applied Value Engineer -CPGR / CMT - NAM",
+   "title": "Senior Applied Value Engineer -CPG - NAM",
    "location": "Bangalore, India",
    "posted": "2026-03-26",
    "posted_kind": "first_published",
@@ -13111,9 +13111,22 @@
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7635342003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7635342003"
   },
   {
+   "id": "greenhouse-celonis-7635158003",
+   "company": "Celonis",
+   "title": "Senior Applied Value Engineer -CMT - NAM",
+   "location": "Bangalore, India",
+   "posted": "2026-03-26",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-11",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/7635158003?gh_jid=7635158003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/7635158003?gh_jid=7635158003",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-celonis-7635158003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-celonis-7635158003"
+  },
+  {
    "id": "greenhouse-celonis-7635174003",
    "company": "Celonis",
-   "title": "Lead Applied Value Engineer - CPGR /CMT -NAM",
+   "title": "Lead Applied Value Engineer -CMT -NAM",
    "location": "Bangalore, India",
    "posted": "2026-03-26",
    "posted_kind": "first_published",
@@ -13174,6 +13187,19 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8462811002",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-databricks-8462811002&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-databricks-8462811002"
+  },
+  {
+   "id": "greenhouse-agoda-7737436",
+   "company": "Agoda",
+   "title": "Agoda Tech - Software Engineering & Engineering Management roles (Sushmi)",
+   "location": "Bangkok, Gurgaon, Singapore",
+   "posted": "2026-03-20",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-04",
+   "url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
+   "apply_url": "https://job-boards.greenhouse.io/agoda/jobs/7737436",
+   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-agoda-7737436&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-agoda-7737436"
   },
   {
    "id": "greenhouse-rubrik-7715043",
@@ -13239,19 +13265,6 @@
    "url": "https://abnormal.ai/careers/jobs/7655895003?gh_jid=7655895003",
    "apply_url": "https://abnormal.ai/careers/jobs/7655895003?gh_jid=7655895003",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-abnormalsecurity-7655895003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-abnormalsecurity-7655895003"
-  },
-  {
-   "id": "greenhouse-tide-7655326003",
-   "company": "Tide",
-   "title": "Manager, Analytics, Fraud, UK",
-   "location": "India, Hyderabad; Hyderabad",
-   "posted": "2026-03-06",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-16",
-   "url": "https://job-boards.greenhouse.io/tide/jobs/7655326003",
-   "apply_url": "https://job-boards.greenhouse.io/tide/jobs/7655326003",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-tide-7655326003&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-tide-7655326003"
   },
   {
    "id": "greenhouse-abnormalsecurity-7602802003",
@@ -13421,19 +13434,6 @@
    "url": "https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312",
    "apply_url": "https://www.okta.com/company/careers/opportunity/7599312?gh_jid=7599312",
    "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-okta-7599312&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-okta-7599312"
-  },
-  {
-   "id": "greenhouse-mongodb-7590587",
-   "company": "MongoDB",
-   "title": "Staff Engineer, Atlas Agent Engine",
-   "location": "Gurugram; Gurugram, Haryana, India",
-   "posted": "2026-02-05",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://www.mongodb.com/careers/job/?gh_jid=7590587",
-   "apply_url": "https://www.mongodb.com/careers/job/?gh_jid=7590587",
-   "fill_url": "https://jobalfred.com/go/?list=india-gcc&job=greenhouse-mongodb-7590587&utm_source=github&utm_medium=job_list&utm_campaign=india_gcc&utm_content=greenhouse-mongodb-7590587"
   },
   {
    "id": "greenhouse-bitgo-8397753002",
