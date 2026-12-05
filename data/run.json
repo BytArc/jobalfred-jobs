@@ -1,8 +1,9 @@
 {
- "built": "2026-12-04T05:56:02+00:00",
+ "built": "2026-12-05T14:20:32+00:00",
  "boards": 228,
  "requests": 228,
  "boards_gone": [
+  "greenhouse/abnormalsecurity",
   "ashby/farfetch",
   "greenhouse/getyourguide",
   "greenhouse/parloa"
@@ -10,30 +11,30 @@
  "boards_failed": [],
  "lists": {
   "india-gcc": {
-   "open": 1056,
-   "added": 33,
-   "removed_closed": 33,
+   "open": 1053,
+   "added": 48,
+   "removed_closed": 51,
    "carried_after_fetch_error": 0,
-   "companies": 82
+   "companies": 81
   },
   "remote-eu": {
-   "open": 1107,
-   "added": 40,
-   "removed_closed": 20,
+   "open": 1090,
+   "added": 29,
+   "removed_closed": 46,
    "carried_after_fetch_error": 0,
-   "companies": 102
+   "companies": 101
   },
   "portugal": {
    "open": 320,
-   "added": 7,
-   "removed_closed": 11,
+   "added": 12,
+   "removed_closed": 12,
    "carried_after_fetch_error": 0,
    "companies": 35
   },
   "eu-visa-sponsorship": {
-   "open": 44,
-   "added": 0,
-   "removed_closed": 1,
+   "open": 48,
+   "added": 4,
+   "removed_closed": 0,
    "carried_after_fetch_error": 0,
    "companies": 2,
    "conditional_not_counted": 22
