@@ -1,7 +1,7 @@
 {
  "list": "remote-eu",
  "title": "Remote roles in the EU",
- "built": "2026-12-05T14:20:32+00:00",
+ "built": "2026-12-06T14:23:53+00:00",
  "count": 1090,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
@@ -273,20 +273,6 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-affirm-8218346003",
-   "company": "Affirm",
-   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
-   "location": "Remote Poland; Remote Spain",
-   "posted": "2026-12-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218346003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218346003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-8218344003",
    "company": "Affirm",
    "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
@@ -299,6 +285,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218344003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218344003",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-affirm-8218346003",
+   "company": "Affirm",
+   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+   "location": "Remote Poland; Remote Spain",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218346003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218346003",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-zscaler-5312757007",
@@ -1463,6 +1463,20 @@
    "scope": "EMEA"
   },
   {
+   "id": "greenhouse-databricks-8967226002",
+   "company": "Databricks",
+   "title": "Solutions Architect, CustomerLake",
+   "location": "Paris, France; Remote - United Kingdom",
+   "posted": "2026-12-01",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-01",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8967226002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8967226002",
+   "scope": "France"
+  },
+  {
    "id": "greenhouse-databricks-8967229002",
    "company": "Databricks",
    "title": "Solutions Architect, CustomerLake",
@@ -1489,20 +1503,6 @@
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967232002",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8967232002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8967232002",
    "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-databricks-8967226002",
-   "company": "Databricks",
-   "title": "Solutions Architect, CustomerLake",
-   "location": "Paris, France; Remote - United Kingdom",
-   "posted": "2026-12-01",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-01",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8967226002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8967226002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8967226002",
-   "scope": "France"
   },
   {
    "id": "greenhouse-coinbase-8434534",
@@ -2105,6 +2105,20 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5053565101",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-feverup-5053565101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-feverup-5053565101",
    "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-feverup-5052787101",
+   "company": "Fever",
+   "title": "Customer Service Agent: Korean (00:00 am- 8:00am)",
+   "location": "Remote Spain",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-06",
+   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5052787101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5052787101",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-feverup-5052787101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-feverup-5052787101",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-cloudflare-8414193",
@@ -3507,18 +3521,18 @@
    "scope": "Ireland"
   },
   {
-   "id": "greenhouse-neo4j-4730834006",
+   "id": "greenhouse-neo4j-4730836006",
    "company": "Neo4j",
    "title": "Tech Lead, Backend - GraphAware Hume",
-   "location": "Lecce, Italy; Remote: Italy; Remote-EMEA",
+   "location": "London; Remote-EMEA",
    "posted": "2026-11-19",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-19",
-   "url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
-   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730834006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730834006",
-   "scope": "Italy"
+   "url": "https://boards.greenhouse.io/neo4j/jobs/4730836006?gh_jid=4730836006",
+   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730836006?gh_jid=4730836006",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730836006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730836006",
+   "scope": "EMEA"
   },
   {
    "id": "greenhouse-neo4j-4730835006",
@@ -3535,18 +3549,18 @@
    "scope": "EMEA"
   },
   {
-   "id": "greenhouse-neo4j-4730836006",
+   "id": "greenhouse-neo4j-4730834006",
    "company": "Neo4j",
    "title": "Tech Lead, Backend - GraphAware Hume",
-   "location": "London; Remote-EMEA",
+   "location": "Lecce, Italy; Remote: Italy; Remote-EMEA",
    "posted": "2026-11-19",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-19",
-   "url": "https://boards.greenhouse.io/neo4j/jobs/4730836006?gh_jid=4730836006",
-   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730836006?gh_jid=4730836006",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730836006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730836006",
-   "scope": "EMEA"
+   "url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
+   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730834006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730834006",
+   "scope": "Italy"
   },
   {
    "id": "ashby-n8n-fe05c209-8069-4a88-aeba-8da23488cd30",
@@ -3745,20 +3759,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-databricks-8948868002",
-   "company": "Databricks",
-   "title": "Senior Manager, AI Forward Deployed Engineering",
-   "location": "Stockholm, Sweden; Remote - Spain",
-   "posted": "2026-11-19",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8948868002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8948868002",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-databricks-8948870002",
    "company": "Databricks",
    "title": "Senior Manager, AI Forward Deployed Engineering",
@@ -3770,6 +3770,20 @@
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002",
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948870002",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8948870002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8948870002",
+   "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-databricks-8948868002",
+   "company": "Databricks",
+   "title": "Senior Manager, AI Forward Deployed Engineering",
+   "location": "Stockholm, Sweden; Remote - Spain",
+   "posted": "2026-11-19",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8948868002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8948868002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8948868002",
    "scope": "Spain"
   },
   {
@@ -4109,20 +4123,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-feverup-5041614101",
-   "company": "Fever",
-   "title": "Customer Service Agent: Korean (00:00 am- 8:00am)",
-   "location": "Remote Spain",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5041614101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/feverup/jobs/5041614101",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-feverup-5041614101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-feverup-5041614101",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-purestorage-8398724",
    "company": "Everpure (Pure Storage)",
    "title": "Territory Account Executive - BW/Hessen",
@@ -4193,6 +4193,20 @@
    "scope": "Europe"
   },
   {
+   "id": "greenhouse-affirm-8201566003",
+   "company": "Affirm",
+   "title": "Software Engineer II, Backend",
+   "location": "Remote UK; Remote Poland; Remote Spain",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-18",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8201566003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8201566003",
+   "scope": "Poland"
+  },
+  {
    "id": "greenhouse-affirm-8197317003",
    "company": "Affirm",
    "title": "Software Engineer II, Backend",
@@ -4218,20 +4232,6 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8197315003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8197315003",
-   "scope": "Poland"
-  },
-  {
-   "id": "greenhouse-affirm-8201566003",
-   "company": "Affirm",
-   "title": "Software Engineer II, Backend",
-   "location": "Remote UK; Remote Poland; Remote Spain",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8201566003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8201566003",
    "scope": "Poland"
   },
   {
@@ -7693,20 +7693,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-affirm-8040394003",
-   "company": "Affirm",
-   "title": "Software Engineer II, Fullstack (Repayment UX)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-10-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040394003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040394003",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-affirm-8040392003",
    "company": "Affirm",
    "title": "Software Engineer II, Fullstack (Repayment UX)",
@@ -7719,6 +7705,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040392003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040392003",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-8040394003",
+   "company": "Affirm",
+   "title": "Software Engineer II, Fullstack (Repayment UX)",
+   "location": "Remote Spain; Remote Poland",
+   "posted": "2026-10-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040394003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040394003",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-affirm-8040380003",
@@ -7791,20 +7791,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-affirm-8041423003",
-   "company": "Affirm",
-   "title": "Manager, Machine Learning Engineering, Checkout",
-   "location": "Remote Poland; Remote Spain; Remote UK",
-   "posted": "2026-10-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8041423003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8041423003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-8013440003",
    "company": "Affirm",
    "title": "Manager, Machine Learning Engineering, Checkout",
@@ -7816,6 +7802,20 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8013440003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8013440003",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-8041423003",
+   "company": "Affirm",
+   "title": "Manager, Machine Learning Engineering, Checkout",
+   "location": "Remote Poland; Remote Spain; Remote UK",
+   "posted": "2026-10-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8041423003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8041423003",
    "scope": "Poland"
   },
   {
@@ -9149,20 +9149,6 @@
    "scope": "Italy"
   },
   {
-   "id": "greenhouse-affirm-8034651003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Comms Core)",
-   "location": "Remote Poland; Remote Spain",
-   "posted": "2026-10-19",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8034651003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8034651003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-8034649003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Backend (Comms Core)",
@@ -9175,6 +9161,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8034649003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8034649003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8034649003",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-affirm-8034651003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Backend (Comms Core)",
+   "location": "Remote Poland; Remote Spain",
+   "posted": "2026-10-19",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8034651003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8034651003",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-pingidentity-8857282002",
@@ -9331,6 +9331,20 @@
    "scope": "Portugal"
   },
   {
+   "id": "greenhouse-databricks-8892968002",
+   "company": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - Sweden; London, United Kingdom",
+   "posted": "2026-10-15",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892968002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892968002",
+   "scope": "Sweden"
+  },
+  {
    "id": "greenhouse-databricks-8892970002",
    "company": "Databricks",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -9357,20 +9371,6 @@
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892971002",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892971002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892971002",
    "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-databricks-8892968002",
-   "company": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - Sweden; London, United Kingdom",
-   "posted": "2026-10-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892968002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892968002",
-   "scope": "Sweden"
   },
   {
    "id": "ashby-cohere-f74933db-e97f-41c9-97ab-daa57880a12b",
@@ -12229,6 +12229,20 @@
    "scope": "Poland"
   },
   {
+   "id": "greenhouse-affirm-7931494003",
+   "company": "Affirm",
+   "title": "Staff Software Engineer, Backend (Identity International)",
+   "location": "Remote Spain; Remote Poland; Remote UK",
+   "posted": "2026-08-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931494003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931494003",
+   "scope": "Spain"
+  },
+  {
    "id": "greenhouse-affirm-7979134003",
    "company": "Affirm",
    "title": "Staff Software Engineer, Backend (Identity International)",
@@ -12255,20 +12269,6 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931496003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931496003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931496003",
    "scope": "Poland"
-  },
-  {
-   "id": "greenhouse-affirm-7931494003",
-   "company": "Affirm",
-   "title": "Staff Software Engineer, Backend (Identity International)",
-   "location": "Remote Spain; Remote Poland; Remote UK",
-   "posted": "2026-08-28",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931494003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931494003",
-   "scope": "Spain"
   },
   {
    "id": "lever-veeva-69d4d6bc-966c-45d6-a6da-a4d4caa58398",
@@ -12621,20 +12621,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-databricks-8720254002",
-   "company": "Databricks",
-   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "location": "Milan, Italy; Remote - France",
-   "posted": "2026-08-17",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8720254002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8720254002",
-   "scope": "France"
-  },
-  {
    "id": "greenhouse-databricks-8720253002",
    "company": "Databricks",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
@@ -12649,17 +12635,31 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-databricks-8720251002",
+   "id": "greenhouse-databricks-8704938002",
    "company": "Databricks",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "location": "Paris, France; Remote - France",
+   "location": "London, United Kingdom; Remote - France",
    "posted": "2026-08-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8720251002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8720251002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8704938002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8704938002",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-databricks-8720254002",
+   "company": "Databricks",
+   "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
+   "location": "Milan, Italy; Remote - France",
+   "posted": "2026-08-17",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720254002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8720254002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8720254002",
    "scope": "France"
   },
   {
@@ -12677,17 +12677,17 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-databricks-8704938002",
+   "id": "greenhouse-databricks-8720251002",
    "company": "Databricks",
    "title": "Senior Solutions Architect (EDW Enterprise Data Warehouse Migrations)",
-   "location": "London, United Kingdom; Remote - France",
+   "location": "Paris, France; Remote - France",
    "posted": "2026-08-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8704938002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8704938002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8704938002",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8720251002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8720251002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8720251002",
    "scope": "France"
   },
   {
@@ -12999,20 +12999,6 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-affirm-7820448003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
-   "location": "Remote Poland; Remote Spain",
-   "posted": "2026-08-05",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820448003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820448003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-7820446003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -13025,6 +13011,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820446003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820446003",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-affirm-7820448003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
+   "location": "Remote Poland; Remote Spain",
+   "posted": "2026-08-05",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820448003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820448003",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-moniepoint-4944062101",
@@ -13517,20 +13517,6 @@
    "scope": "Denmark"
   },
   {
-   "id": "greenhouse-affirm-7801373003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Identity International)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-07-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7801373003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7801373003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7801373003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7801373003",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-affirm-7801371003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Backend (Identity International)",
@@ -13545,17 +13531,17 @@
    "scope": "Poland"
   },
   {
-   "id": "greenhouse-affirm-7799935003",
+   "id": "greenhouse-affirm-7801373003",
    "company": "Affirm",
-   "title": "Senior Software Engineer, Mobile (Repayment UX)",
+   "title": "Senior Software Engineer, Backend (Identity International)",
    "location": "Remote Spain; Remote Poland",
-   "posted": "2026-07-14",
+   "posted": "2026-07-15",
    "posted_kind": "first_published",
    "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799935003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799935003",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7801373003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7801373003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7801373003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7801373003",
    "scope": "Spain"
   },
   {
@@ -13571,6 +13557,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799933003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799933003",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-7799935003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Mobile (Repayment UX)",
+   "location": "Remote Spain; Remote Poland",
+   "posted": "2026-07-14",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799935003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799935003",
+   "scope": "Spain"
   },
   {
    "id": "ashby-elevenlabs-0dbfbe3e-7218-4045-ba78-28b0d2e5ab6d",

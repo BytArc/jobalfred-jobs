@@ -1,7 +1,7 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-05T14:20:32+00:00",
+ "built": "2026-12-06T14:23:53+00:00",
  "count": 320,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
@@ -85,19 +85,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446116&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446116"
   },
   {
-   "id": "greenhouse-elastic-8446123",
-   "company": "Elastic",
-   "title": "Full Stack Engineer II - Observability",
-   "location": "Greece; Portugal",
-   "posted": "2026-12-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
-  },
-  {
    "id": "greenhouse-elastic-8446124",
    "company": "Elastic",
    "title": "Full Stack Engineer II - Observability",
@@ -122,6 +109,19 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
    "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
+  },
+  {
+   "id": "greenhouse-elastic-8446123",
+   "company": "Elastic",
+   "title": "Full Stack Engineer II - Observability",
+   "location": "Greece; Portugal",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
   },
   {
    "id": "greenhouse-pagerduty-6267055004",
