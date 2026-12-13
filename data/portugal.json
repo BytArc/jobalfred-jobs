@@ -1,8 +1,8 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-12T20:43:18+00:00",
- "count": 331,
+ "built": "2026-12-13T19:54:29+00:00",
+ "count": 327,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
@@ -605,19 +605,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446116&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446116"
   },
   {
-   "id": "greenhouse-elastic-8446123",
-   "company": "Elastic",
-   "title": "Full Stack Engineer II - Observability",
-   "location": "Greece; Portugal",
-   "posted": "2026-12-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
-  },
-  {
    "id": "greenhouse-elastic-8446124",
    "company": "Elastic",
    "title": "Full Stack Engineer II - Observability",
@@ -642,6 +629,19 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
    "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
+  },
+  {
+   "id": "greenhouse-elastic-8446123",
+   "company": "Elastic",
+   "title": "Full Stack Engineer II - Observability",
+   "location": "Greece; Portugal",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446123&gh_jid=8446123",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
   },
   {
    "id": "greenhouse-pagerduty-6267055004",
@@ -904,19 +904,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-588577b5-f7c6-4b46-9f07-4250000a40ed&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-588577b5-f7c6-4b46-9f07-4250000a40ed"
   },
   {
-   "id": "ashby-n8n-f588077b-77f2-40cc-9e62-d961ef547817",
-   "company": "n8n",
-   "title": "Integrated Campaigns Manager",
-   "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Moldova; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-11-30",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/n8n/f588077b-77f2-40cc-9e62-d961ef547817",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/f588077b-77f2-40cc-9e62-d961ef547817",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-f588077b-77f2-40cc-9e62-d961ef547817&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-f588077b-77f2-40cc-9e62-d961ef547817"
-  },
-  {
    "id": "ashby-n8n-af707f90-2721-4b72-bf19-23520e3a8f2d",
    "company": "n8n",
    "title": "GTM Engineer",
@@ -928,19 +915,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d",
    "apply_url": "https://jobs.ashbyhq.com/n8n/af707f90-2721-4b72-bf19-23520e3a8f2d",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-af707f90-2721-4b72-bf19-23520e3a8f2d&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-af707f90-2721-4b72-bf19-23520e3a8f2d"
-  },
-  {
-   "id": "ashby-n8n-df0b781c-f796-403c-809f-257fc6976d68",
-   "company": "n8n",
-   "title": "Enterprise Content Marketing Manager (Remote Europe)",
-   "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Moldova; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-11-30",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/df0b781c-f796-403c-809f-257fc6976d68",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-df0b781c-f796-403c-809f-257fc6976d68&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-df0b781c-f796-403c-809f-257fc6976d68"
   },
   {
    "id": "ashby-n8n-6f3802ee-d01f-4009-8076-12e266d49ccf",
@@ -1788,19 +1762,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-cc5ce6e0-5d50-4cfd-a522-4304dc09d29b&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-cc5ce6e0-5d50-4cfd-a522-4304dc09d29b"
   },
   {
-   "id": "ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736",
-   "company": "n8n",
-   "title": "Head of Demand Generation",
-   "location": "Germany; Netherlands; Portugal; Poland; Denmark; United Kingdom; Spain; United States",
-   "posted": "2026-11-11",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-11",
-   "url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736"
-  },
-  {
    "id": "greenhouse-elastic-8378081",
    "company": "Elastic",
    "title": "Senior Java Engineer - Distributed Systems, Serverless - Elasticsearch",
@@ -1916,19 +1877,6 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8317920?gh_jid=8317920",
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8317920?gh_jid=8317920",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8317920&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8317920"
-  },
-  {
-   "id": "ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
-   "company": "n8n",
-   "title": "Senior Legal Counsel, Product",
-   "location": "Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Moldova; Kosovo; Portugal; Poland; Serbia; Austria; Montenegro; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Czech Republic; United Kingdom; Croatia; Spain; Greece; Sweden",
-   "posted": "2026-11-08",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-09",
-   "url": "https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7"
   },
   {
    "id": "greenhouse-moniepoint-5028342101",
