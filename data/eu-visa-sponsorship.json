@@ -1,12 +1,27 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-13T19:54:29+00:00",
+ "built": "2026-12-14T22:35:10+00:00",
  "count": 44,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
  "jobs": [
+  {
+   "id": "ashby-n8n-663737d5-cd95-4608-b2ac-d83bbb8936f1",
+   "company": "n8n",
+   "title": "FDE Trainer - EMEA",
+   "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Montenegro; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-12-14",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-14",
+   "url": "https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/663737d5-cd95-4608-b2ac-d83bbb8936f1",
+   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-663737d5-cd95-4608-b2ac-d83bbb8936f1&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-663737d5-cd95-4608-b2ac-d83bbb8936f1",
+   "country": "Germany",
+   "quote": "We can sponsor visas to Germany"
+  },
   {
    "id": "ashby-n8n-da8c6a37-670d-4ad9-b5b3-898c395feee4",
    "company": "n8n",
@@ -26,7 +41,7 @@
    "id": "ashby-n8n-adfc669a-07a2-4387-8b55-828550301efe",
    "company": "n8n",
    "title": "Partner Manager OEM",
-   "location": "Berlin, Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
    "posted": "2026-12-10",
    "posted_kind": "published",
    "ats": "ashby",
@@ -649,21 +664,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f",
    "apply_url": "https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f",
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-e61a7d43-0383-464a-b401-11dadc093e5f&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-e61a7d43-0383-464a-b401-11dadc093e5f",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-n8n-896c58a8-0388-4037-b265-82b15633a568",
-   "company": "n8n",
-   "title": "Senior Product Engineer (TS/NodeJS/Vue)",
-   "location": "Germany; Romania; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-03-04",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/896c58a8-0388-4037-b265-82b15633a568",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/896c58a8-0388-4037-b265-82b15633a568",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-896c58a8-0388-4037-b265-82b15633a568&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-896c58a8-0388-4037-b265-82b15633a568",
    "country": "Germany",
    "quote": "We can sponsor visas to Germany"
   }
