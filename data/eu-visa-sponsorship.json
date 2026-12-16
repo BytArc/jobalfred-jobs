@@ -1,8 +1,8 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-14T22:35:10+00:00",
- "count": 44,
+ "built": "2026-12-16T01:08:31+00:00",
+ "count": 41,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
@@ -98,24 +98,9 @@
    "quote": "We can sponsor visas to Germany"
   },
   {
-   "id": "ashby-n8n-f46b6270-0fe9-410e-a52f-da82753ff719",
-   "company": "n8n",
-   "title": "Senior Customer Success Manager - EMEA (Remote)",
-   "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-12-04",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.ashbyhq.com/n8n/f46b6270-0fe9-410e-a52f-da82753ff719",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/f46b6270-0fe9-410e-a52f-da82753ff719",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-f46b6270-0fe9-410e-a52f-da82753ff719&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-f46b6270-0fe9-410e-a52f-da82753ff719",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
    "id": "ashby-n8n-4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9",
    "company": "n8n",
-   "title": "Renewals Specialist - Remote",
+   "title": "Renewals Manager - Remote",
    "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
    "posted": "2026-12-04",
    "posted_kind": "published",
@@ -503,21 +488,6 @@
    "quote": "We sponsor visas for Germany"
   },
   {
-   "id": "ashby-n8n-343e9c53-f22c-496b-a26e-46f9f6bb418d",
-   "company": "n8n",
-   "title": "Senior Partner Marketing Manager - Agency",
-   "location": "Germany; Netherlands; Portugal; Poland; United Kingdom; Spain",
-   "posted": "2026-10-28",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/343e9c53-f22c-496b-a26e-46f9f6bb418d",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/343e9c53-f22c-496b-a26e-46f9f6bb418d",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-343e9c53-f22c-496b-a26e-46f9f6bb418d&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-343e9c53-f22c-496b-a26e-46f9f6bb418d",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
    "id": "ashby-n8n-85792d42-b352-4b43-bf54-0945206c319f",
    "company": "n8n",
    "title": "Customer Success Programs & Enablement Manager",
@@ -649,21 +619,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/dbc78a40-2efd-43ca-bb33-fb7cb0583cb8",
    "apply_url": "https://jobs.ashbyhq.com/n8n/dbc78a40-2efd-43ca-bb33-fb7cb0583cb8",
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-dbc78a40-2efd-43ca-bb33-fb7cb0583cb8&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-dbc78a40-2efd-43ca-bb33-fb7cb0583cb8",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-n8n-e61a7d43-0383-464a-b401-11dadc093e5f",
-   "company": "n8n",
-   "title": "Deal Desk Manager",
-   "location": "Germany; Poland; Ireland; United Kingdom; Spain",
-   "posted": "2026-07-17",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/e61a7d43-0383-464a-b401-11dadc093e5f",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-e61a7d43-0383-464a-b401-11dadc093e5f&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-e61a7d43-0383-464a-b401-11dadc093e5f",
    "country": "Germany",
    "quote": "We can sponsor visas to Germany"
   }
