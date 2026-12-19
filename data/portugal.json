@@ -1,11 +1,154 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-18T11:16:43+00:00",
- "count": 333,
+ "built": "2026-12-19T10:45:09+00:00",
+ "count": 342,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a",
+   "company": "Pleo",
+   "title": "Technical Program Manager, Customer Experience",
+   "location": "Lisbon; London; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a"
+  },
+  {
+   "id": "ashby-pleo-c894dbed-0c90-44d1-81db-0de99f1197a0",
+   "company": "Pleo",
+   "title": "Senior Campaign Manager (Temp Contract)",
+   "location": "London; Berlin; Lisbon; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.ashbyhq.com/pleo/c894dbed-0c90-44d1-81db-0de99f1197a0",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/c894dbed-0c90-44d1-81db-0de99f1197a0",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-c894dbed-0c90-44d1-81db-0de99f1197a0&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-c894dbed-0c90-44d1-81db-0de99f1197a0"
+  },
+  {
+   "id": "ashby-pleo-2e97058b-71ce-4ba9-8eb3-2462ce369521",
+   "company": "Pleo",
+   "title": "Sales Operations Analyst",
+   "location": "Lisbon; London; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-2e97058b-71ce-4ba9-8eb3-2462ce369521&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-2e97058b-71ce-4ba9-8eb3-2462ce369521"
+  },
+  {
+   "id": "ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a",
+   "company": "Pleo",
+   "title": "Sales Development Representative - UK & I",
+   "location": "Lisbon; London",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a"
+  },
+  {
+   "id": "ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961",
+   "company": "Pleo",
+   "title": "Sales Development Representative - German Speaking",
+   "location": "Berlin; Lisbon; London; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961"
+  },
+  {
+   "id": "ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092",
+   "company": "Pleo",
+   "title": "Sales Development Representative - Dutch Speaking",
+   "location": "Amsterdam; Lisbon; London; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-03",
+   "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092"
+  },
+  {
+   "id": "ashby-pleo-b4e92b9e-3c46-44f8-ad28-8e430e254a44",
+   "company": "Pleo",
+   "title": "RevOps Performance Analyst",
+   "location": "Madrid; Lisbon",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.ashbyhq.com/pleo/b4e92b9e-3c46-44f8-ad28-8e430e254a44",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/b4e92b9e-3c46-44f8-ad28-8e430e254a44",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-b4e92b9e-3c46-44f8-ad28-8e430e254a44&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-b4e92b9e-3c46-44f8-ad28-8e430e254a44"
+  },
+  {
+   "id": "ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609",
+   "company": "Pleo",
+   "title": "Revenue Analyst (CX)",
+   "location": "Lisbon; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-07",
+   "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609"
+  },
+  {
+   "id": "ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac",
+   "company": "Pleo",
+   "title": "GTM Enablement Specialist",
+   "location": "Lisbon; London; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac"
+  },
+  {
+   "id": "ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb",
+   "company": "Pleo",
+   "title": "Digital Onboarding Associate - Lisbon / Madrid",
+   "location": "Lisbon; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb"
+  },
+  {
+   "id": "ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
+   "company": "Pleo",
+   "title": "Customer Support Senior Associate (Danish Speaking)",
+   "location": "Copenhagen; Lisbon; Madrid",
+   "posted": "2026-12-18",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-01",
+   "url": "https://jobs.ashbyhq.com/pleo/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
+   "apply_url": "https://jobs.ashbyhq.com/pleo/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03"
+  },
   {
    "id": "ashby-pleo-1469f1e9-4aa2-4f48-af8b-490e074faf8e",
    "company": "Pleo",
@@ -31,6 +174,123 @@
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "apply_url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79"
+  },
+  {
+   "id": "greenhouse-feedzai-8501325",
+   "company": "Feedzai",
+   "title": "Engineering Manager - Performance & Reliability",
+   "location": "Spain Remote; Portugal",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "apply_url": "https://careers.feedzai.com/job_description?gh_jid=8501325",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feedzai-8501325&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feedzai-8501325"
+  },
+  {
+   "id": "lever-farfetch-d406ad4f-de0c-4f4e-9fca-5656922323b8",
+   "company": "Farfetch",
+   "title": "Senior Account Manager - New Business",
+   "location": "Porto",
+   "posted": "2026-12-18",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/d406ad4f-de0c-4f4e-9fca-5656922323b8",
+   "apply_url": "https://jobs.lever.co/farfetch/d406ad4f-de0c-4f4e-9fca-5656922323b8",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-d406ad4f-de0c-4f4e-9fca-5656922323b8&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-d406ad4f-de0c-4f4e-9fca-5656922323b8"
+  },
+  {
+   "id": "lever-farfetch-ba00d654-3378-41df-b48b-180de4cdb5af",
+   "company": "Farfetch",
+   "title": "Customer Service Advisor (English Speaker - Late/Night Shift)",
+   "location": "PT Lisboa, Portugal",
+   "posted": "2026-12-18",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/ba00d654-3378-41df-b48b-180de4cdb5af",
+   "apply_url": "https://jobs.lever.co/farfetch/ba00d654-3378-41df-b48b-180de4cdb5af",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-ba00d654-3378-41df-b48b-180de4cdb5af&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-ba00d654-3378-41df-b48b-180de4cdb5af"
+  },
+  {
+   "id": "lever-farfetch-ed01f955-c63c-4872-96bd-589877c9760a",
+   "company": "Farfetch",
+   "title": "Customer Service Advisor (English Speaker - Late/Night Shift)",
+   "location": "Porto",
+   "posted": "2026-12-18",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/ed01f955-c63c-4872-96bd-589877c9760a",
+   "apply_url": "https://jobs.lever.co/farfetch/ed01f955-c63c-4872-96bd-589877c9760a",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-ed01f955-c63c-4872-96bd-589877c9760a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-ed01f955-c63c-4872-96bd-589877c9760a"
+  },
+  {
+   "id": "greenhouse-elastic-8501889",
+   "company": "Elastic",
+   "title": "Software Engineer II - Kibana Platform Security",
+   "location": "Portugal; Rijnsburgstraat 9-11, Amsterdam, Netherlands 1059 AT",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8501889&gh_jid=8501889",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8501889&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8501889"
+  },
+  {
+   "id": "greenhouse-elastic-8501880",
+   "company": "Elastic",
+   "title": "Backend Software Engineer - Response Ops (Application Experience)",
+   "location": "Portugal; Italy",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8501880&gh_jid=8501880",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8501880&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8501880"
+  },
+  {
+   "id": "greenhouse-cloudflare-8495452",
+   "company": "Cloudflare",
+   "title": "Software Engineer, Application Security",
+   "location": "Hybrid; Austin, TX, United States; Lisboa, Lisboa, Portugal; London, United Kingdom; New York, New York, United States",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452",
+   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8495452?gh_jid=8495452",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8495452&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8495452"
+  },
+  {
+   "id": "greenhouse-cloudflare-8502417",
+   "company": "Cloudflare",
+   "title": "Intern Program Manager (12 month contract)",
+   "location": "Hybrid; Lisboa, Lisboa, Portugal",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8502417&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8502417"
+  },
+  {
+   "id": "greenhouse-cloudflare-8495455",
+   "company": "Cloudflare",
+   "title": "Data Scientist, Web Security",
+   "location": "Hybrid; Austin, TX, United States; Lisboa, Lisboa, Portugal; London, United Kingdom; New York, New York, United States",
+   "posted": "2026-12-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455",
+   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8495455?gh_jid=8495455",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8495455&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8495455"
   },
   {
    "id": "greenhouse-auto1group-5083968101",
@@ -774,19 +1034,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-dremio-8225865003&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-dremio-8225865003"
   },
   {
-   "id": "ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609",
-   "company": "Pleo",
-   "title": "Revenue Analyst (CX)",
-   "location": "Lisbon; Madrid",
-   "posted": "2026-12-07",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-07",
-   "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609"
-  },
-  {
    "id": "greenhouse-flix-8958402002",
    "company": "Flix",
    "title": "Authorizations and Bus Stations Manager (m/f/d)",
@@ -878,17 +1125,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-79ed339f-6e3f-4db3-a205-6c2cdbda9a62&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-79ed339f-6e3f-4db3-a205-6c2cdbda9a62"
   },
   {
-   "id": "greenhouse-elastic-8346198",
+   "id": "greenhouse-elastic-8446124",
    "company": "Elastic",
    "title": "Software Engineer II - AI Observability",
-   "location": "Spain; Portugal",
+   "location": "Portugal",
    "posted": "2026-12-04",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-05",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
-   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446124&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446124"
   },
   {
    "id": "greenhouse-elastic-8446123",
@@ -904,17 +1151,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
   },
   {
-   "id": "greenhouse-elastic-8446124",
+   "id": "greenhouse-elastic-8346198",
    "company": "Elastic",
    "title": "Software Engineer II - AI Observability",
-   "location": "Portugal",
+   "location": "Spain; Portugal",
    "posted": "2026-12-04",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-05",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
-   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446124&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446124"
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
   },
   {
    "id": "greenhouse-elastic-8446116",
@@ -1021,32 +1268,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-datadog-8441588&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-datadog-8441588"
   },
   {
-   "id": "ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961",
-   "company": "Pleo",
-   "title": "Sales Development Representative - German Speaking",
-   "location": "Berlin; Lisbon; Madrid",
-   "posted": "2026-12-02",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/79d5b549-0f5a-4c90-abec-e17130c0d961",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961"
-  },
-  {
-   "id": "ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092",
-   "company": "Pleo",
-   "title": "Sales Development Representative - Dutch Speaking",
-   "location": "Amsterdam; Lisbon; London; Madrid",
-   "posted": "2026-12-02",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/9434403c-8559-4240-8b39-f5dbcb965092",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-9434403c-8559-4240-8b39-f5dbcb965092"
-  },
-  {
    "id": "greenhouse-flix-8968265002",
    "company": "Flix",
    "title": "Senior Data Scientist - Marketing Measurement & Causal Inference (m/f/d)",
@@ -1110,19 +1331,6 @@
    "url": "https://jobs.ashbyhq.com/thought-machine/285cf775-0ff7-446d-87c7-18274b8f7bcf",
    "apply_url": "https://jobs.ashbyhq.com/thought-machine/285cf775-0ff7-446d-87c7-18274b8f7bcf",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-285cf775-0ff7-446d-87c7-18274b8f7bcf&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-285cf775-0ff7-446d-87c7-18274b8f7bcf"
-  },
-  {
-   "id": "ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
-   "company": "Pleo",
-   "title": "Customer Support Senior Associate (Danish Speaking)",
-   "location": "Copenhagen; Lisbon; Madrid",
-   "posted": "2026-12-01",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/pleo/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03"
   },
   {
    "id": "ashby-n8n-bc280555-bb85-4fee-836c-3a93bf58beff",
@@ -1305,19 +1513,6 @@
    "url": "https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13",
    "apply_url": "https://jobs.ashbyhq.com/pleo/a69af0ee-ca77-49e9-950e-a50f186ddc13",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-a69af0ee-ca77-49e9-950e-a50f186ddc13&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-a69af0ee-ca77-49e9-950e-a50f186ddc13"
-  },
-  {
-   "id": "ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49",
-   "company": "Pleo",
-   "title": "Financial Crimes Framework & Innovations Manager",
-   "location": "London; Lisbon; Copenhagen; Madrid",
-   "posted": "2026-11-27",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-28",
-   "url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/25db2474-f765-4c29-b02d-f435aa36ce49",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-25db2474-f765-4c29-b02d-f435aa36ce49"
   },
   {
    "id": "ashby-n8n-e59937c7-8c6b-4023-83df-7f755accf6f7",
@@ -1697,19 +1892,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-qonto-81b588a4-3095-408d-b540-7a08cd77abb8&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-qonto-81b588a4-3095-408d-b540-7a08cd77abb8"
   },
   {
-   "id": "ashby-pleo-27b99d4e-0698-4486-b57c-98b810864619",
-   "company": "Pleo",
-   "title": "Talent Acquisition Partner (12 month Fixed Term Contract)",
-   "location": "Lisbon",
-   "posted": "2026-11-20",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-21",
-   "url": "https://jobs.ashbyhq.com/pleo/27b99d4e-0698-4486-b57c-98b810864619",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/27b99d4e-0698-4486-b57c-98b810864619",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-27b99d4e-0698-4486-b57c-98b810864619&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-27b99d4e-0698-4486-b57c-98b810864619"
-  },
-  {
    "id": "ashby-paddle-7642fac5-d94b-4157-8b19-79a7dbc115ea",
    "company": "Paddle",
    "title": "Software Engineer (Go)",
@@ -1721,6 +1903,19 @@
    "url": "https://jobs.ashbyhq.com/paddle/7642fac5-d94b-4157-8b19-79a7dbc115ea",
    "apply_url": "https://jobs.ashbyhq.com/paddle/7642fac5-d94b-4157-8b19-79a7dbc115ea",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-paddle-7642fac5-d94b-4157-8b19-79a7dbc115ea&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-paddle-7642fac5-d94b-4157-8b19-79a7dbc115ea"
+  },
+  {
+   "id": "lever-farfetch-25a8af24-7ca9-4860-910c-67fa155edce0",
+   "company": "Farfetch",
+   "title": "Account Manager - New Business",
+   "location": "Porto",
+   "posted": "2026-11-20",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/25a8af24-7ca9-4860-910c-67fa155edce0",
+   "apply_url": "https://jobs.lever.co/farfetch/25a8af24-7ca9-4860-910c-67fa155edce0",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-25a8af24-7ca9-4860-910c-67fa155edce0&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-25a8af24-7ca9-4860-910c-67fa155edce0"
   },
   {
    "id": "greenhouse-elastic-8406169",
@@ -2061,6 +2256,19 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8352969&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8352969"
   },
   {
+   "id": "greenhouse-cloudflare-8349301",
+   "company": "Cloudflare",
+   "title": "Recruiting Coordinator",
+   "location": "Hybrid; Lisboa, Lisboa, Portugal",
+   "posted": "2026-11-11",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-19",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301",
+   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8349301&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8349301"
+  },
+  {
    "id": "ashby-snyk-846693b2-f3c5-4b8c-a15f-02909b09a408",
    "company": "Snyk",
    "title": "Senior Security Researcher",
@@ -2085,19 +2293,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
    "apply_url": "https://jobs.ashbyhq.com/n8n/24ad7d68-fac9-476c-b9fa-3410d73a6d7d",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-24ad7d68-fac9-476c-b9fa-3410d73a6d7d&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-24ad7d68-fac9-476c-b9fa-3410d73a6d7d"
-  },
-  {
-   "id": "greenhouse-five9-6254257004",
-   "company": "Five9",
-   "title": "Systems Integration Engineer II",
-   "location": "Porto, Portugal (Hybrid); Porto, Porto, Portugal",
-   "posted": "2026-11-10",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-11",
-   "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6254257004",
-   "apply_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6254257004",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-five9-6254257004&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-five9-6254257004"
   },
   {
    "id": "lever-farfetch-d7379078-0f3f-48a2-bc4f-41dd66ed1568",
@@ -2477,19 +2672,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-swordhealth-4469275009&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-swordhealth-4469275009"
   },
   {
-   "id": "ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a",
-   "company": "Pleo",
-   "title": "Technical Program Manager, Customer Experience",
-   "location": "Lisbon; London; Madrid",
-   "posted": "2026-10-28",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/a14cd528-70ed-4b1e-9b50-04705c9af78a",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-a14cd528-70ed-4b1e-9b50-04705c9af78a"
-  },
-  {
    "id": "ashby-n8n-85792d42-b352-4b43-bf54-0945206c319f",
    "company": "n8n",
    "title": "Customer Success Programs & Enablement Manager",
@@ -2542,19 +2724,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-f7088170-f17d-4eb1-b6e8-cb947d2bb769&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-f7088170-f17d-4eb1-b6e8-cb947d2bb769"
   },
   {
-   "id": "lever-farfetch-a5a8809f-0b02-43a6-8195-48dda846e087",
-   "company": "Farfetch",
-   "title": "International Tax Manager",
-   "location": "Porto",
-   "posted": "2026-10-27",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.lever.co/farfetch/a5a8809f-0b02-43a6-8195-48dda846e087",
-   "apply_url": "https://jobs.lever.co/farfetch/a5a8809f-0b02-43a6-8195-48dda846e087",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-a5a8809f-0b02-43a6-8195-48dda846e087&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-a5a8809f-0b02-43a6-8195-48dda846e087"
-  },
-  {
    "id": "ashby-docker-1d33a956-a03f-48fb-8b80-7ddce36c2636",
    "company": "Docker",
    "title": "Principal Forward Deployed Engineer (EMEA)",
@@ -2592,19 +2761,6 @@
    "url": "https://jobs.ashbyhq.com/Snyk/6765f983-12a5-4bc1-a731-1577aa79d152",
    "apply_url": "https://jobs.ashbyhq.com/Snyk/6765f983-12a5-4bc1-a731-1577aa79d152",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-snyk-6765f983-12a5-4bc1-a731-1577aa79d152&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-snyk-6765f983-12a5-4bc1-a731-1577aa79d152"
-  },
-  {
-   "id": "ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "company": "Pleo",
-   "title": "Sales Development Representative - UK & I",
-   "location": "Lisbon; London",
-   "posted": "2026-10-26",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a"
   },
   {
    "id": "greenhouse-elastic-8301334",
@@ -2685,32 +2841,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-bcf96878-d41a-479d-b506-7753356077c4&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-bcf96878-d41a-479d-b506-7753356077c4"
   },
   {
-   "id": "greenhouse-cloudflare-8312256",
-   "company": "Cloudflare",
-   "title": "Software Engineer, Agentic Commerce",
-   "location": "In-Office; Austin, TX, United States; Lisboa, Lisboa, Portugal; London, United Kingdom",
-   "posted": "2026-10-22",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256",
-   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8312256?gh_jid=8312256",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8312256&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8312256"
-  },
-  {
-   "id": "greenhouse-cloudflare-8312254",
-   "company": "Cloudflare",
-   "title": "Senior Software Engineer, Agentic Commerce",
-   "location": "In-Office; Austin, TX, United States; Lisboa, Lisboa, Portugal; London, United Kingdom",
-   "posted": "2026-10-22",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254",
-   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8312254?gh_jid=8312254",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8312254&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8312254"
-  },
-  {
    "id": "greenhouse-wrike-4745855005",
    "company": "Wrike",
    "title": "Senior Product Manager, AI Platform & Ecosystem",
@@ -2787,19 +2917,6 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879",
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8274879?gh_jid=8274879",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8274879&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8274879"
-  },
-  {
-   "id": "ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "company": "Pleo",
-   "title": "GTM Enablement Specialist",
-   "location": "Lisbon; London; Madrid",
-   "posted": "2026-10-16",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac"
   },
   {
    "id": "lever-farfetch-2ca146e1-6061-420f-92e1-8fd1db75a6b5",
@@ -2995,19 +3112,6 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8273693?gh_jid=8273693",
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8273693?gh_jid=8273693",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8273693&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8273693"
-  },
-  {
-   "id": "lever-farfetch-fb9cd350-998a-487a-abe0-d05a5e331a37",
-   "company": "Farfetch",
-   "title": "Senior Legal Counsel - Privacy",
-   "location": "Porto",
-   "posted": "2026-10-09",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-11-10",
-   "url": "https://jobs.lever.co/farfetch/fb9cd350-998a-487a-abe0-d05a5e331a37",
-   "apply_url": "https://jobs.lever.co/farfetch/fb9cd350-998a-487a-abe0-d05a5e331a37",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-fb9cd350-998a-487a-abe0-d05a5e331a37&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-fb9cd350-998a-487a-abe0-d05a5e331a37"
   },
   {
    "id": "greenhouse-sumup-8874482002",
@@ -3712,19 +3816,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feedzai-8124467&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feedzai-8124467"
   },
   {
-   "id": "lever-farfetch-6c3cb670-0059-4f79-bc01-3ea72bfcd0ea",
-   "company": "Farfetch",
-   "title": "Senior Finance Analyst",
-   "location": "Porto",
-   "posted": "2026-08-14",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-11-19",
-   "url": "https://jobs.lever.co/farfetch/6c3cb670-0059-4f79-bc01-3ea72bfcd0ea",
-   "apply_url": "https://jobs.lever.co/farfetch/6c3cb670-0059-4f79-bc01-3ea72bfcd0ea",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-6c3cb670-0059-4f79-bc01-3ea72bfcd0ea&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-6c3cb670-0059-4f79-bc01-3ea72bfcd0ea"
-  },
-  {
    "id": "greenhouse-flix-8706295002",
    "company": "Flix",
    "title": "Senior Marketing Data Scientist (m/f/d)",
@@ -4310,6 +4401,19 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525980&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525980"
   },
   {
+   "id": "lever-farfetch-9af959ee-a9de-4081-b4cc-267f2c3462b6",
+   "company": "Farfetch",
+   "title": "Customer Service Advisor (French Speaker)",
+   "location": "PT Lisboa, Portugal",
+   "posted": "2026-01-05",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/9af959ee-a9de-4081-b4cc-267f2c3462b6",
+   "apply_url": "https://jobs.lever.co/farfetch/9af959ee-a9de-4081-b4cc-267f2c3462b6",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-9af959ee-a9de-4081-b4cc-267f2c3462b6&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-9af959ee-a9de-4081-b4cc-267f2c3462b6"
+  },
+  {
    "id": "greenhouse-cloudflare-7504487",
    "company": "Cloudflare",
    "title": "Business Development Representative - German Speaking",
@@ -4334,6 +4438,19 @@
    "url": "https://jobs.lever.co/farfetch/3a686dc0-dabc-4d02-84ab-55b9ed01a0c0",
    "apply_url": "https://jobs.lever.co/farfetch/3a686dc0-dabc-4d02-84ab-55b9ed01a0c0",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-3a686dc0-dabc-4d02-84ab-55b9ed01a0c0&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-3a686dc0-dabc-4d02-84ab-55b9ed01a0c0"
+  },
+  {
+   "id": "lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f",
+   "company": "Farfetch",
+   "title": "Customer Service Advisor (French Speaker)",
+   "location": "Porto",
+   "posted": "2025-12-22",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-19",
+   "url": "https://jobs.lever.co/farfetch/eb3b2a11-877a-4018-a224-6295184acf6f",
+   "apply_url": "https://jobs.lever.co/farfetch/eb3b2a11-877a-4018-a224-6295184acf6f",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f"
   }
  ]
 }

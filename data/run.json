@@ -1,5 +1,5 @@
 {
- "built": "2026-12-18T11:16:43+00:00",
+ "built": "2026-12-19T10:45:09+00:00",
  "boards": 228,
  "requests": 228,
  "boards_gone": [
@@ -12,33 +12,33 @@
  "boards_failed": [],
  "lists": {
   "india-gcc": {
-   "open": 996,
-   "added": 29,
-   "removed_closed": 39,
+   "open": 997,
+   "added": 20,
+   "removed_closed": 19,
    "carried_after_fetch_error": 0,
    "companies": 76
   },
   "remote-eu": {
-   "open": 1041,
-   "added": 33,
-   "removed_closed": 34,
+   "open": 1045,
+   "added": 32,
+   "removed_closed": 28,
    "carried_after_fetch_error": 0,
-   "companies": 96
+   "companies": 98
   },
   "portugal": {
-   "open": 333,
-   "added": 8,
-   "removed_closed": 9,
+   "open": 342,
+   "added": 17,
+   "removed_closed": 8,
    "carried_after_fetch_error": 0,
    "companies": 36
   },
   "eu-visa-sponsorship": {
    "open": 41,
-   "added": 1,
+   "added": 0,
    "removed_closed": 0,
    "carried_after_fetch_error": 0,
    "companies": 2,
-   "conditional_not_counted": 24
+   "conditional_not_counted": 25
   }
  }
 }
