@@ -1,8 +1,8 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-20T10:48:52+00:00",
- "count": 342,
+ "built": "2026-12-21T12:56:52+00:00",
+ "count": 340,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
@@ -2386,19 +2386,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8352299&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8352299"
   },
   {
-   "id": "greenhouse-flix-8605705002",
-   "company": "Flix",
-   "title": "AI Agent Builder - Customer Service (m/f/d)",
-   "location": "Lisbon; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8605705002?gh_jid=8605705002",
-   "apply_url": "https://flix.careers/job/8605705002?gh_jid=8605705002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8605705002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8605705002"
-  },
-  {
    "id": "greenhouse-cloudflare-8328562",
    "company": "Cloudflare",
    "title": "Senior Software Engineer, AI & Infrastructure Planning",
@@ -2477,19 +2464,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928001002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928001002"
   },
   {
-   "id": "greenhouse-flix-8928002002",
-   "company": "Flix",
-   "title": "Zendesk Admin, Operations Consultant (m/f/d)",
-   "location": "Sofia; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
-   "apply_url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928002002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928002002"
-  },
-  {
    "id": "greenhouse-flix-8928003002",
    "company": "Flix",
    "title": "Zendesk Admin, Operations Consultant (m/f/d)",
@@ -2501,6 +2475,19 @@
    "url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
    "apply_url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928003002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928003002"
+  },
+  {
+   "id": "greenhouse-flix-8928002002",
+   "company": "Flix",
+   "title": "Zendesk Admin, Operations Consultant (m/f/d)",
+   "location": "Sofia; Lisboa, Lisboa, Portugal",
+   "posted": "2026-11-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
+   "apply_url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928002002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928002002"
   },
   {
    "id": "greenhouse-flix-8928004002",
@@ -2607,19 +2594,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-6a343c1a-029e-420b-93f3-c4b547780629&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-6a343c1a-029e-420b-93f3-c4b547780629"
   },
   {
-   "id": "greenhouse-gocardless-8333586",
-   "company": "GoCardless",
-   "title": "Partner Solution Engineer III",
-   "location": "Leeds, UK; Leeds; Lisbon",
-   "posted": "2026-10-29",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333586&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333586"
-  },
-  {
    "id": "greenhouse-gocardless-8333573",
    "company": "GoCardless",
    "title": "Partner Solution Engineer III",
@@ -2631,6 +2605,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333573",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333573",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333573&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333573"
+  },
+  {
+   "id": "greenhouse-gocardless-8333586",
+   "company": "GoCardless",
+   "title": "Partner Solution Engineer III",
+   "location": "Leeds, UK; Leeds; Lisbon",
+   "posted": "2026-10-29",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8333586",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8333586&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8333586"
   },
   {
    "id": "greenhouse-cloudflare-8332008",
@@ -3049,19 +3036,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-66b92386-5550-4911-8966-0bf39f361b12&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-66b92386-5550-4911-8966-0bf39f361b12"
   },
   {
-   "id": "ashby-n8n-49e569f0-503e-4e42-a1ba-7e63684e90d3",
-   "company": "n8n",
-   "title": "Sr Security Engineer | Remote | Europe",
-   "location": "Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Kosovo; Portugal; Poland; Serbia; Austria; Finland; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-10-13",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/49e569f0-503e-4e42-a1ba-7e63684e90d3",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/49e569f0-503e-4e42-a1ba-7e63684e90d3",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-49e569f0-503e-4e42-a1ba-7e63684e90d3&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-49e569f0-503e-4e42-a1ba-7e63684e90d3"
-  },
-  {
    "id": "ashby-n8n-d16d63fa-2198-4bde-8b00-b8bf30f19644",
    "company": "n8n",
    "title": "Internal Context Engineer",
@@ -3413,19 +3387,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-04cb6076-8265-44d3-9aa6-5f8a2d4e371e&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-04cb6076-8265-44d3-9aa6-5f8a2d4e371e"
   },
   {
-   "id": "greenhouse-gocardless-8230417",
-   "company": "GoCardless",
-   "title": "Data Engineer",
-   "location": "Riga, Latvia; Lisbon",
-   "posted": "2026-09-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8230417&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8230417"
-  },
-  {
    "id": "greenhouse-gocardless-8210486",
    "company": "GoCardless",
    "title": "Data Engineer",
@@ -3437,6 +3398,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8210486&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8210486"
+  },
+  {
+   "id": "greenhouse-gocardless-8230417",
+   "company": "GoCardless",
+   "title": "Data Engineer",
+   "location": "Riga, Latvia; Lisbon",
+   "posted": "2026-09-24",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8230417&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8230417"
   },
   {
    "id": "greenhouse-elastic-8232032",
@@ -4362,17 +4336,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876"
   },
   {
-   "id": "greenhouse-gocardless-7525980",
+   "id": "greenhouse-gocardless-7525953",
    "company": "GoCardless",
    "title": "Data Science Manager",
-   "location": "Riga, Latvia; Lisbon; London; Riga",
+   "location": "London, UK; Lisbon; London; Riga",
    "posted": "2026-01-09",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525980&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525980"
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525953&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525953"
   },
   {
    "id": "greenhouse-gocardless-7525979",
@@ -4388,17 +4362,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525979&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525979"
   },
   {
-   "id": "greenhouse-gocardless-7525953",
+   "id": "greenhouse-gocardless-7525980",
    "company": "GoCardless",
    "title": "Data Science Manager",
-   "location": "London, UK; Lisbon; London; Riga",
+   "location": "Riga, Latvia; Lisbon; London; Riga",
    "posted": "2026-01-09",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525953",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525953&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525953"
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525980&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525980"
   },
   {
    "id": "lever-farfetch-9af959ee-a9de-4081-b4cc-267f2c3462b6",
