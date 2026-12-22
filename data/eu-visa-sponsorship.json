@@ -1,17 +1,32 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-21T12:56:52+00:00",
+ "built": "2026-12-22T12:40:13+00:00",
  "count": 40,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
  "jobs": [
   {
+   "id": "ashby-n8n-8efd42da-94f8-4623-bdde-795edec5ce86",
+   "company": "n8n",
+   "title": "Deployment Strategist | Remote | Europe",
+   "location": "Berlin, Germany; Bosnia; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Kosovo; Portugal; Poland; Serbia; Germany; Austria; Finland; Montenegro; London, United Kingdom; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-12-21",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/n8n/8efd42da-94f8-4623-bdde-795edec5ce86",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/8efd42da-94f8-4623-bdde-795edec5ce86",
+   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-8efd42da-94f8-4623-bdde-795edec5ce86&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-8efd42da-94f8-4623-bdde-795edec5ce86",
+   "country": "Germany",
+   "quote": "We can sponsor visas to Germany"
+  },
+  {
    "id": "ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "company": "n8n",
    "title": "Partner Enablement Manager (Remote EMEA)",
-   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "location": "United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece",
    "posted": "2026-12-18",
    "posted_kind": "published",
    "ats": "ashby",
@@ -19,7 +34,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "apply_url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
-   "country": "Germany",
+   "country": "Estonia",
    "quote": "We can sponsor visas to Germany"
   },
   {
@@ -559,21 +574,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4",
    "apply_url": "https://jobs.ashbyhq.com/n8n/bcf96878-d41a-479d-b506-7753356077c4",
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-bcf96878-d41a-479d-b506-7753356077c4&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-bcf96878-d41a-479d-b506-7753356077c4",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "company": "n8n",
-   "title": "Engineering Manager | Remote | Europe",
-   "location": "Germany; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-10-20",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423",
    "country": "Germany",
    "quote": "We can sponsor visas to Germany"
   },

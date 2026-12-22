@@ -1,11 +1,109 @@
 {
  "list": "remote-eu",
  "title": "Remote roles in the EU",
- "built": "2026-12-21T12:56:52+00:00",
- "count": 1033,
+ "built": "2026-12-22T12:40:13+00:00",
+ "count": 1046,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "greenhouse-wrike-4766479005",
+   "company": "Wrike",
+   "title": "Solutions Architect",
+   "location": "US - Remote; Cyprus; Czech Republic; Ireland - Remote",
+   "posted": "2026-12-22",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4766479005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4766479005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4766479005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4766479005",
+   "scope": "Ireland"
+  },
+  {
+   "id": "greenhouse-wrike-4766476005",
+   "company": "Wrike",
+   "title": "Solutions Architect",
+   "location": "Ireland - Remote; Cyprus; Czech Republic",
+   "posted": "2026-12-22",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4766476005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4766476005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4766476005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4766476005",
+   "scope": "Ireland"
+  },
+  {
+   "id": "greenhouse-wrike-4766478005",
+   "company": "Wrike",
+   "title": "Solutions Architect",
+   "location": "Prague; Cyprus; Czech Republic; Ireland - Remote",
+   "posted": "2026-12-22",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4766478005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4766478005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4766478005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4766478005",
+   "scope": "Ireland"
+  },
+  {
+   "id": "greenhouse-wrike-4766477005",
+   "company": "Wrike",
+   "title": "Solutions Architect",
+   "location": "Nicosia; Cyprus; Czech Republic; Ireland - Remote",
+   "posted": "2026-12-22",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4766477005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4766477005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4766477005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4766477005",
+   "scope": "Ireland"
+  },
+  {
+   "id": "ashby-redis-c80f2820-1ef0-4383-9426-0aff938ab2b1",
+   "company": "Redis",
+   "title": "Customer Success Manager",
+   "location": "Bulgaria",
+   "posted": "2026-12-22",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/Redis/c80f2820-1ef0-4383-9426-0aff938ab2b1",
+   "apply_url": "https://jobs.ashbyhq.com/Redis/c80f2820-1ef0-4383-9426-0aff938ab2b1",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-redis-c80f2820-1ef0-4383-9426-0aff938ab2b1&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-redis-c80f2820-1ef0-4383-9426-0aff938ab2b1",
+   "scope": "Bulgaria"
+  },
+  {
+   "id": "ashby-synthesia-d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17",
+   "company": "Synthesia",
+   "title": "Engineering Director",
+   "location": "Europe",
+   "posted": "2026-12-21",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17",
+   "apply_url": "https://jobs.ashbyhq.com/synthesia/d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-synthesia-d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-synthesia-d5fa7f0d-d67a-4419-b5df-8ef7ab44ae17",
+   "scope": "Europe"
+  },
+  {
+   "id": "greenhouse-rubrik-8501230",
+   "company": "Rubrik",
+   "title": "Sales Operations Strategy Manager, Central & North",
+   "location": "Munich, Germany; Germany - Remote",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8501230?gh_jid=8501230",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8501230?gh_jid=8501230",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8501230&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8501230",
+   "scope": "Germany"
+  },
   {
    "id": "greenhouse-rubrik-8402920",
    "company": "Rubrik",
@@ -19,6 +117,146 @@
    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8402920?gh_jid=8402920",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8402920&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8402920",
    "scope": "France"
+  },
+  {
+   "id": "ashby-resend-404cec1c-35bb-4a66-8778-a47f93521724",
+   "company": "Resend",
+   "title": "Recruiter",
+   "location": "Europe",
+   "posted": "2026-12-21",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/resend/404cec1c-35bb-4a66-8778-a47f93521724",
+   "apply_url": "https://jobs.ashbyhq.com/resend/404cec1c-35bb-4a66-8778-a47f93521724",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-resend-404cec1c-35bb-4a66-8778-a47f93521724&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-resend-404cec1c-35bb-4a66-8778-a47f93521724",
+   "scope": "Europe"
+  },
+  {
+   "id": "ashby-resend-36f64558-3043-40b0-b589-8a6a2d38f85e",
+   "company": "Resend",
+   "title": "Data Engineer",
+   "location": "Europe",
+   "posted": "2026-12-21",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/resend/36f64558-3043-40b0-b589-8a6a2d38f85e",
+   "apply_url": "https://jobs.ashbyhq.com/resend/36f64558-3043-40b0-b589-8a6a2d38f85e",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-resend-36f64558-3043-40b0-b589-8a6a2d38f85e&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-resend-36f64558-3043-40b0-b589-8a6a2d38f85e",
+   "scope": "Europe"
+  },
+  {
+   "id": "greenhouse-mozilla-8502654",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote UK; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502654",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502654",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502654&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502654",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-mozilla-8502645",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Belgium; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502645",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502645",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502645&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502645",
+   "scope": "Belgium"
+  },
+  {
+   "id": "greenhouse-mozilla-8502647",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Finland; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502647",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502647",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502647&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502647",
+   "scope": "Finland"
+  },
+  {
+   "id": "greenhouse-mozilla-8502648",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Germany; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502648",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502648",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502648&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502648",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-mozilla-8502649",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Netherlands; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502649",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502649",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502649&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502649",
+   "scope": "Netherlands"
+  },
+  {
+   "id": "greenhouse-mozilla-8502650",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Spain; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502650",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502650",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502650&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502650",
+   "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-mozilla-8502653",
+   "company": "Mozilla",
+   "title": "Staff Product Manager - Firefox Enterprise",
+   "location": "Remote Sweden; Remote France",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8502653",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8502653",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8502653&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8502653",
+   "scope": "Sweden"
+  },
+  {
+   "id": "lever-jobandtalent-a6d29cd9-a7a9-4508-a744-020ca05dc3ee",
+   "company": "Jobandtalent",
+   "title": "HQ - Finance Systems Analyst (Remote)",
+   "location": "Madrid HQ, ES",
+   "posted": "2026-12-21",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.lever.co/jobandtalent/a6d29cd9-a7a9-4508-a744-020ca05dc3ee",
+   "apply_url": "https://jobs.lever.co/jobandtalent/a6d29cd9-a7a9-4508-a744-020ca05dc3ee",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-jobandtalent-a6d29cd9-a7a9-4508-a744-020ca05dc3ee&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-jobandtalent-a6d29cd9-a7a9-4508-a744-020ca05dc3ee",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-grafanalabs-6302324004",
@@ -35,6 +273,62 @@
    "scope": "France"
   },
   {
+   "id": "greenhouse-gitlab-8977395002",
+   "company": "GitLab",
+   "title": "Staff Software Engineer, Security Platform: Dependency Firewall and Build Security",
+   "location": "Remote, Poland; Poland",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+   "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977395002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-gitlab-8977395002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-gitlab-8977395002",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-gitlab-8977328002",
+   "company": "GitLab",
+   "title": "Staff Software Engineer (Go), Security Platform: Secrets Manager",
+   "location": "Remote, Poland; Poland",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
+   "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977328002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-gitlab-8977328002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-gitlab-8977328002",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-gitlab-8977372002",
+   "company": "GitLab",
+   "title": "Senior Software Engineer (Go), Security Platform: Secrets Manager",
+   "location": "Remote, Poland; Poland",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+   "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8977372002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-gitlab-8977372002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-gitlab-8977372002",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-gitlab-8987314002",
+   "company": "GitLab",
+   "title": "Principal Product Manager, AI Software Factory",
+   "location": "Remote Ireland; Remote, United Kingdom; United Kingdom",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
+   "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8987314002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-gitlab-8987314002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-gitlab-8987314002",
+   "scope": "Ireland"
+  },
+  {
    "id": "greenhouse-gitlab-8992693002",
    "company": "GitLab",
    "title": "Commercial Account Executive, Benelux",
@@ -47,6 +341,104 @@
    "apply_url": "https://job-boards.greenhouse.io/gitlab/jobs/8992693002",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-gitlab-8992693002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-gitlab-8992693002",
    "scope": "Netherlands"
+  },
+  {
+   "id": "greenhouse-purestorage-8496502",
+   "company": "Everpure (Pure Storage)",
+   "title": "Account Director GSI, (Kyndryl)",
+   "location": "Remote, Germany; United Kingdom",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/purestorage/jobs/8496502",
+   "apply_url": "https://job-boards.greenhouse.io/purestorage/jobs/8496502",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-purestorage-8496502&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-purestorage-8496502",
+   "scope": "Germany"
+  },
+  {
+   "id": "ashby-cohere-32d0783e-0d80-48c0-ba11-2a470f86a15f",
+   "company": "Cohere",
+   "title": "Senior Specialist, Events - 6 Month Contract",
+   "location": "Berlin; Germany; London; New York; Washington, DC; Ottawa; Toronto",
+   "posted": "2026-12-21",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f",
+   "apply_url": "https://jobs.ashbyhq.com/cohere/32d0783e-0d80-48c0-ba11-2a470f86a15f",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-cohere-32d0783e-0d80-48c0-ba11-2a470f86a15f&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-cohere-32d0783e-0d80-48c0-ba11-2a470f86a15f",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-celonis-8240753003",
+   "company": "Celonis",
+   "title": "Senior Value Engineer - Police / Bundeswehr",
+   "location": "Remote, Germany, Berlin; Munich, Germany",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240753003?gh_jid=8240753003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8240753003?gh_jid=8240753003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-celonis-8240753003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-celonis-8240753003",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-celonis-8240750003",
+   "company": "Celonis",
+   "title": "Senior Process Intelligence & AI Transformation Consultant - Public Sector",
+   "location": "Remote, Germany, Berlin; Munich, Germany",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8240750003?gh_jid=8240750003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-celonis-8240750003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-celonis-8240750003",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-celonis-8240749003",
+   "company": "Celonis",
+   "title": "Senior PreSales and Solution Consultant - Public Sector",
+   "location": "Remote, Germany, Berlin; Munich, Germany",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240749003?gh_jid=8240749003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8240749003?gh_jid=8240749003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-celonis-8240749003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-celonis-8240749003",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-celonis-8240748003",
+   "company": "Celonis",
+   "title": "Senior Management & Technology Consultant (AI-focus) - Public Sector",
+   "location": "Remote, Germany, Berlin; Munich, Germany",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8240748003?gh_jid=8240748003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-celonis-8240748003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-celonis-8240748003",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-celonis-8240746003",
+   "company": "Celonis",
+   "title": "Senior Digital Transformation & Process Optimisation Consultant - Public Sector",
+   "location": "Remote, Germany, Berlin; Munich, Germany",
+   "posted": "2026-12-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003",
+   "apply_url": "https://job-boards.greenhouse.io/celonis/jobs/8240746003?gh_jid=8240746003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-celonis-8240746003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-celonis-8240746003",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-twilio-8494651",
@@ -206,7 +598,7 @@
    "id": "ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "company": "n8n",
    "title": "Partner Enablement Manager (Remote EMEA)",
-   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "location": "United Kingdom; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Germany; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; Croatia; Spain; Greece",
    "posted": "2026-12-18",
    "posted_kind": "published",
    "ats": "ashby",
@@ -214,7 +606,7 @@
    "url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "apply_url": "https://jobs.ashbyhq.com/n8n/2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-n8n-2e1ac6e2-90f7-4cb7-84b1-676465e76c79",
-   "scope": "Germany"
+   "scope": "Estonia"
   },
   {
    "id": "greenhouse-consensys-8500138",
@@ -399,20 +791,6 @@
    "scope": "Poland"
   },
   {
-   "id": "greenhouse-wrike-4765347005",
-   "company": "Wrike",
-   "title": "Senior Data Scientist",
-   "location": "Estonia - Remote; Cyprus; Czech Republic",
-   "posted": "2026-12-17",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-17",
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
-   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4765347005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4765347005",
-   "scope": "Estonia"
-  },
-  {
    "id": "greenhouse-wrike-4765346005",
    "company": "Wrike",
    "title": "Senior Data Scientist",
@@ -427,18 +805,18 @@
    "scope": "Lithuania"
   },
   {
-   "id": "ashby-qonto-8173f940-20f8-4799-8b05-18b33664a809",
-   "company": "Qonto",
-   "title": "Machine Learning Engineer for AI Engines",
-   "location": "Paris, France; Berlin, Germany; Milan, Italy; Madrid, Spain; Barcelona, Spain",
+   "id": "greenhouse-wrike-4765347005",
+   "company": "Wrike",
+   "title": "Senior Data Scientist",
+   "location": "Estonia - Remote; Cyprus; Czech Republic",
    "posted": "2026-12-17",
-   "posted_kind": "published",
-   "ats": "ashby",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
    "first_seen": "2026-12-17",
-   "url": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809",
-   "apply_url": "https://jobs.ashbyhq.com/qonto/8173f940-20f8-4799-8b05-18b33664a809",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-qonto-8173f940-20f8-4799-8b05-18b33664a809&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-qonto-8173f940-20f8-4799-8b05-18b33664a809",
-   "scope": "France"
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4765347005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4765347005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4765347005",
+   "scope": "Estonia"
   },
   {
    "id": "ashby-illumio-5baebec2-049d-4373-a558-f3888fe301f8",
@@ -567,18 +945,32 @@
    "scope": "Portugal"
   },
   {
-   "id": "greenhouse-databricks-8990283002",
+   "id": "greenhouse-databricks-8857994002",
+   "company": "Databricks",
+   "title": "Sr. Specialist Solutions Architect - Data Engineering & Warehousing UAE",
+   "location": "Dubai, United Arab Emirates; Remote - Italy",
+   "posted": "2026-12-17",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8857994002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8857994002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8857994002",
+   "scope": "Italy"
+  },
+  {
+   "id": "greenhouse-databricks-8990280002",
    "company": "Databricks",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
-   "location": "Berlin, Germany; Munich, Germany; Remote - United Kingdom",
+   "location": "Amsterdam, Netherlands; Remote - United Kingdom",
    "posted": "2026-12-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-18",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8990283002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8990283002",
-   "scope": "Germany"
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8990280002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8990280002",
+   "scope": "Netherlands"
   },
   {
    "id": "greenhouse-databricks-8990273002",
@@ -595,18 +987,18 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-databricks-8990280002",
+   "id": "greenhouse-databricks-8990283002",
    "company": "Databricks",
    "title": "Sr. Manager, Field Engineering - CustomerLake",
-   "location": "Amsterdam, Netherlands; Remote - United Kingdom",
+   "location": "Berlin, Germany; Munich, Germany; Remote - United Kingdom",
    "posted": "2026-12-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-18",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990280002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8990280002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8990280002",
-   "scope": "Netherlands"
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8990283002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8990283002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8990283002",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-chainguard-4736445006",
@@ -987,6 +1379,34 @@
    "scope": "Italy"
   },
   {
+   "id": "lever-sysdig-008855c6-0c7d-42b1-b3e0-9a0e09def5aa",
+   "company": "Sysdig",
+   "title": "Senior Infrastructure Engineer",
+   "location": "Flexible - Italy",
+   "posted": "2026-12-15",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.lever.co/sysdig/008855c6-0c7d-42b1-b3e0-9a0e09def5aa",
+   "apply_url": "https://jobs.lever.co/sysdig/008855c6-0c7d-42b1-b3e0-9a0e09def5aa",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-sysdig-008855c6-0c7d-42b1-b3e0-9a0e09def5aa&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-sysdig-008855c6-0c7d-42b1-b3e0-9a0e09def5aa",
+   "scope": "Italy"
+  },
+  {
+   "id": "lever-sysdig-76a2d621-e8aa-443f-965d-aef6af4d48a5",
+   "company": "Sysdig",
+   "title": "Senior Infrastructure Engineer",
+   "location": "Flexible, Spain; Flexible - Serbia",
+   "posted": "2026-12-15",
+   "posted_kind": "created",
+   "ats": "lever",
+   "first_seen": "2026-12-22",
+   "url": "https://jobs.lever.co/sysdig/76a2d621-e8aa-443f-965d-aef6af4d48a5",
+   "apply_url": "https://jobs.lever.co/sysdig/76a2d621-e8aa-443f-965d-aef6af4d48a5",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-sysdig-76a2d621-e8aa-443f-965d-aef6af4d48a5&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-sysdig-76a2d621-e8aa-443f-965d-aef6af4d48a5",
+   "scope": "Spain"
+  },
+  {
    "id": "greenhouse-rubrik-8487278",
    "company": "Rubrik",
    "title": "GTM Tech Lead - AI",
@@ -1043,18 +1463,18 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8490062",
+   "id": "greenhouse-mozilla-8490056",
    "company": "Mozilla",
    "title": "Senior Software Engineer, DOM LWS",
-   "location": "Remote Spain; Remote UK",
+   "location": "Remote Germany; Remote UK",
    "posted": "2026-12-15",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490062&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490062",
-   "scope": "Spain"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490056&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490056",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-mozilla-8490136",
@@ -1069,6 +1489,20 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490136",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490136&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490136",
    "scope": "Sweden"
+  },
+  {
+   "id": "greenhouse-mozilla-8490062",
+   "company": "Mozilla",
+   "title": "Senior Software Engineer, DOM LWS",
+   "location": "Remote Spain; Remote UK",
+   "posted": "2026-12-15",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-16",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490062",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490062&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490062",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-mozilla-8490052",
@@ -1099,18 +1533,18 @@
    "scope": "Finland"
   },
   {
-   "id": "greenhouse-mozilla-8490056",
+   "id": "greenhouse-mozilla-8490059",
    "company": "Mozilla",
    "title": "Senior Software Engineer, DOM LWS",
-   "location": "Remote Germany; Remote UK",
+   "location": "Remote Belgium; Remote UK",
    "posted": "2026-12-15",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490056",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490056&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490056",
-   "scope": "Germany"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490059&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490059",
+   "scope": "Belgium"
   },
   {
    "id": "greenhouse-mozilla-8490057",
@@ -1125,20 +1559,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490057",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490057&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490057",
    "scope": "Netherlands"
-  },
-  {
-   "id": "greenhouse-mozilla-8490059",
-   "company": "Mozilla",
-   "title": "Senior Software Engineer, DOM LWS",
-   "location": "Remote Belgium; Remote UK",
-   "posted": "2026-12-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8490059",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8490059&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8490059",
-   "scope": "Belgium"
   },
   {
    "id": "lever-lodgify-b7b7f4fd-d0f9-44f6-8417-4caa4b89b5cf",
@@ -1701,20 +2121,6 @@
    "scope": "Croatia"
   },
   {
-   "id": "greenhouse-zscaler-5279590007",
-   "company": "Zscaler",
-   "title": "Marketing Specialist",
-   "location": "Ville de Paris, FRA; Remote - France",
-   "posted": "2026-12-10",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-10",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5279590007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5279590007",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-zscaler-5279590007&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-zscaler-5279590007",
-   "scope": "France"
-  },
-  {
    "id": "greenhouse-wrike-4762488005",
    "company": "Wrike",
    "title": "Account Manager L4 (Italian)",
@@ -1883,18 +2289,18 @@
    "scope": "Ireland"
   },
   {
-   "id": "greenhouse-algolia-6288718004",
+   "id": "greenhouse-algolia-6275590004",
    "company": "Algolia",
    "title": "Enterprise Account Executive, DACH",
-   "location": "Remote - France; Remote - Germany",
+   "location": "Remote - Germany",
    "posted": "2026-12-10",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-10",
-   "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
-   "apply_url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-algolia-6288718004&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-algolia-6288718004",
-   "scope": "France"
+   "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
+   "apply_url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-algolia-6275590004&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-algolia-6275590004",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-algolia-6288719004",
@@ -1911,18 +2317,18 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-algolia-6275590004",
+   "id": "greenhouse-algolia-6288718004",
    "company": "Algolia",
    "title": "Enterprise Account Executive, DACH",
-   "location": "Remote - Germany",
+   "location": "Remote - France; Remote - Germany",
    "posted": "2026-12-10",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-10",
-   "url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
-   "apply_url": "https://job-boards.greenhouse.io/algolia/jobs/6275590004",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-algolia-6275590004&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-algolia-6275590004",
-   "scope": "Germany"
+   "url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
+   "apply_url": "https://job-boards.greenhouse.io/algolia/jobs/6288718004",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-algolia-6288718004&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-algolia-6288718004",
+   "scope": "France"
   },
   {
    "id": "ashby-alan-558a90e0-67a5-467e-a634-3b54446dd3fe",
@@ -2709,20 +3115,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-affirm-8218344003",
-   "company": "Affirm",
-   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-12-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218344003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218344003",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-affirm-8218346003",
    "company": "Affirm",
    "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
@@ -2735,6 +3127,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218346003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218346003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218346003",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-8218344003",
+   "company": "Affirm",
+   "title": "Senior Site Reliability Engineer (SRE & Platform Reliability)",
+   "location": "Remote Spain; Remote Poland",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8218344003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8218344003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8218344003",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-zscaler-5312757007",
@@ -2961,20 +3367,6 @@
    "scope": "Germany"
   },
   {
-   "id": "ashby-elevenlabs-3acbcb5a-605b-4192-baeb-3999004233a6",
-   "company": "ElevenLabs",
-   "title": "Direct Tax Lead",
-   "location": "Remote; Europe; United States",
-   "posted": "2026-12-03",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-03",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6",
-   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/3acbcb5a-605b-4192-baeb-3999004233a6",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-elevenlabs-3acbcb5a-605b-4192-baeb-3999004233a6&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-elevenlabs-3acbcb5a-605b-4192-baeb-3999004233a6",
-   "scope": "Europe"
-  },
-  {
    "id": "ashby-docker-166f31aa-c1c1-4fd0-ad9d-959ee5ac121c",
    "company": "Docker",
    "title": "Senior Security Engineer, Detection and Response",
@@ -3073,34 +3465,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8436229",
-   "company": "Mozilla",
-   "title": "Staff Security Vulnerability Management Engineer",
-   "location": "Remote Netherlands; Remote US",
-   "posted": "2026-12-02",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436229&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436229",
-   "scope": "Netherlands"
-  },
-  {
-   "id": "greenhouse-mozilla-8436250",
-   "company": "Mozilla",
-   "title": "Staff Security Vulnerability Management Engineer",
-   "location": "Remote Sweden; Remote US",
-   "posted": "2026-12-02",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436250&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436250",
-   "scope": "Sweden"
-  },
-  {
    "id": "greenhouse-mozilla-8436253",
    "company": "Mozilla",
    "title": "Staff Security Vulnerability Management Engineer",
@@ -3127,6 +3491,34 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436258",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436258&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436258",
    "scope": "Belgium"
+  },
+  {
+   "id": "greenhouse-mozilla-8436231",
+   "company": "Mozilla",
+   "title": "Staff Security Vulnerability Management Engineer",
+   "location": "Remote Spain; Remote US",
+   "posted": "2026-12-02",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-16",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436231&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436231",
+   "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-mozilla-8436250",
+   "company": "Mozilla",
+   "title": "Staff Security Vulnerability Management Engineer",
+   "location": "Remote Sweden; Remote US",
+   "posted": "2026-12-02",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-16",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436250",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436250&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436250",
+   "scope": "Sweden"
   },
   {
    "id": "greenhouse-mozilla-8436219",
@@ -3157,18 +3549,32 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8436231",
+   "id": "greenhouse-mozilla-8436229",
    "company": "Mozilla",
    "title": "Staff Security Vulnerability Management Engineer",
-   "location": "Remote Spain; Remote US",
+   "location": "Remote Netherlands; Remote US",
    "posted": "2026-12-02",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436231",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436231&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436231",
-   "scope": "Spain"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436229",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436229&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436229",
+   "scope": "Netherlands"
+  },
+  {
+   "id": "greenhouse-mozilla-8436169",
+   "company": "Mozilla",
+   "title": "Principal Security Architect",
+   "location": "Remote Finland; Remote Canada",
+   "posted": "2026-12-02",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-03",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436169&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436169",
+   "scope": "Finland"
   },
   {
    "id": "greenhouse-mozilla-8436191",
@@ -3185,18 +3591,18 @@
    "scope": "Belgium"
   },
   {
-   "id": "greenhouse-mozilla-8436169",
+   "id": "greenhouse-mozilla-8436170",
    "company": "Mozilla",
    "title": "Principal Security Architect",
-   "location": "Remote Finland; Remote Canada",
+   "location": "Remote Sweden; Remote Canada",
    "posted": "2026-12-02",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436169",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436169&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436169",
-   "scope": "Finland"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436170&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436170",
+   "scope": "Sweden"
   },
   {
    "id": "greenhouse-mozilla-8436168",
@@ -3253,20 +3659,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436145",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436145&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436145",
    "scope": "France"
-  },
-  {
-   "id": "greenhouse-mozilla-8436170",
-   "company": "Mozilla",
-   "title": "Principal Security Architect",
-   "location": "Remote Sweden; Remote Canada",
-   "posted": "2026-12-02",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-03",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8436170",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8436170&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8436170",
-   "scope": "Sweden"
   },
   {
    "id": "greenhouse-grafanalabs-6278552004",
@@ -4165,59 +4557,17 @@
    "scope": "Denmark"
   },
   {
-   "id": "greenhouse-braze-8413792",
+   "id": "greenhouse-braze-8416579",
    "company": "Braze",
    "title": "Email Deliverability Consultant",
-   "location": "Paris; Remote - France",
+   "location": "Remote - France",
    "posted": "2026-11-27",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8413792",
-   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8413792",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8413792&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8413792",
-   "scope": "France"
-  },
-  {
-   "id": "greenhouse-braze-8416600",
-   "company": "Braze",
-   "title": "Email Deliverability Consultant",
-   "location": "London; Remote - France",
-   "posted": "2026-11-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
-   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416600&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416600",
-   "scope": "France"
-  },
-  {
-   "id": "greenhouse-braze-8416595",
-   "company": "Braze",
-   "title": "Email Deliverability Consultant",
-   "location": "Berlin; Remote - France",
-   "posted": "2026-11-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8416595",
-   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416595",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416595&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416595",
-   "scope": "France"
-  },
-  {
-   "id": "greenhouse-braze-8416593",
-   "company": "Braze",
-   "title": "Email Deliverability Consultant",
-   "location": "Remote - UK; Remote - France",
-   "posted": "2026-11-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8416593",
-   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416593",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416593&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416593",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
+   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416579&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416579",
    "scope": "France"
   },
   {
@@ -4235,17 +4585,59 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-braze-8416579",
+   "id": "greenhouse-braze-8416593",
    "company": "Braze",
    "title": "Email Deliverability Consultant",
-   "location": "Remote - France",
+   "location": "Remote - UK; Remote - France",
    "posted": "2026-11-27",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
-   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416579",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416579&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416579",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8416593",
+   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416593",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416593&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416593",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-braze-8416595",
+   "company": "Braze",
+   "title": "Email Deliverability Consultant",
+   "location": "Berlin; Remote - France",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-27",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8416595",
+   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416595",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416595&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416595",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-braze-8416600",
+   "company": "Braze",
+   "title": "Email Deliverability Consultant",
+   "location": "London; Remote - France",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-27",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
+   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8416600",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8416600&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8416600",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-braze-8413792",
+   "company": "Braze",
+   "title": "Email Deliverability Consultant",
+   "location": "Paris; Remote - France",
+   "posted": "2026-11-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-27",
+   "url": "https://job-boards.greenhouse.io/braze/jobs/8413792",
+   "apply_url": "https://job-boards.greenhouse.io/braze/jobs/8413792",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-braze-8413792&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-braze-8413792",
    "scope": "France"
   },
   {
@@ -4389,6 +4781,20 @@
    "scope": "Netherlands"
   },
   {
+   "id": "greenhouse-mozilla-8419399",
+   "company": "Mozilla",
+   "title": "Senior Security GRC Engineer",
+   "location": "Remote France; Remote US",
+   "posted": "2026-11-26",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-16",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8419399&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8419399",
+   "scope": "France"
+  },
+  {
    "id": "greenhouse-mozilla-8418098",
    "company": "Mozilla",
    "title": "Senior Security GRC Engineer",
@@ -4457,20 +4863,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8419402",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8419402&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8419402",
    "scope": "Netherlands"
-  },
-  {
-   "id": "greenhouse-mozilla-8419399",
-   "company": "Mozilla",
-   "title": "Senior Security GRC Engineer",
-   "location": "Remote France; Remote US",
-   "posted": "2026-11-26",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-16",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8419399",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8419399&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8419399",
-   "scope": "France"
   },
   {
    "id": "greenhouse-feverup-5048585101",
@@ -4557,20 +4949,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-rubrik-8230688",
-   "company": "Rubrik",
-   "title": "Account Executive, Sweden",
-   "location": "Sweden; Sweden - Remote",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-21",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8230688?gh_jid=8230688",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8230688?gh_jid=8230688",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8230688&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8230688",
-   "scope": "Sweden"
-  },
-  {
    "id": "greenhouse-pingidentity-8956678002",
    "company": "Ping Identity",
    "title": "Director, Sales Engineering (Southern Europe)",
@@ -4655,20 +5033,6 @@
    "scope": "Ireland"
   },
   {
-   "id": "ashby-n8n-5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6",
-   "company": "n8n",
-   "title": "Enterprise Sales Leader, DACH",
-   "location": "Germany; Austria",
-   "posted": "2026-11-25",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-27",
-   "url": "https://jobs.ashbyhq.com/n8n/5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-n8n-5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-n8n-5daace5d-cc5c-49f0-92cf-bd3bbe5dc4e6",
-   "scope": "Germany"
-  },
-  {
    "id": "greenhouse-mozilla-8402874",
    "company": "Mozilla",
    "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
@@ -4680,6 +5044,76 @@
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8402874",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8402874&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8402874",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-mozilla-8417094",
+   "company": "Mozilla",
+   "title": "Certificate Authority Program Steward",
+   "location": "Remote Canada; Remote Germany",
+   "posted": "2026-11-25",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417094&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417094",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-mozilla-8417086",
+   "company": "Mozilla",
+   "title": "Certificate Authority Program Steward",
+   "location": "Remote Sweden; Remote Germany",
+   "posted": "2026-11-25",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417086&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417086",
+   "scope": "Sweden"
+  },
+  {
+   "id": "greenhouse-mozilla-8417078",
+   "company": "Mozilla",
+   "title": "Certificate Authority Program Steward",
+   "location": "Remote Belgium; Remote Germany",
+   "posted": "2026-11-25",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417078&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417078",
+   "scope": "Belgium"
+  },
+  {
+   "id": "greenhouse-mozilla-8417072",
+   "company": "Mozilla",
+   "title": "Certificate Authority Program Steward",
+   "location": "Remote Spain; Remote Germany",
+   "posted": "2026-11-25",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417072&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417072",
+   "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-mozilla-8417069",
+   "company": "Mozilla",
+   "title": "Certificate Authority Program Steward",
+   "location": "Remote France; Remote Germany",
+   "posted": "2026-11-25",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-26",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417069&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417069",
    "scope": "France"
   },
   {
@@ -4711,48 +5145,6 @@
    "scope": "Netherlands"
   },
   {
-   "id": "greenhouse-mozilla-8417078",
-   "company": "Mozilla",
-   "title": "Certificate Authority Program Steward",
-   "location": "Remote Belgium; Remote Germany",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417078",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417078&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417078",
-   "scope": "Belgium"
-  },
-  {
-   "id": "greenhouse-mozilla-8417072",
-   "company": "Mozilla",
-   "title": "Certificate Authority Program Steward",
-   "location": "Remote Spain; Remote Germany",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417072",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417072&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417072",
-   "scope": "Spain"
-  },
-  {
-   "id": "greenhouse-mozilla-8417086",
-   "company": "Mozilla",
-   "title": "Certificate Authority Program Steward",
-   "location": "Remote Sweden; Remote Germany",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417086",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417086&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417086",
-   "scope": "Sweden"
-  },
-  {
    "id": "greenhouse-mozilla-8417089",
    "company": "Mozilla",
    "title": "Certificate Authority Program Steward",
@@ -4765,34 +5157,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417089",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417089&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417089",
    "scope": "Finland"
-  },
-  {
-   "id": "greenhouse-mozilla-8417069",
-   "company": "Mozilla",
-   "title": "Certificate Authority Program Steward",
-   "location": "Remote France; Remote Germany",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417069",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417069&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417069",
-   "scope": "France"
-  },
-  {
-   "id": "greenhouse-mozilla-8417094",
-   "company": "Mozilla",
-   "title": "Certificate Authority Program Steward",
-   "location": "Remote Canada; Remote Germany",
-   "posted": "2026-11-25",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-26",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8417094",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8417094&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8417094",
-   "scope": "Germany"
   },
   {
    "id": "greenhouse-feverup-5048544101",
@@ -4879,20 +5243,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-samsara-8395112",
-   "company": "Samsara",
-   "title": "Core Account Executive - France",
-   "location": "Remote - France",
-   "posted": "2026-11-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-09",
-   "url": "https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112",
-   "apply_url": "https://www.samsara.com/company/careers/roles/8395112?gh_jid=8395112",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-samsara-8395112&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-samsara-8395112",
-   "scope": "France"
-  },
-  {
    "id": "greenhouse-samsara-8395114",
    "company": "Samsara",
    "title": "Core Account Executive - DACH",
@@ -4904,20 +5254,6 @@
    "url": "https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114",
    "apply_url": "https://www.samsara.com/company/careers/roles/8395114?gh_jid=8395114",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-samsara-8395114&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-samsara-8395114",
-   "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-rubrik-8385531",
-   "company": "Rubrik",
-   "title": "Account Executive, Product Sales Specialist - Identity Resilience",
-   "location": "Germany, Remote; Germany - Remote",
-   "posted": "2026-11-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-30",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8385531&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8385531",
    "scope": "Germany"
   },
   {
@@ -4933,6 +5269,20 @@
    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8393244?gh_jid=8393244",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8393244&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8393244",
    "scope": "Netherlands"
+  },
+  {
+   "id": "greenhouse-rubrik-8385531",
+   "company": "Rubrik",
+   "title": "Account Executive, Product Sales Specialist - Identity Resilience",
+   "location": "Germany, Remote; Germany - Remote",
+   "posted": "2026-11-24",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-30",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8385531?gh_jid=8385531",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8385531&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8385531",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-rubrik-8366991",
@@ -5087,20 +5437,6 @@
    "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5291487007",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-zscaler-5291487007&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-zscaler-5291487007",
    "scope": "Netherlands"
-  },
-  {
-   "id": "lever-sysdig-26a72a69-7685-4553-8c89-89a5b8560e09",
-   "company": "Sysdig",
-   "title": "Staff Software Engineer (Monitor Team)",
-   "location": "Flexible - Italy",
-   "posted": "2026-11-23",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.lever.co/sysdig/26a72a69-7685-4553-8c89-89a5b8560e09",
-   "apply_url": "https://jobs.lever.co/sysdig/26a72a69-7685-4553-8c89-89a5b8560e09",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-sysdig-26a72a69-7685-4553-8c89-89a5b8560e09&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-sysdig-26a72a69-7685-4553-8c89-89a5b8560e09",
-   "scope": "Italy"
   },
   {
    "id": "greenhouse-rubrik-8396001",
@@ -5341,20 +5677,6 @@
    "scope": "Ireland"
   },
   {
-   "id": "greenhouse-neo4j-4730835006",
-   "company": "Neo4j",
-   "title": "Tech Lead, Backend - GraphAware Hume",
-   "location": "Prague, Czechia; Remote-EMEA",
-   "posted": "2026-11-19",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://boards.greenhouse.io/neo4j/jobs/4730835006?gh_jid=4730835006",
-   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730835006?gh_jid=4730835006",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730835006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730835006",
-   "scope": "EMEA"
-  },
-  {
    "id": "greenhouse-neo4j-4730834006",
    "company": "Neo4j",
    "title": "Tech Lead, Backend - GraphAware Hume",
@@ -5367,6 +5689,20 @@
    "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730834006?gh_jid=4730834006",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730834006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730834006",
    "scope": "Italy"
+  },
+  {
+   "id": "greenhouse-neo4j-4730835006",
+   "company": "Neo4j",
+   "title": "Tech Lead, Backend - GraphAware Hume",
+   "location": "Prague, Czechia; Remote-EMEA",
+   "posted": "2026-11-19",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://boards.greenhouse.io/neo4j/jobs/4730835006?gh_jid=4730835006",
+   "apply_url": "https://boards.greenhouse.io/neo4j/jobs/4730835006?gh_jid=4730835006",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-neo4j-4730835006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-neo4j-4730835006",
+   "scope": "EMEA"
   },
   {
    "id": "greenhouse-neo4j-4730836006",
@@ -5509,46 +5845,18 @@
    "scope": "Netherlands"
   },
   {
-   "id": "greenhouse-mozilla-8395642",
+   "id": "greenhouse-mozilla-8395647",
    "company": "Mozilla",
    "title": "Staff Software Engineer, Windows/Enterprise",
-   "location": "Remote Sweden; Remote Germany",
+   "location": "Remote Spain; Remote Germany",
    "posted": "2026-11-18",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395642&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395642",
-   "scope": "Sweden"
-  },
-  {
-   "id": "greenhouse-mozilla-8396542",
-   "company": "Mozilla",
-   "title": "Staff Software Engineer, Windows/Enterprise",
-   "location": "Remote Canada; Remote Germany",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396542&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396542",
-   "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-mozilla-8395665",
-   "company": "Mozilla",
-   "title": "Staff Software Engineer, Windows/Enterprise",
-   "location": "Remote Finland; Remote Germany",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395665&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395665",
-   "scope": "Finland"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395647&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395647",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-mozilla-8395653",
@@ -5565,18 +5873,32 @@
    "scope": "Netherlands"
   },
   {
-   "id": "greenhouse-mozilla-8395647",
+   "id": "greenhouse-mozilla-8395642",
    "company": "Mozilla",
    "title": "Staff Software Engineer, Windows/Enterprise",
-   "location": "Remote Spain; Remote Germany",
+   "location": "Remote Sweden; Remote Germany",
    "posted": "2026-11-18",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395647",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395647&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395647",
-   "scope": "Spain"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395642",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395642&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395642",
+   "scope": "Sweden"
+  },
+  {
+   "id": "greenhouse-mozilla-8394830",
+   "company": "Mozilla",
+   "title": "Staff Software Engineer, Windows/Enterprise",
+   "location": "Remote Germany",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8394830&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8394830",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-mozilla-8395637",
@@ -5607,6 +5929,34 @@
    "scope": "France"
   },
   {
+   "id": "greenhouse-mozilla-8395665",
+   "company": "Mozilla",
+   "title": "Staff Software Engineer, Windows/Enterprise",
+   "location": "Remote Finland; Remote Germany",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395665",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395665&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395665",
+   "scope": "Finland"
+  },
+  {
+   "id": "greenhouse-mozilla-8396542",
+   "company": "Mozilla",
+   "title": "Staff Software Engineer, Windows/Enterprise",
+   "location": "Remote Canada; Remote Germany",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396542",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396542&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396542",
+   "scope": "Germany"
+  },
+  {
    "id": "greenhouse-mozilla-8395632",
    "company": "Mozilla",
    "title": "Staff Software Engineer, Windows/Enterprise",
@@ -5621,18 +5971,46 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8394830",
+   "id": "greenhouse-mozilla-8395579",
    "company": "Mozilla",
-   "title": "Staff Software Engineer, Windows/Enterprise",
+   "title": "Senior Software Engineer, Windows/Enterprise",
+   "location": "Remote UK; Remote Germany",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395579&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395579",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-mozilla-8395586",
+   "company": "Mozilla",
+   "title": "Senior Software Engineer, Windows/Enterprise",
    "location": "Remote Germany",
    "posted": "2026-11-18",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8394830",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8394830&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8394830",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395586&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395586",
    "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-mozilla-8395587",
+   "company": "Mozilla",
+   "title": "Senior Software Engineer, Windows/Enterprise",
+   "location": "Remote Netherlands; Remote Germany",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395587&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395587",
+   "scope": "Netherlands"
   },
   {
    "id": "greenhouse-mozilla-8396509",
@@ -5691,34 +6069,6 @@
    "scope": "Belgium"
   },
   {
-   "id": "greenhouse-mozilla-8395586",
-   "company": "Mozilla",
-   "title": "Senior Software Engineer, Windows/Enterprise",
-   "location": "Remote Germany",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395586",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395586&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395586",
-   "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-mozilla-8395579",
-   "company": "Mozilla",
-   "title": "Senior Software Engineer, Windows/Enterprise",
-   "location": "Remote UK; Remote Germany",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395579",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395579&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395579",
-   "scope": "Germany"
-  },
-  {
    "id": "greenhouse-mozilla-8396525",
    "company": "Mozilla",
    "title": "Senior Software Engineer, Windows/Enterprise",
@@ -5731,20 +6081,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396525",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396525&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396525",
    "scope": "Finland"
-  },
-  {
-   "id": "greenhouse-mozilla-8395587",
-   "company": "Mozilla",
-   "title": "Senior Software Engineer, Windows/Enterprise",
-   "location": "Remote Netherlands; Remote Germany",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8395587",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8395587&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8395587",
-   "scope": "Netherlands"
   },
   {
    "id": "lever-jobandtalent-ec4e0a4e-dd14-481a-afdf-bca78e2a07d9",
@@ -5775,20 +6111,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-dropbox-8328519",
-   "company": "Dropbox",
-   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
-   "location": "Remote - Mexico; Mexico; Poland",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-19",
-   "url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
-   "apply_url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8328519&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8328519",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-dropbox-8328520",
    "company": "Dropbox",
    "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
@@ -5800,6 +6122,20 @@
    "url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
    "apply_url": "https://jobs.dropbox.com/listing/8328520?gh_jid=8328520",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8328520&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8328520",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-dropbox-8328519",
+   "company": "Dropbox",
+   "title": "Senior Atlassian Cloud Engineer, Jira Service Management",
+   "location": "Remote - Mexico; Mexico; Poland",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-19",
+   "url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
+   "apply_url": "https://jobs.dropbox.com/listing/8328519?gh_jid=8328519",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8328519&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8328519",
    "scope": "Poland"
   },
   {
@@ -5817,20 +6153,6 @@
    "scope": "Europe"
   },
   {
-   "id": "greenhouse-affirm-8201566003",
-   "company": "Affirm",
-   "title": "Software Engineer II, Backend",
-   "location": "Remote UK; Remote Poland; Remote Spain",
-   "posted": "2026-11-18",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8201566003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8201566003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-8197315003",
    "company": "Affirm",
    "title": "Software Engineer II, Backend",
@@ -5842,6 +6164,20 @@
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8197315003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8197315003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8197315003",
+   "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-8201566003",
+   "company": "Affirm",
+   "title": "Software Engineer II, Backend",
+   "location": "Remote UK; Remote Poland; Remote Spain",
+   "posted": "2026-11-18",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-18",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8201566003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8201566003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8201566003",
    "scope": "Poland"
   },
   {
@@ -5901,18 +6237,18 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-mozilla-8396611",
+   "id": "greenhouse-mozilla-8396578",
    "company": "Mozilla",
    "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
-   "location": "Remote Finland; Remote France",
+   "location": "Remote Germany; Remote France",
    "posted": "2026-11-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396611&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396611",
-   "scope": "Finland"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396578&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396578",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-mozilla-8396595",
@@ -5929,46 +6265,32 @@
    "scope": "Belgium"
   },
   {
-   "id": "greenhouse-mozilla-8396601",
+   "id": "greenhouse-mozilla-8396589",
    "company": "Mozilla",
    "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
-   "location": "Remote Sweden; Remote France",
+   "location": "Remote UK; Remote France",
    "posted": "2026-11-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396601&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396601",
-   "scope": "Sweden"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396589&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396589",
+   "scope": "France"
   },
   {
-   "id": "greenhouse-mozilla-8396602",
+   "id": "greenhouse-mozilla-8396611",
    "company": "Mozilla",
    "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
-   "location": "Remote Spain; Remote France",
+   "location": "Remote Finland; Remote France",
    "posted": "2026-11-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396602&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396602",
-   "scope": "Spain"
-  },
-  {
-   "id": "greenhouse-mozilla-8396578",
-   "company": "Mozilla",
-   "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
-   "location": "Remote Germany; Remote France",
-   "posted": "2026-11-17",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396578",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396578&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396578",
-   "scope": "Germany"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396611",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396611&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396611",
+   "scope": "Finland"
   },
   {
    "id": "greenhouse-mozilla-8396608",
@@ -5985,18 +6307,32 @@
    "scope": "Netherlands"
   },
   {
-   "id": "greenhouse-mozilla-8396589",
+   "id": "greenhouse-mozilla-8396602",
    "company": "Mozilla",
    "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
-   "location": "Remote UK; Remote France",
+   "location": "Remote Spain; Remote France",
    "posted": "2026-11-17",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-18",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396589",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396589&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396589",
-   "scope": "France"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396602",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396602&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396602",
+   "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-mozilla-8396601",
+   "company": "Mozilla",
+   "title": "Staff Performance Engineer, JavaScript Engine (SpiderMonkey)",
+   "location": "Remote Sweden; Remote France",
+   "posted": "2026-11-17",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-18",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8396601",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8396601&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8396601",
+   "scope": "Sweden"
   },
   {
    "id": "greenhouse-mozilla-8394825",
@@ -6601,6 +6937,20 @@
    "scope": "France"
   },
   {
+   "id": "greenhouse-rubrik-8230692",
+   "company": "Rubrik",
+   "title": "Account Executive, Sweden",
+   "location": "Sweden; Sweden - Remote",
+   "posted": "2026-11-12",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-22",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8230692?gh_jid=8230692",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8230692?gh_jid=8230692",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8230692&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8230692",
+   "scope": "Sweden"
+  },
+  {
    "id": "greenhouse-rubrik-8359500",
    "company": "Rubrik",
    "title": "Account Executive, Product Sales Specialist - Unstructured Data",
@@ -6615,17 +6965,17 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-rubrik-8382682",
+   "id": "greenhouse-rubrik-8382696",
    "company": "Rubrik",
    "title": "Account Executive, Named - Germany",
-   "location": "Munich, Bavaria, Germany; Germany - Remote",
+   "location": "Stuttgart, Baden-Württemberg, Germany; Germany - Remote",
    "posted": "2026-11-12",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-12",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8382682?gh_jid=8382682",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382682?gh_jid=8382682",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382682&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382682",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382696&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382696",
    "scope": "Germany"
   },
   {
@@ -6657,31 +7007,17 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-rubrik-8382713",
+   "id": "greenhouse-rubrik-8382682",
    "company": "Rubrik",
    "title": "Account Executive, Named - Germany",
-   "location": "Berlin, Germany; Germany - Remote",
+   "location": "Munich, Bavaria, Germany; Germany - Remote",
    "posted": "2026-11-12",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-12",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8382713?gh_jid=8382713",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382713?gh_jid=8382713",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382713&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382713",
-   "scope": "Germany"
-  },
-  {
-   "id": "greenhouse-rubrik-8382696",
-   "company": "Rubrik",
-   "title": "Account Executive, Named - Germany",
-   "location": "Stuttgart, Baden-Württemberg, Germany; Germany - Remote",
-   "posted": "2026-11-12",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-12",
-   "url": "https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696",
-   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382696?gh_jid=8382696",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382696&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382696",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8382682?gh_jid=8382682",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382682?gh_jid=8382682",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382682&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382682",
    "scope": "Germany"
   },
   {
@@ -6696,6 +7032,20 @@
    "url": "https://www.rubrik.com/company/careers/departments/job.8382689?gh_jid=8382689",
    "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382689?gh_jid=8382689",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382689&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382689",
+   "scope": "Germany"
+  },
+  {
+   "id": "greenhouse-rubrik-8382713",
+   "company": "Rubrik",
+   "title": "Account Executive, Named - Germany",
+   "location": "Berlin, Germany; Germany - Remote",
+   "posted": "2026-11-12",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-12",
+   "url": "https://www.rubrik.com/company/careers/departments/job.8382713?gh_jid=8382713",
+   "apply_url": "https://www.rubrik.com/company/careers/departments/job.8382713?gh_jid=8382713",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-rubrik-8382713&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-rubrik-8382713",
    "scope": "Germany"
   },
   {
@@ -6839,17 +7189,17 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-dropbox-8356939",
+   "id": "greenhouse-dropbox-8356941",
    "company": "Dropbox",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-   "location": "Remote - Ireland; Canada; Ireland; US",
+   "location": "Remote - US: Select locations; Canada; Ireland; US",
    "posted": "2026-11-12",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-13",
-   "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
-   "apply_url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8356939&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8356939",
+   "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+   "apply_url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8356941&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8356941",
    "scope": "Ireland"
   },
   {
@@ -6867,17 +7217,17 @@
    "scope": "Ireland"
   },
   {
-   "id": "greenhouse-dropbox-8356941",
+   "id": "greenhouse-dropbox-8356939",
    "company": "Dropbox",
    "title": "Senior Client Platform Engineer, Endpoint Platform & Automation",
-   "location": "Remote - US: Select locations; Canada; Ireland; US",
+   "location": "Remote - Ireland; Canada; Ireland; US",
    "posted": "2026-11-12",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-13",
-   "url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
-   "apply_url": "https://jobs.dropbox.com/listing/8356941?gh_jid=8356941",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8356941&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8356941",
+   "url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+   "apply_url": "https://jobs.dropbox.com/listing/8356939?gh_jid=8356939",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8356939&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8356939",
    "scope": "Ireland"
   },
   {
@@ -6923,20 +7273,6 @@
    "scope": "Luxembourg"
   },
   {
-   "id": "greenhouse-affirm-8200180003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Fullstack (International Accelerator)",
-   "location": "Remote Poland; Remote Spain; Remote UK",
-   "posted": "2026-11-12",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-27",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8200180003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8200180003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-8200178003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Fullstack (International Accelerator)",
@@ -6949,6 +7285,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8200178003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8200178003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8200178003",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-affirm-8200180003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Fullstack (International Accelerator)",
+   "location": "Remote Poland; Remote Spain; Remote UK",
+   "posted": "2026-11-12",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-27",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8200180003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8200180003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8200180003",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-veriff-8926407002",
@@ -7021,20 +7371,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8360414",
-   "company": "Mozilla",
-   "title": "Field Marketing Manager, Firefox Enterprise",
-   "location": "Remote France",
-   "posted": "2026-11-11",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-11",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8360414&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8360414",
-   "scope": "France"
-  },
-  {
    "id": "greenhouse-mozilla-8360089",
    "company": "Mozilla",
    "title": "Field Marketing Manager, Firefox Enterprise",
@@ -7046,6 +7382,20 @@
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360089",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8360089&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8360089",
+   "scope": "France"
+  },
+  {
+   "id": "greenhouse-mozilla-8360414",
+   "company": "Mozilla",
+   "title": "Field Marketing Manager, Firefox Enterprise",
+   "location": "Remote France",
+   "posted": "2026-11-11",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-11",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8360414",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8360414&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8360414",
    "scope": "France"
   },
   {
@@ -7089,20 +7439,6 @@
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8358480?gh_jid=8358480",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-cloudflare-8358480&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-cloudflare-8358480",
    "scope": "Spain"
-  },
-  {
-   "id": "greenhouse-veriff-8936196002",
-   "company": "Veriff",
-   "title": "Strategic Alliances Manager",
-   "location": "USA/EMEA; USA (Remote)",
-   "posted": "2026-11-10",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-11",
-   "url": "https://www.veriff.com/careers/position/8936196002?gh_jid=8936196002",
-   "apply_url": "https://www.veriff.com/careers/position/8936196002?gh_jid=8936196002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-veriff-8936196002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-veriff-8936196002",
-   "scope": "EMEA"
   },
   {
    "id": "lever-veeva-2c881dd4-7432-499a-89a0-6b424b8c5642",
@@ -7609,20 +7945,6 @@
    "scope": "Ireland"
   },
   {
-   "id": "greenhouse-mozilla-8353272",
-   "company": "Mozilla",
-   "title": "iOS Software Engineer",
-   "location": "Remote Germany; Remote Canada",
-   "posted": "2026-11-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8353272",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8353272&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8353272",
-   "scope": "Germany"
-  },
-  {
    "id": "greenhouse-feverup-5026515101",
    "company": "Fever",
    "title": "Senior Analytics Engineer (Data Modeling & BI)",
@@ -7973,34 +8295,6 @@
    "scope": "Poland"
   },
   {
-   "id": "ashby-elevenlabs-a435a526-e2b3-4fcf-a732-0e70864178bb",
-   "company": "ElevenLabs",
-   "title": "Finance Systems Lead",
-   "location": "United Kingdom; Belgium; Poland; France",
-   "posted": "2026-11-01",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/a435a526-e2b3-4fcf-a732-0e70864178bb",
-   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/a435a526-e2b3-4fcf-a732-0e70864178bb",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-elevenlabs-a435a526-e2b3-4fcf-a732-0e70864178bb&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-elevenlabs-a435a526-e2b3-4fcf-a732-0e70864178bb",
-   "scope": "Belgium"
-  },
-  {
-   "id": "ashby-elevenlabs-3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6",
-   "company": "ElevenLabs",
-   "title": "Equity Administrator",
-   "location": "New York; Dublin; London",
-   "posted": "2026-11-01",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/ElevenLabs/3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6",
-   "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-elevenlabs-3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-elevenlabs-3e9f8e45-cd55-4fb9-9452-0ebbd6e15de6",
-   "scope": "Ireland"
-  },
-  {
    "id": "ashby-supabase-a069c886-1107-408e-88b4-e1aa8d33d4bc",
    "company": "Supabase",
    "title": "Account Executive (German-Speaking)",
@@ -8041,20 +8335,6 @@
    "apply_url": "https://jobs.ashbyhq.com/n8n/2c392f55-f31e-4503-8c8e-bae5be5f62c4",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-n8n-2c392f55-f31e-4503-8c8e-bae5be5f62c4&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-n8n-2c392f55-f31e-4503-8c8e-bae5be5f62c4",
    "scope": "Netherlands"
-  },
-  {
-   "id": "ashby-n8n-70098d15-bf0f-4fce-b415-310d38195e4e",
-   "company": "n8n",
-   "title": "Enterprise Account Executive, Major Accounts (UK & I)",
-   "location": "United Kingdom; Ireland",
-   "posted": "2026-10-31",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/n8n/70098d15-bf0f-4fce-b415-310d38195e4e",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/70098d15-bf0f-4fce-b415-310d38195e4e",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-n8n-70098d15-bf0f-4fce-b415-310d38195e4e&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-n8n-70098d15-bf0f-4fce-b415-310d38195e4e",
-   "scope": "Ireland"
   },
   {
    "id": "ashby-n8n-7a223f15-4d26-4515-837c-dc8a3bcd98d4",
@@ -8155,6 +8435,20 @@
    "scope": "Finland"
   },
   {
+   "id": "greenhouse-wrike-4748783005",
+   "company": "Wrike",
+   "title": "Senior CloudOps Engineer (Network Engineer)",
+   "location": "Prague; Cyprus; Czech Republic; Estonia - Remote; France",
+   "posted": "2026-10-29",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4748783005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4748783005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4748783005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4748783005",
+   "scope": "Estonia"
+  },
+  {
    "id": "greenhouse-wrike-4748781005",
    "company": "Wrike",
    "title": "Senior CloudOps Engineer (Network Engineer)",
@@ -8181,20 +8475,6 @@
    "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4748784005",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4748784005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4748784005",
    "scope": "Czechia"
-  },
-  {
-   "id": "greenhouse-wrike-4748783005",
-   "company": "Wrike",
-   "title": "Senior CloudOps Engineer (Network Engineer)",
-   "location": "Prague; Cyprus; Czech Republic; Estonia - Remote; France",
-   "posted": "2026-10-29",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4748783005",
-   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4748783005",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4748783005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4748783005",
-   "scope": "Estonia"
   },
   {
    "id": "greenhouse-wrike-4748782005",
@@ -8547,20 +8827,6 @@
    "scope": "Portugal"
   },
   {
-   "id": "greenhouse-affirm-8040394003",
-   "company": "Affirm",
-   "title": "Software Engineer II, Fullstack (Repayment UX)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-10-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040394003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040394003",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-affirm-8040392003",
    "company": "Affirm",
    "title": "Software Engineer II, Fullstack (Repayment UX)",
@@ -8573,6 +8839,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040392003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040392003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040392003",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-8040394003",
+   "company": "Affirm",
+   "title": "Software Engineer II, Fullstack (Repayment UX)",
+   "location": "Remote Spain; Remote Poland",
+   "posted": "2026-10-27",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8040394003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8040394003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8040394003",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-affirm-8040380003",
@@ -8631,17 +8911,17 @@
    "scope": "Poland"
   },
   {
-   "id": "greenhouse-affirm-8041423003",
+   "id": "greenhouse-affirm-8013440003",
    "company": "Affirm",
    "title": "Manager, Machine Learning Engineering, Checkout",
-   "location": "Remote Poland; Remote Spain; Remote UK",
+   "location": "Remote UK; Remote Poland; Remote Spain",
    "posted": "2026-10-27",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8041423003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8041423003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8013440003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8013440003",
    "scope": "Poland"
   },
   {
@@ -8659,17 +8939,17 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-affirm-8013440003",
+   "id": "greenhouse-affirm-8041423003",
    "company": "Affirm",
    "title": "Manager, Machine Learning Engineering, Checkout",
-   "location": "Remote UK; Remote Poland; Remote Spain",
+   "location": "Remote Poland; Remote Spain; Remote UK",
    "posted": "2026-10-27",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8013440003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8013440003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8013440003",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8041423003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8041423003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8041423003",
    "scope": "Poland"
   },
   {
@@ -9093,18 +9373,18 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-mozilla-8315181",
+   "id": "greenhouse-mozilla-8315189",
    "company": "Mozilla",
    "title": "Staff Software Engineer, Tools & Systems",
-   "location": "Remote Germany; Remote Canada",
+   "location": "Remote Finland; Remote Canada",
    "posted": "2026-10-22",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315181&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315181",
-   "scope": "Germany"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315189&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315189",
+   "scope": "Finland"
   },
   {
    "id": "greenhouse-mozilla-8315175",
@@ -9163,18 +9443,18 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-mozilla-8315189",
+   "id": "greenhouse-mozilla-8315181",
    "company": "Mozilla",
    "title": "Staff Software Engineer, Tools & Systems",
-   "location": "Remote Finland; Remote Canada",
+   "location": "Remote Germany; Remote Canada",
    "posted": "2026-10-22",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315189",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315189&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315189",
-   "scope": "Finland"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315181",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315181&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315181",
+   "scope": "Germany"
   },
   {
    "id": "greenhouse-mozilla-8315191",
@@ -9191,18 +9471,18 @@
    "scope": "Belgium"
   },
   {
-   "id": "greenhouse-mozilla-8315350",
+   "id": "greenhouse-mozilla-8315278",
    "company": "Mozilla",
    "title": "Senior Software Engineer, Privacy",
-   "location": "Remote Netherlands; Remote Germany",
+   "location": "Remote Spain; Remote Germany",
    "posted": "2026-10-22",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315350&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315350",
-   "scope": "Netherlands"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315278&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315278",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-mozilla-8301275",
@@ -9275,18 +9555,18 @@
    "scope": "Belgium"
   },
   {
-   "id": "greenhouse-mozilla-8315278",
+   "id": "greenhouse-mozilla-8315350",
    "company": "Mozilla",
    "title": "Senior Software Engineer, Privacy",
-   "location": "Remote Spain; Remote Germany",
+   "location": "Remote Netherlands; Remote Germany",
    "posted": "2026-10-22",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315278",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315278&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315278",
-   "scope": "Spain"
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8315350",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8315350&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8315350",
+   "scope": "Netherlands"
   },
   {
    "id": "greenhouse-mozilla-8315412",
@@ -9303,18 +9583,18 @@
    "scope": "Sweden"
   },
   {
-   "id": "greenhouse-wrike-4745851005",
+   "id": "greenhouse-wrike-4745849005",
    "company": "Wrike",
    "title": "Senior Product Manager, AI Platform & Ecosystem",
-   "location": "Estonia - Remote; Cyprus; Czech Republic; Estonia",
+   "location": "Czech Republic - Remote; Cyprus; Czech Republic; Estonia",
    "posted": "2026-10-21",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-14",
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745851005",
-   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745851005",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745851005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745851005",
-   "scope": "Estonia"
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745849005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745849005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745849005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745849005",
+   "scope": "Czechia"
   },
   {
    "id": "greenhouse-wrike-4745850005",
@@ -9331,32 +9611,18 @@
    "scope": "Cyprus"
   },
   {
-   "id": "greenhouse-wrike-4745849005",
+   "id": "greenhouse-wrike-4745851005",
    "company": "Wrike",
    "title": "Senior Product Manager, AI Platform & Ecosystem",
-   "location": "Czech Republic - Remote; Cyprus; Czech Republic; Estonia",
+   "location": "Estonia - Remote; Cyprus; Czech Republic; Estonia",
    "posted": "2026-10-21",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-14",
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745849005",
-   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745849005",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745849005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745849005",
-   "scope": "Czechia"
-  },
-  {
-   "id": "greenhouse-wrike-4745853005",
-   "company": "Wrike",
-   "title": "Senior Product Manager, AI Platform & Ecosystem",
-   "location": "Lithuania - Remote; Cyprus; Czech Republic; Estonia",
-   "posted": "2026-10-21",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-14",
-   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745853005",
-   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745853005",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745853005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745853005",
-   "scope": "Lithuania"
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745851005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745851005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745851005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745851005",
+   "scope": "Estonia"
   },
   {
    "id": "greenhouse-wrike-4745852005",
@@ -9371,6 +9637,20 @@
    "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745852005",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745852005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745852005",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-wrike-4745853005",
+   "company": "Wrike",
+   "title": "Senior Product Manager, AI Platform & Ecosystem",
+   "location": "Lithuania - Remote; Cyprus; Czech Republic; Estonia",
+   "posted": "2026-10-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-14",
+   "url": "https://job-boards.greenhouse.io/wrike/jobs/4745853005",
+   "apply_url": "https://job-boards.greenhouse.io/wrike/jobs/4745853005",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wrike-4745853005&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wrike-4745853005",
+   "scope": "Lithuania"
   },
   {
    "id": "greenhouse-wrike-4745854005",
@@ -9667,17 +9947,17 @@
    "scope": "France"
   },
   {
-   "id": "ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "company": "n8n",
-   "title": "Engineering Manager | Remote | Europe",
-   "location": "Germany; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "id": "greenhouse-mozilla-8303336",
+   "company": "Mozilla",
+   "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
+   "location": "Remote Germany; Remote Canada; Remote Denmark; Remote France; Remote UK",
    "posted": "2026-10-20",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-24",
-   "url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/2ac306a9-1d24-4b19-8261-32902b7dd423",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-n8n-2ac306a9-1d24-4b19-8261-32902b7dd423",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-11",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
+   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8303336&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8303336",
    "scope": "Germany"
   },
   {
@@ -9693,20 +9973,6 @@
    "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303335",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8303335&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8303335",
    "scope": "Denmark"
-  },
-  {
-   "id": "greenhouse-mozilla-8303336",
-   "company": "Mozilla",
-   "title": "Contract Staff Software Engineer-Bug Burndown, Firefox",
-   "location": "Remote Germany; Remote Canada; Remote Denmark; Remote France; Remote UK",
-   "posted": "2026-10-20",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-11",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
-   "apply_url": "https://job-boards.greenhouse.io/mozilla/jobs/8303336",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-mozilla-8303336&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-mozilla-8303336",
-   "scope": "Germany"
   },
   {
    "id": "greenhouse-mozilla-8247430",
@@ -9821,34 +10087,6 @@
    "scope": "Italy"
   },
   {
-   "id": "greenhouse-affirm-8034649003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Comms Core)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-10-19",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8034649003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8034649003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8034649003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8034649003",
-   "scope": "Spain"
-  },
-  {
-   "id": "greenhouse-affirm-8034651003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Comms Core)",
-   "location": "Remote Poland; Remote Spain",
-   "posted": "2026-10-19",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/8034651003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-8034651003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-8034651003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-mozilla-8248113",
    "company": "Mozilla",
    "title": "Policy Communications Lead, Europe",
@@ -9919,20 +10157,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-dropbox-8280094",
-   "company": "Dropbox",
-   "title": "Senior Corporate Enterprise Platform Engineer, Windows",
-   "location": "Remote - Canada: Select locations; Canada; Ireland; US",
-   "posted": "2026-10-16",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
-   "apply_url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8280094&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8280094",
-   "scope": "Ireland"
-  },
-  {
    "id": "greenhouse-dropbox-8280093",
    "company": "Dropbox",
    "title": "Senior Corporate Enterprise Platform Engineer, Windows",
@@ -9944,6 +10168,20 @@
    "url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
    "apply_url": "https://jobs.dropbox.com/listing/8280093?gh_jid=8280093",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8280093&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8280093",
+   "scope": "Ireland"
+  },
+  {
+   "id": "greenhouse-dropbox-8280094",
+   "company": "Dropbox",
+   "title": "Senior Corporate Enterprise Platform Engineer, Windows",
+   "location": "Remote - Canada: Select locations; Canada; Ireland; US",
+   "posted": "2026-10-16",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
+   "apply_url": "https://jobs.dropbox.com/listing/8280094?gh_jid=8280094",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dropbox-8280094&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dropbox-8280094",
    "scope": "Ireland"
   },
   {
@@ -9989,20 +10227,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-databricks-8892970002",
-   "company": "Databricks",
-   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
-   "location": "Remote - France; London, United Kingdom",
-   "posted": "2026-10-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892970002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892970002",
-   "scope": "France"
-  },
-  {
    "id": "greenhouse-databricks-8892968002",
    "company": "Databricks",
    "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
@@ -10015,6 +10239,20 @@
    "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892968002",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892968002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892968002",
    "scope": "Sweden"
+  },
+  {
+   "id": "greenhouse-databricks-8892970002",
+   "company": "Databricks",
+   "title": "Lead Solutions Architect - Generative AI (EMEA Emerging DNB)",
+   "location": "Remote - France; London, United Kingdom",
+   "posted": "2026-10-15",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "apply_url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8892970002",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-databricks-8892970002&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-databricks-8892970002",
+   "scope": "France"
   },
   {
    "id": "ashby-cohere-f74933db-e97f-41c9-97ab-daa57880a12b",
@@ -11487,20 +11725,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-zscaler-5231506007",
-   "company": "Zscaler",
-   "title": "Regional Director, Enterprise",
-   "location": "Remote - Germany",
-   "posted": "2026-09-15",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/zscaler/jobs/5231506007",
-   "apply_url": "https://job-boards.greenhouse.io/zscaler/jobs/5231506007",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-zscaler-5231506007&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-zscaler-5231506007",
-   "scope": "Germany"
-  },
-  {
    "id": "lever-veeva-3fa519be-224f-4983-acce-ac7dc008e4f9",
    "company": "Veeva",
    "title": "Account Partner - CRO",
@@ -12145,6 +12369,20 @@
    "scope": "Poland"
   },
   {
+   "id": "greenhouse-affirm-7931494003",
+   "company": "Affirm",
+   "title": "Staff Software Engineer, Backend (Identity International)",
+   "location": "Remote Spain; Remote Poland; Remote UK",
+   "posted": "2026-08-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931494003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931494003",
+   "scope": "Spain"
+  },
+  {
    "id": "greenhouse-affirm-7979134003",
    "company": "Affirm",
    "title": "Staff Software Engineer, Backend (Identity International)",
@@ -12171,20 +12409,6 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931496003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931496003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931496003",
    "scope": "Poland"
-  },
-  {
-   "id": "greenhouse-affirm-7931494003",
-   "company": "Affirm",
-   "title": "Staff Software Engineer, Backend (Identity International)",
-   "location": "Remote Spain; Remote Poland; Remote UK",
-   "posted": "2026-08-28",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7931494003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7931494003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7931494003",
-   "scope": "Spain"
   },
   {
    "id": "lever-veeva-69d4d6bc-966c-45d6-a6da-a4d4caa58398",
@@ -12285,20 +12509,6 @@
    "scope": "Denmark"
   },
   {
-   "id": "greenhouse-dataiku-6148066004",
-   "company": "Dataiku",
-   "title": "Infrastructure Engineer",
-   "location": "France, Remote",
-   "posted": "2026-08-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/dataiku/jobs/6148066004",
-   "apply_url": "https://job-boards.greenhouse.io/dataiku/jobs/6148066004",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-dataiku-6148066004&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-dataiku-6148066004",
-   "scope": "France"
-  },
-  {
    "id": "ashby-elevenlabs-d16a7ad6-ffbd-4655-8716-4872263f99ce",
    "company": "ElevenLabs",
    "title": "Developer Experience Engineer",
@@ -12311,20 +12521,6 @@
    "apply_url": "https://jobs.ashbyhq.com/ElevenLabs/d16a7ad6-ffbd-4655-8716-4872263f99ce",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=ashby-elevenlabs-d16a7ad6-ffbd-4655-8716-4872263f99ce&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=ashby-elevenlabs-d16a7ad6-ffbd-4655-8716-4872263f99ce",
    "scope": "Europe"
-  },
-  {
-   "id": "greenhouse-wizinc-4707178006",
-   "company": "Wiz",
-   "title": "Security Engineer - Product",
-   "location": "Paris, France; Remote - France; United Kingdom",
-   "posted": "2026-08-21",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://www.wiz.io/careers/job/4707178006/:title?gh_jid=4707178006",
-   "apply_url": "https://www.wiz.io/careers/job/4707178006/:title?gh_jid=4707178006",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wizinc-4707178006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wizinc-4707178006",
-   "scope": "France"
   },
   {
    "id": "greenhouse-wizinc-4707177006",
@@ -12353,6 +12549,20 @@
    "apply_url": "https://www.wiz.io/careers/job/4707179006/:title?gh_jid=4707179006",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wizinc-4707179006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wizinc-4707179006",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-wizinc-4707178006",
+   "company": "Wiz",
+   "title": "Security Engineer - Product",
+   "location": "Paris, France; Remote - France; United Kingdom",
+   "posted": "2026-08-21",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://www.wiz.io/careers/job/4707178006/:title?gh_jid=4707178006",
+   "apply_url": "https://www.wiz.io/careers/job/4707178006/:title?gh_jid=4707178006",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-wizinc-4707178006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-wizinc-4707178006",
+   "scope": "France"
   },
   {
    "id": "greenhouse-wizinc-4707180006",
@@ -12705,20 +12915,6 @@
    "scope": "France"
   },
   {
-   "id": "greenhouse-affirm-7820446003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
-   "location": "Remote Spain; Remote Poland",
-   "posted": "2026-08-05",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820446003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820446003",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-affirm-7820448003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
@@ -12731,6 +12927,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820448003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820448003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820448003",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-affirm-7820446003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Backend (Card Integrations and Payments Experience)",
+   "location": "Remote Spain; Remote Poland",
+   "posted": "2026-08-05",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7820446003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7820446003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7820446003",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-moniepoint-4944062101",
@@ -12789,20 +12999,6 @@
    "scope": "Germany"
   },
   {
-   "id": "greenhouse-moniepoint-4943306101",
-   "company": "Moniepoint",
-   "title": "Senior Data Analyst - Fraud",
-   "location": "Remote, Poland; London, England, United Kingdom",
-   "posted": "2026-08-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-01",
-   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4943306101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4943306101",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-moniepoint-4943301101",
    "company": "Moniepoint",
    "title": "Senior Data Analyst - Fraud",
@@ -12815,6 +13011,20 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943301101",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4943301101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4943301101",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-moniepoint-4943306101",
+   "company": "Moniepoint",
+   "title": "Senior Data Analyst - Fraud",
+   "location": "Remote, Poland; London, England, United Kingdom",
+   "posted": "2026-08-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-01",
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4943306101",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4943306101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4943306101",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-zscaler-5197821007",
@@ -12901,20 +13111,6 @@
    "scope": "Lithuania"
   },
   {
-   "id": "greenhouse-moniepoint-4941696101",
-   "company": "Moniepoint",
-   "title": "Analytics Manager",
-   "location": "Remote, Spain; Lagos, Nigeria",
-   "posted": "2026-07-30",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-12",
-   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4941696101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4941696101",
-   "scope": "Spain"
-  },
-  {
    "id": "greenhouse-moniepoint-4941669101",
    "company": "Moniepoint",
    "title": "Analytics Manager",
@@ -12927,6 +13123,20 @@
    "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941669101",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4941669101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4941669101",
    "scope": "Poland"
+  },
+  {
+   "id": "greenhouse-moniepoint-4941696101",
+   "company": "Moniepoint",
+   "title": "Analytics Manager",
+   "location": "Remote, Spain; Lagos, Nigeria",
+   "posted": "2026-07-30",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-12",
+   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/4941696101",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-moniepoint-4941696101&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-moniepoint-4941696101",
+   "scope": "Spain"
   },
   {
    "id": "greenhouse-okta-8087739",
@@ -13195,20 +13405,6 @@
    "scope": "Spain"
   },
   {
-   "id": "greenhouse-affirm-7799933003",
-   "company": "Affirm",
-   "title": "Senior Software Engineer, Mobile (Repayment UX)",
-   "location": "Remote Poland; Remote Spain",
-   "posted": "2026-07-14",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
-   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799933003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799933003",
-   "scope": "Poland"
-  },
-  {
    "id": "greenhouse-affirm-7799935003",
    "company": "Affirm",
    "title": "Senior Software Engineer, Mobile (Repayment UX)",
@@ -13221,6 +13417,20 @@
    "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799935003",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799935003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799935003",
    "scope": "Spain"
+  },
+  {
+   "id": "greenhouse-affirm-7799933003",
+   "company": "Affirm",
+   "title": "Senior Software Engineer, Mobile (Repayment UX)",
+   "location": "Remote Poland; Remote Spain",
+   "posted": "2026-07-14",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
+   "apply_url": "https://job-boards.greenhouse.io/affirm/jobs/7799933003",
+   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-affirm-7799933003&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-affirm-7799933003",
+   "scope": "Poland"
   },
   {
    "id": "greenhouse-wrike-4713775005",
@@ -13459,20 +13669,6 @@
    "apply_url": "https://job-boards.greenhouse.io/reddit/jobs/8018517",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-reddit-8018517&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-reddit-8018517",
    "scope": "Netherlands"
-  },
-  {
-   "id": "lever-sysdig-d2a83ec4-3b48-4cac-bb7e-63140056f291",
-   "company": "Sysdig",
-   "title": "Staff Software Engineer (Monitor Team)",
-   "location": "Flexible - Serbia; Flexible, Spain",
-   "posted": "2026-06-18",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.lever.co/sysdig/d2a83ec4-3b48-4cac-bb7e-63140056f291",
-   "apply_url": "https://jobs.lever.co/sysdig/d2a83ec4-3b48-4cac-bb7e-63140056f291",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-sysdig-d2a83ec4-3b48-4cac-bb7e-63140056f291&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-sysdig-d2a83ec4-3b48-4cac-bb7e-63140056f291",
-   "scope": "Spain"
   },
   {
    "id": "ashby-temporal-8d36eacb-61cf-466d-ba9a-d5849d3312eb",
@@ -14453,20 +14649,6 @@
    "apply_url": "https://jobs.lever.co/veeva/b52a5f7a-78cc-4777-8766-8a15dc911ce8",
    "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=lever-veeva-b52a5f7a-78cc-4777-8766-8a15dc911ce8&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=lever-veeva-b52a5f7a-78cc-4777-8766-8a15dc911ce8",
    "scope": "Hungary"
-  },
-  {
-   "id": "greenhouse-chainguard-4628469006",
-   "company": "Chainguard",
-   "title": "Regional Director Sales - CEUR",
-   "location": "Germany - Remote; Remote - Germany",
-   "posted": "2026-01-06",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/chainguard/jobs/4628469006",
-   "apply_url": "https://job-boards.greenhouse.io/chainguard/jobs/4628469006",
-   "fill_url": "https://jobalfred.com/go/?list=remote-eu&job=greenhouse-chainguard-4628469006&utm_source=github&utm_medium=job_list&utm_campaign=remote_eu&utm_content=greenhouse-chainguard-4628469006",
-   "scope": "Germany"
   }
  ]
 }
