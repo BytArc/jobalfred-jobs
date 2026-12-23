@@ -1,11 +1,63 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-22T12:40:13+00:00",
- "count": 341,
+ "built": "2026-12-23T12:17:42+00:00",
+ "count": 334,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef",
+   "company": "Thought Machine",
+   "title": "Senior Full Stack Engineer",
+   "location": "Portugal, Lisbon",
+   "posted": "2026-12-23",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-11-05",
+   "url": "https://jobs.ashbyhq.com/thought-machine/9fc80390-1727-4c01-b3b1-7ce9895307ef",
+   "apply_url": "https://jobs.ashbyhq.com/thought-machine/9fc80390-1727-4c01-b3b1-7ce9895307ef",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef"
+  },
+  {
+   "id": "ashby-n8n-b220e418-7989-456b-a900-01bb9655992d",
+   "company": "n8n",
+   "title": "Talent Operations & Enablement Partner",
+   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-12-23",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-23",
+   "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-b220e418-7989-456b-a900-01bb9655992d&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-b220e418-7989-456b-a900-01bb9655992d"
+  },
+  {
+   "id": "greenhouse-swordhealth-4562247009",
+   "company": "Sword Health",
+   "title": "Product Manager, Thrive",
+   "location": "Remote - Portugal",
+   "posted": "2026-12-22",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-23",
+   "url": "https://job-boards.greenhouse.io/swordhealth/jobs/4562247009",
+   "apply_url": "https://job-boards.greenhouse.io/swordhealth/jobs/4562247009",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-swordhealth-4562247009&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-swordhealth-4562247009"
+  },
+  {
+   "id": "ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d",
+   "company": "Paddle",
+   "title": "Engineering Manager (Seller Risk)",
+   "location": "UK; Portugal; Ireland",
+   "posted": "2026-12-22",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-23",
+   "url": "https://jobs.ashbyhq.com/paddle/426f38b1-0dae-44fe-8da0-a3b0418e837d",
+   "apply_url": "https://jobs.ashbyhq.com/paddle/426f38b1-0dae-44fe-8da0-a3b0418e837d",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-paddle-426f38b1-0dae-44fe-8da0-a3b0418e837d"
+  },
   {
    "id": "greenhouse-squarespace-8507419",
    "company": "Squarespace",
@@ -161,32 +213,6 @@
    "url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
    "apply_url": "https://jobs.ashbyhq.com/pleo/2e9e0af8-6bc9-4f8d-999b-acba739ef609",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-2e9e0af8-6bc9-4f8d-999b-acba739ef609"
-  },
-  {
-   "id": "ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "company": "Pleo",
-   "title": "GTM Enablement Specialist",
-   "location": "Lisbon; London; Madrid",
-   "posted": "2026-12-18",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/ee4e6ac1-4492-462c-be32-2bf00e5907ac",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-ee4e6ac1-4492-462c-be32-2bf00e5907ac"
-  },
-  {
-   "id": "ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb",
-   "company": "Pleo",
-   "title": "Digital Onboarding Associate - Lisbon / Madrid",
-   "location": "Lisbon; Madrid",
-   "posted": "2026-12-18",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-19",
-   "url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/88379220-a1d2-4805-8523-e34ae1b825cb",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-88379220-a1d2-4805-8523-e34ae1b825cb"
   },
   {
    "id": "ashby-pleo-6c2dd742-f6e3-43dc-96f4-ea95a65cdb03",
@@ -1151,19 +1177,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8457916&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8457916"
   },
   {
-   "id": "ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "company": "n8n",
-   "title": "Strategic Customer Success Manager (DACH) - Remote",
-   "location": "Germany; Norway; Estonia; Slovenia; Hungary; Portugal; Poland; Austria; Finland; Albania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-12-04",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a"
-  },
-  {
    "id": "ashby-n8n-4dc9d6a7-3e1a-414a-b4eb-936e12ea07a9",
    "company": "n8n",
    "title": "Renewals Manager - Remote",
@@ -1203,19 +1216,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446123&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446123"
   },
   {
-   "id": "greenhouse-elastic-8346198",
-   "company": "Elastic",
-   "title": "Software Engineer II - AI Observability",
-   "location": "Spain; Portugal",
-   "posted": "2026-12-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
-   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
-  },
-  {
    "id": "greenhouse-elastic-8446124",
    "company": "Elastic",
    "title": "Software Engineer II - AI Observability",
@@ -1227,6 +1227,19 @@
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
    "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8446124&gh_jid=8446124",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8446124&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8446124"
+  },
+  {
+   "id": "greenhouse-elastic-8346198",
+   "company": "Elastic",
+   "title": "Software Engineer II - AI Observability",
+   "location": "Spain; Portugal",
+   "posted": "2026-12-04",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-05",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
+   "apply_url": "https://jobs.elastic.co/jobs?gh_jid=8346198&gh_jid=8346198",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-elastic-8346198&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-elastic-8346198"
   },
   {
    "id": "greenhouse-elastic-8446116",
@@ -1879,19 +1892,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-061c8190-1dbc-4245-9703-31ab2ae1818c&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-061c8190-1dbc-4245-9703-31ab2ae1818c"
   },
   {
-   "id": "greenhouse-feedzai-8414402",
-   "company": "Feedzai",
-   "title": "Head of GTM OS & Regional Business Partner",
-   "location": "Lisbon, Portugal; United States",
-   "posted": "2026-11-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-25",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "apply_url": "https://careers.feedzai.com/job_description?gh_jid=8414402",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feedzai-8414402&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feedzai-8414402"
-  },
-  {
    "id": "ashby-docker-221dff90-2b30-4977-958a-8838f43c6d38",
    "company": "Docker",
    "title": "Business Development Representative (EMEA)",
@@ -2308,19 +2308,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8352969&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8352969"
   },
   {
-   "id": "greenhouse-cloudflare-8349301",
-   "company": "Cloudflare",
-   "title": "Recruiting Coordinator",
-   "location": "Hybrid; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-11",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-19",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301",
-   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8349301?gh_jid=8349301",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8349301&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8349301"
-  },
-  {
    "id": "ashby-snyk-846693b2-f3c5-4b8c-a15f-02909b09a408",
    "company": "Snyk",
    "title": "Senior Security Researcher",
@@ -2438,19 +2425,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8352299&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8352299"
   },
   {
-   "id": "greenhouse-cloudflare-8328562",
-   "company": "Cloudflare",
-   "title": "Senior Software Engineer, AI & Infrastructure Planning",
-   "location": "Hybrid; Austin, TX, United States; Lisboa, Lisboa, Portugal; London, United Kingdom",
-   "posted": "2026-11-04",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://boards.greenhouse.io/cloudflare/jobs/8328562?gh_jid=8328562",
-   "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/8328562?gh_jid=8328562",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-8328562&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-8328562"
-  },
-  {
    "id": "greenhouse-cloudflare-8306486",
    "company": "Cloudflare",
    "title": "Hardware Systems Engineer, Hardware Tools / Firmware",
@@ -2490,19 +2464,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-sumup-8927958002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-sumup-8927958002"
   },
   {
-   "id": "greenhouse-flix-8928000002",
-   "company": "Flix",
-   "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
-   "location": "Sofia; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
-   "apply_url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928000002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928000002"
-  },
-  {
    "id": "greenhouse-flix-8928001002",
    "company": "Flix",
    "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
@@ -2516,17 +2477,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928001002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928001002"
   },
   {
-   "id": "greenhouse-flix-8928003002",
+   "id": "greenhouse-flix-8928000002",
    "company": "Flix",
-   "title": "Zendesk Admin, Operations Consultant (m/f/d)",
-   "location": "Lisbon; Lisboa, Lisboa, Portugal",
+   "title": "Zendesk Manager / Developer of Solutions for Migrations into Zendesk (m/f/d)",
+   "location": "Sofia; Lisboa, Lisboa, Portugal",
    "posted": "2026-11-03",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
-   "apply_url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928003002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928003002"
+   "url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
+   "apply_url": "https://flix.careers/job/8928000002?gh_jid=8928000002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928000002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928000002"
   },
   {
    "id": "greenhouse-flix-8928002002",
@@ -2540,6 +2501,19 @@
    "url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
    "apply_url": "https://flix.careers/job/8928002002?gh_jid=8928002002",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928002002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928002002"
+  },
+  {
+   "id": "greenhouse-flix-8928003002",
+   "company": "Flix",
+   "title": "Zendesk Admin, Operations Consultant (m/f/d)",
+   "location": "Lisbon; Lisboa, Lisboa, Portugal",
+   "posted": "2026-11-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
+   "apply_url": "https://flix.careers/job/8928003002?gh_jid=8928003002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928003002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928003002"
   },
   {
    "id": "greenhouse-flix-8928005002",
@@ -2776,19 +2750,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-docker-1d33a956-a03f-48fb-8b80-7ddce36c2636&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-docker-1d33a956-a03f-48fb-8b80-7ddce36c2636"
   },
   {
-   "id": "greenhouse-amplemarket-5017308101",
-   "company": "Amplemarket",
-   "title": "Operations Specialist",
-   "location": "Remote, Portugal; Portugal",
-   "posted": "2026-10-27",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.eu.greenhouse.io/amplemarket/jobs/5017308101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/amplemarket/jobs/5017308101",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-amplemarket-5017308101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-amplemarket-5017308101"
-  },
-  {
    "id": "ashby-snyk-6765f983-12a5-4bc1-a731-1577aa79d152",
    "company": "Snyk",
    "title": "Engineering Manager",
@@ -2934,7 +2895,7 @@
   {
    "id": "greenhouse-cloudflare-8274879",
    "company": "Cloudflare",
-   "title": "Services Sales Manager - Professional Services",
+   "title": "Services Sales Consultant - Professional Services",
    "location": "Hybrid; Lisboa, Lisboa, Portugal; London, United Kingdom",
    "posted": "2026-10-19",
    "posted_kind": "first_published",
@@ -3086,19 +3047,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644",
    "apply_url": "https://jobs.ashbyhq.com/n8n/d16d63fa-2198-4bde-8b00-b8bf30f19644",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-d16d63fa-2198-4bde-8b00-b8bf30f19644&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-d16d63fa-2198-4bde-8b00-b8bf30f19644"
-  },
-  {
-   "id": "greenhouse-feedzai-8278640",
-   "company": "Feedzai",
-   "title": "Instructional Designer",
-   "location": "Portugal; Coimbra, Portugal; Lisbon, Portugal; Porto, Portugal",
-   "posted": "2026-10-13",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
-   "apply_url": "https://careers.feedzai.com/job_description?gh_jid=8278640",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-feedzai-8278640&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-feedzai-8278640"
   },
   {
    "id": "greenhouse-cloudflare-8276155",
@@ -3322,19 +3270,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-e3393360-ce34-4bc5-b525-3b941d146937&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-e3393360-ce34-4bc5-b525-3b941d146937"
   },
   {
-   "id": "ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef",
-   "company": "Thought Machine",
-   "title": "Senior Full Stack Engineer",
-   "location": "Portugal, Lisbon",
-   "posted": "2026-09-28",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/thought-machine/9fc80390-1727-4c01-b3b1-7ce9895307ef",
-   "apply_url": "https://jobs.ashbyhq.com/thought-machine/9fc80390-1727-4c01-b3b1-7ce9895307ef",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-9fc80390-1727-4c01-b3b1-7ce9895307ef"
-  },
-  {
    "id": "ashby-thought-machine-9edc9cc4-d14f-48da-ba19-188b3719d716",
    "company": "Thought Machine",
    "title": "Senior Back End Engineer I",
@@ -3413,19 +3348,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-thought-machine-04cb6076-8265-44d3-9aa6-5f8a2d4e371e&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-thought-machine-04cb6076-8265-44d3-9aa6-5f8a2d4e371e"
   },
   {
-   "id": "greenhouse-gocardless-8210486",
-   "company": "GoCardless",
-   "title": "Data Engineer",
-   "location": "Lisbon, Portugal; Lisbon",
-   "posted": "2026-09-24",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8210486&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8210486"
-  },
-  {
    "id": "greenhouse-gocardless-8230417",
    "company": "GoCardless",
    "title": "Data Engineer",
@@ -3437,6 +3359,19 @@
    "url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
    "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8230417",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8230417&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8230417"
+  },
+  {
+   "id": "greenhouse-gocardless-8210486",
+   "company": "GoCardless",
+   "title": "Data Engineer",
+   "location": "Lisbon, Portugal; Lisbon",
+   "posted": "2026-09-24",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/8210486",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-8210486&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-8210486"
   },
   {
    "id": "greenhouse-elastic-8232032",
@@ -4349,6 +4284,19 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-veeva-a04eda9e-a675-4af8-a4ff-ffc177f99876"
   },
   {
+   "id": "greenhouse-gocardless-7525980",
+   "company": "GoCardless",
+   "title": "Data Science Manager",
+   "location": "Riga, Latvia; Lisbon; London; Riga",
+   "posted": "2026-01-09",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
+   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525980&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525980"
+  },
+  {
    "id": "greenhouse-gocardless-7525979",
    "company": "GoCardless",
    "title": "Data Science Manager",
@@ -4375,19 +4323,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525953&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525953"
   },
   {
-   "id": "greenhouse-gocardless-7525980",
-   "company": "GoCardless",
-   "title": "Data Science Manager",
-   "location": "Riga, Latvia; Lisbon; London; Riga",
-   "posted": "2026-01-09",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
-   "apply_url": "https://job-boards.greenhouse.io/gocardless/jobs/7525980",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-gocardless-7525980&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-gocardless-7525980"
-  },
-  {
    "id": "lever-farfetch-9af959ee-a9de-4081-b4cc-267f2c3462b6",
    "company": "Farfetch",
    "title": "Customer Service Advisor (French Speaker)",
@@ -4412,32 +4347,6 @@
    "url": "https://boards.greenhouse.io/cloudflare/jobs/7504487?gh_jid=7504487",
    "apply_url": "https://boards.greenhouse.io/cloudflare/jobs/7504487?gh_jid=7504487",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-cloudflare-7504487&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-cloudflare-7504487"
-  },
-  {
-   "id": "lever-farfetch-3a686dc0-dabc-4d02-84ab-55b9ed01a0c0",
-   "company": "Farfetch",
-   "title": "Senior Fullstack Engineer",
-   "location": "Porto",
-   "posted": "2025-12-22",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-11-10",
-   "url": "https://jobs.lever.co/farfetch/3a686dc0-dabc-4d02-84ab-55b9ed01a0c0",
-   "apply_url": "https://jobs.lever.co/farfetch/3a686dc0-dabc-4d02-84ab-55b9ed01a0c0",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-3a686dc0-dabc-4d02-84ab-55b9ed01a0c0&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-3a686dc0-dabc-4d02-84ab-55b9ed01a0c0"
-  },
-  {
-   "id": "lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f",
-   "company": "Farfetch",
-   "title": "Customer Service Advisor (French Speaker)",
-   "location": "Porto",
-   "posted": "2025-12-22",
-   "posted_kind": "created",
-   "ats": "lever",
-   "first_seen": "2026-12-19",
-   "url": "https://jobs.lever.co/farfetch/eb3b2a11-877a-4018-a224-6295184acf6f",
-   "apply_url": "https://jobs.lever.co/farfetch/eb3b2a11-877a-4018-a224-6295184acf6f",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=lever-farfetch-eb3b2a11-877a-4018-a224-6295184acf6f"
   }
  ]
 }

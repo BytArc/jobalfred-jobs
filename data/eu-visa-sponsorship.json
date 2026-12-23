@@ -1,12 +1,27 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-22T12:40:13+00:00",
+ "built": "2026-12-23T12:17:42+00:00",
  "count": 40,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
  "jobs": [
+  {
+   "id": "ashby-n8n-b220e418-7989-456b-a900-01bb9655992d",
+   "company": "n8n",
+   "title": "Talent Operations & Enablement Partner",
+   "location": "Germany; Estonia; Latvia; Slovenia; Netherlands; Hungary; Portugal; Poland; Serbia; Austria; Finland; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
+   "posted": "2026-12-23",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-23",
+   "url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/b220e418-7989-456b-a900-01bb9655992d",
+   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-b220e418-7989-456b-a900-01bb9655992d&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-b220e418-7989-456b-a900-01bb9655992d",
+   "country": "Germany",
+   "quote": "We can sponsor visas to Germany"
+  },
   {
    "id": "ashby-n8n-8efd42da-94f8-4623-bdde-795edec5ce86",
    "company": "n8n",
@@ -109,21 +124,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c",
    "apply_url": "https://jobs.ashbyhq.com/n8n/c0d382eb-aaab-49ac-b184-b2725144050c",
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-c0d382eb-aaab-49ac-b184-b2725144050c&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-c0d382eb-aaab-49ac-b184-b2725144050c",
-   "country": "Germany",
-   "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "company": "n8n",
-   "title": "Strategic Customer Success Manager (DACH) - Remote",
-   "location": "Germany; Norway; Estonia; Slovenia; Hungary; Portugal; Poland; Austria; Finland; Albania; Slovakia; Ireland; Bulgaria; Denmark; Belgium; Czech Republic; United Kingdom; Croatia; Spain; Greece",
-   "posted": "2026-12-04",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-05",
-   "url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/40093b9a-979c-478a-b5b2-dda3860f4b9a",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-40093b9a-979c-478a-b5b2-dda3860f4b9a",
    "country": "Germany",
    "quote": "We can sponsor visas to Germany"
   },
