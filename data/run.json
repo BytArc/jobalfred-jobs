@@ -1,9 +1,10 @@
 {
- "built": "2026-12-23T12:17:42+00:00",
+ "built": "2026-12-24T12:25:29+00:00",
  "boards": 228,
  "requests": 228,
  "boards_gone": [
   "greenhouse/abnormalsecurity",
+  "greenhouse/coursera",
   "ashby/farfetch",
   "greenhouse/getyourguide",
   "ashby/lendable",
@@ -12,33 +13,33 @@
  "boards_failed": [],
  "lists": {
   "india-gcc": {
-   "open": 962,
-   "added": 29,
-   "removed_closed": 42,
+   "open": 935,
+   "added": 33,
+   "removed_closed": 60,
    "carried_after_fetch_error": 0,
-   "companies": 77
+   "companies": 76
   },
   "remote-eu": {
-   "open": 1021,
-   "added": 20,
-   "removed_closed": 45,
+   "open": 1036,
+   "added": 24,
+   "removed_closed": 9,
    "carried_after_fetch_error": 0,
-   "companies": 99
+   "companies": 100
   },
   "portugal": {
-   "open": 334,
+   "open": 332,
    "added": 3,
-   "removed_closed": 10,
+   "removed_closed": 5,
    "carried_after_fetch_error": 0,
    "companies": 35
   },
   "eu-visa-sponsorship": {
-   "open": 40,
-   "added": 1,
+   "open": 39,
+   "added": 0,
    "removed_closed": 1,
    "carried_after_fetch_error": 0,
    "companies": 2,
-   "conditional_not_counted": 24
+   "conditional_not_counted": 25
   }
  }
 }

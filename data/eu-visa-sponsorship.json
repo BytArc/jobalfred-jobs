@@ -1,8 +1,8 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-23T12:17:42+00:00",
- "count": 40,
+ "built": "2026-12-24T12:25:29+00:00",
+ "count": 39,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
@@ -516,21 +516,6 @@
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-85792d42-b352-4b43-bf54-0945206c319f&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-85792d42-b352-4b43-bf54-0945206c319f",
    "country": "Netherlands",
    "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-photoroom-9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-   "company": "Photoroom",
-   "title": "Staff Product Manager, Agentic & AI Platform",
-   "location": "Paris",
-   "posted": "2026-10-26",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-   "apply_url": "https://jobs.ashbyhq.com/photoroom/9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-photoroom-9bf0b49f-b54c-40fb-90d4-b568b7482c64&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-photoroom-9bf0b49f-b54c-40fb-90d4-b568b7482c64",
-   "country": "France",
-   "quote": "Note: Visa sponsorship and relocation support are only available for positions based in France."
   },
   {
    "id": "ashby-n8n-d418f8fb-b2f2-405e-8f22-db73dcf4e8b4",
