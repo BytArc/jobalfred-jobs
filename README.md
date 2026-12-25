@@ -11,14 +11,14 @@ Free lists of open roles, built from employers' own public job boards and refres
 Every Apply link goes straight to the employer. Closed roles are removed on every run.
 
 <!-- counts:start -->
-Refreshed 24 Dec 2026, 12:25 UTC.
+Refreshed 25 Dec 2026, 12:11 UTC.
 
 | List | Open roles | Table | JSON |
 | --- | --- | --- | --- |
 | India roles at global companies | 935 | [Open](lists/india-gcc.md) | [india-gcc.json](data/india-gcc.json) |
-| Remote roles in the EU | 1036 | [Open](lists/remote-eu.md) | [remote-eu.json](data/remote-eu.json) |
-| Roles in Portugal | 332 | [Open](lists/portugal.md) | [portugal.json](data/portugal.json) |
-| EU roles that state visa sponsorship | 39 | [Open](lists/eu-visa-sponsorship.md) | [eu-visa-sponsorship.json](data/eu-visa-sponsorship.json) |
+| Remote roles in the EU | 1027 | [Open](lists/remote-eu.md) | [remote-eu.json](data/remote-eu.json) |
+| Roles in Portugal | 335 | [Open](lists/portugal.md) | [portugal.json](data/portugal.json) |
+| EU roles that state visa sponsorship | 38 | [Open](lists/eu-visa-sponsorship.md) | [eu-visa-sponsorship.json](data/eu-visa-sponsorship.json) |
 <!-- counts:end -->
 
 ## Before you apply

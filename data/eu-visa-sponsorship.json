@@ -1,8 +1,8 @@
 {
  "list": "eu-visa-sponsorship",
  "title": "EU roles that state visa sponsorship",
- "built": "2026-12-24T12:25:29+00:00",
- "count": 39,
+ "built": "2026-12-25T12:11:18+00:00",
+ "count": 38,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "disclaimer": "**Please confirm before you rely on this.** A posting saying it offers sponsorship is not a guarantee. Each row here quotes a posting that says so in its own words; JobAlfred never infers sponsorship and cannot see an employer's current policy. Confirm with the employer in writing that sponsorship applies to your role, your nationality and your country, before you resign, move or pay for anything. This is not immigration advice.",
@@ -66,21 +66,6 @@
    "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-663737d5-cd95-4608-b2ac-d83bbb8936f1&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-663737d5-cd95-4608-b2ac-d83bbb8936f1",
    "country": "Germany",
    "quote": "We can sponsor visas to Germany"
-  },
-  {
-   "id": "ashby-n8n-da8c6a37-670d-4ad9-b5b3-898c395feee4",
-   "company": "n8n",
-   "title": "Sales Leader, Large Enterprise (DACH)",
-   "location": "Germany",
-   "posted": "2026-12-10",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-10",
-   "url": "https://jobs.ashbyhq.com/n8n/da8c6a37-670d-4ad9-b5b3-898c395feee4",
-   "apply_url": "https://jobs.ashbyhq.com/n8n/da8c6a37-670d-4ad9-b5b3-898c395feee4",
-   "fill_url": "https://jobalfred.com/go/?list=eu-visa-sponsorship&job=ashby-n8n-da8c6a37-670d-4ad9-b5b3-898c395feee4&utm_source=github&utm_medium=job_list&utm_campaign=eu_visa&utm_content=ashby-n8n-da8c6a37-670d-4ad9-b5b3-898c395feee4",
-   "country": "Germany",
-   "quote": "Visa sponsorship is available for Germany only"
   },
   {
    "id": "ashby-n8n-adfc669a-07a2-4387-8b55-828550301efe",
