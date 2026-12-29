@@ -1,11 +1,50 @@
 {
  "list": "portugal",
  "title": "Roles in Portugal",
- "built": "2026-12-28T14:13:54+00:00",
- "count": 336,
+ "built": "2026-12-29T13:30:02+00:00",
+ "count": 337,
  "licence": "CC-BY-4.0",
  "source_note": "Built only from official public job-board APIs: Greenhouse Job Board API, Lever Postings API and Ashby public job posting API. Job descriptions are read for matching and are not stored.",
  "jobs": [
+  {
+   "id": "ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
+   "company": "n8n",
+   "title": "Senior Legal Counsel, Product",
+   "location": "Germany; Bosnia; Romania; Norway; Estonia; Latvia; Slovenia; Netherlands; Hungary; Moldova; Kosovo; Portugal; Poland; Serbia; Austria; Montenegro; Albania; Lithuania; Slovakia; Ireland; Bulgaria; Denmark; Czech Republic; United Kingdom; Croatia; Spain; Greece; Sweden",
+   "posted": "2026-12-29",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-29",
+   "url": "https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-cc7a3cf6-44ea-4a49-9a0b-f929dea2a0d7"
+  },
+  {
+   "id": "ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736",
+   "company": "n8n",
+   "title": "Head of Demand Generation",
+   "location": "Germany; Netherlands; Portugal; Poland; Denmark; United Kingdom; Spain; United States",
+   "posted": "2026-12-29",
+   "posted_kind": "published",
+   "ats": "ashby",
+   "first_seen": "2026-12-29",
+   "url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736",
+   "apply_url": "https://jobs.ashbyhq.com/n8n/d25034a8-b0be-4c2d-bffe-194b7caff736",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-d25034a8-b0be-4c2d-bffe-194b7caff736"
+  },
+  {
+   "id": "greenhouse-five9-6307794004",
+   "company": "Five9",
+   "title": "Associate Customer Success Manager",
+   "location": "Porto, Portugal (Hybrid); Porto, Porto, Portugal",
+   "posted": "2026-12-29",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-29",
+   "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6307794004",
+   "apply_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6307794004",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-five9-6307794004&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-five9-6307794004"
+  },
   {
    "id": "ashby-n8n-a443f3d2-a2e6-4cb6-a443-3e8bcf447776",
    "company": "n8n",
@@ -44,6 +83,32 @@
    "url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
    "apply_url": "https://jobs.ashbyhq.com/n8n/a507eaef-98fd-4798-b233-5260eadd57e9",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-a507eaef-98fd-4798-b233-5260eadd57e9&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-a507eaef-98fd-4798-b233-5260eadd57e9"
+  },
+  {
+   "id": "greenhouse-five9-6306952004",
+   "company": "Five9",
+   "title": "Cloud Security Engineer (Kubernetes)",
+   "location": "Porto, Portugal (Hybrid); Porto, Porto, Portugal",
+   "posted": "2026-12-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-29",
+   "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6306952004",
+   "apply_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6306952004",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-five9-6306952004&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-five9-6306952004"
+  },
+  {
+   "id": "greenhouse-five9-6306955004",
+   "company": "Five9",
+   "title": "Cloud Security Engineer",
+   "location": "Porto, Portugal (Hybrid); Porto, Porto, Portugal",
+   "posted": "2026-12-28",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-12-29",
+   "url": "https://www.five9.com/about/careers/job-detail?gh_jid=6306955004",
+   "apply_url": "https://www.five9.com/about/careers/job-detail?gh_jid=6306955004",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-five9-6306955004&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-five9-6306955004"
   },
   {
    "id": "ashby-thought-machine-9de9bd6e-9375-418a-ae37-c1fc9097999a",
@@ -382,19 +447,6 @@
    "url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
    "apply_url": "https://jobs.ashbyhq.com/pleo/2e97058b-71ce-4ba9-8eb3-2462ce369521",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-2e97058b-71ce-4ba9-8eb3-2462ce369521&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-2e97058b-71ce-4ba9-8eb3-2462ce369521"
-  },
-  {
-   "id": "ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "company": "Pleo",
-   "title": "Sales Development Representative - UK & I",
-   "location": "Lisbon; London",
-   "posted": "2026-12-18",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-11-05",
-   "url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "apply_url": "https://jobs.ashbyhq.com/pleo/53e879fd-10b0-42cf-9647-d623427c9b7a",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-pleo-53e879fd-10b0-42cf-9647-d623427c9b7a"
   },
   {
    "id": "ashby-pleo-79d5b549-0f5a-4c90-abec-e17130c0d961",
@@ -803,7 +855,7 @@
    "id": "greenhouse-elastic-8487295",
    "company": "Elastic",
    "title": "Principal Software Engineer - Search Infra - Elasticsearch",
-   "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom; United States",
+   "location": "Greece; Hungary; Ireland; Norway; Poland; Portugal; Romania; Spain; Switzerland; United Kingdom; Switzerland",
    "posted": "2026-12-15",
    "posted_kind": "first_published",
    "ats": "greenhouse",
@@ -982,17 +1034,17 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-paddle-7e0021cb-051f-4207-bb3c-2729bd1c2e34&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-paddle-7e0021cb-051f-4207-bb3c-2729bd1c2e34"
   },
   {
-   "id": "greenhouse-moniepoint-5076277101",
-   "company": "Moniepoint",
-   "title": "Lead, Paid Social User Acquisition",
-   "location": "Remote, Portugal",
+   "id": "greenhouse-flix-8982599002",
+   "company": "Flix",
+   "title": "Process Automation Specialist (RPA / Workflow Automation) (m/f/d)",
+   "location": "Lisbon; Lisboa, Lisboa, Portugal",
    "posted": "2026-12-11",
    "posted_kind": "first_published",
    "ats": "greenhouse",
    "first_seen": "2026-12-11",
-   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5076277101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5076277101",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-moniepoint-5076277101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-moniepoint-5076277101"
+   "url": "https://flix.careers/job/8982599002?gh_jid=8982599002",
+   "apply_url": "https://flix.careers/job/8982599002?gh_jid=8982599002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8982599002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8982599002"
   },
   {
    "id": "greenhouse-flix-8982608002",
@@ -1006,19 +1058,6 @@
    "url": "https://flix.careers/job/8982608002?gh_jid=8982608002",
    "apply_url": "https://flix.careers/job/8982608002?gh_jid=8982608002",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8982608002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8982608002"
-  },
-  {
-   "id": "greenhouse-flix-8982599002",
-   "company": "Flix",
-   "title": "Process Automation Specialist (RPA / Workflow Automation) (m/f/d)",
-   "location": "Lisbon; Lisboa, Lisboa, Portugal",
-   "posted": "2026-12-11",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-11",
-   "url": "https://flix.careers/job/8982599002?gh_jid=8982599002",
-   "apply_url": "https://flix.careers/job/8982599002?gh_jid=8982599002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8982599002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8982599002"
   },
   {
    "id": "greenhouse-elastic-8476465",
@@ -1565,19 +1604,6 @@
    "url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5054022101",
    "apply_url": "https://job-boards.eu.greenhouse.io/auto1group/jobs/5054022101",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-auto1group-5054022101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-auto1group-5054022101"
-  },
-  {
-   "id": "ashby-trustly-d4ee91d3-422f-47c3-8231-48d2376a2967",
-   "company": "Trustly",
-   "title": "Senior Accountant",
-   "location": "Lisbon",
-   "posted": "2026-12-01",
-   "posted_kind": "published",
-   "ats": "ashby",
-   "first_seen": "2026-12-01",
-   "url": "https://jobs.ashbyhq.com/trustly/d4ee91d3-422f-47c3-8231-48d2376a2967",
-   "apply_url": "https://jobs.ashbyhq.com/trustly/d4ee91d3-422f-47c3-8231-48d2376a2967",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-trustly-d4ee91d3-422f-47c3-8231-48d2376a2967&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-trustly-d4ee91d3-422f-47c3-8231-48d2376a2967"
   },
   {
    "id": "ashby-thought-machine-285cf775-0ff7-446d-87c7-18274b8f7bcf",
@@ -2698,19 +2724,6 @@
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928003002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928003002"
   },
   {
-   "id": "greenhouse-flix-8928005002",
-   "company": "Flix",
-   "title": "Senior Zendesk Administrator (m/f/d)",
-   "location": "Lisbon; Lisboa, Lisboa, Portugal",
-   "posted": "2026-11-03",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-11-05",
-   "url": "https://flix.careers/job/8928005002?gh_jid=8928005002",
-   "apply_url": "https://flix.careers/job/8928005002?gh_jid=8928005002",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928005002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928005002"
-  },
-  {
    "id": "greenhouse-flix-8928004002",
    "company": "Flix",
    "title": "Senior Zendesk Administrator (m/f/d)",
@@ -2722,6 +2735,19 @@
    "url": "https://flix.careers/job/8928004002?gh_jid=8928004002",
    "apply_url": "https://flix.careers/job/8928004002?gh_jid=8928004002",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928004002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928004002"
+  },
+  {
+   "id": "greenhouse-flix-8928005002",
+   "company": "Flix",
+   "title": "Senior Zendesk Administrator (m/f/d)",
+   "location": "Lisbon; Lisboa, Lisboa, Portugal",
+   "posted": "2026-11-03",
+   "posted_kind": "first_published",
+   "ats": "greenhouse",
+   "first_seen": "2026-11-05",
+   "url": "https://flix.careers/job/8928005002?gh_jid=8928005002",
+   "apply_url": "https://flix.careers/job/8928005002?gh_jid=8928005002",
+   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-flix-8928005002&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-flix-8928005002"
   },
   {
    "id": "greenhouse-five9-6241813004",
@@ -2800,19 +2826,6 @@
    "url": "https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629",
    "apply_url": "https://jobs.ashbyhq.com/n8n/6a343c1a-029e-420b-93f3-c4b547780629",
    "fill_url": "https://jobalfred.com/go/?list=portugal&job=ashby-n8n-6a343c1a-029e-420b-93f3-c4b547780629&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=ashby-n8n-6a343c1a-029e-420b-93f3-c4b547780629"
-  },
-  {
-   "id": "greenhouse-moniepoint-5020768101",
-   "company": "Moniepoint",
-   "title": "Talent Acquisition Specialist",
-   "location": "Remote, Portugal; Lagos, Nigeria",
-   "posted": "2026-10-29",
-   "posted_kind": "first_published",
-   "ats": "greenhouse",
-   "first_seen": "2026-12-28",
-   "url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5020768101",
-   "apply_url": "https://job-boards.eu.greenhouse.io/moniepoint/jobs/5020768101",
-   "fill_url": "https://jobalfred.com/go/?list=portugal&job=greenhouse-moniepoint-5020768101&utm_source=github&utm_medium=job_list&utm_campaign=portugal&utm_content=greenhouse-moniepoint-5020768101"
   },
   {
    "id": "greenhouse-gocardless-8333586",
